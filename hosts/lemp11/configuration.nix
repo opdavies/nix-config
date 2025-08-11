@@ -32,7 +32,7 @@
   };
 
   systemd.settings.Manager = {
-    DefaultTimeoutStopSec="10s";
+    DefaultTimeoutStopSec = "10s";
   };
 
   networking.networkmanager.enable = true;
