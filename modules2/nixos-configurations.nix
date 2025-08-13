@@ -44,9 +44,11 @@
           modules = [ config.flake.modules.nixos."nixosConfigurations/${hostname}" ];
         };
 
-        nixedo = mkNixosConfiguration {
+        nixedo = mkNixosConfiguration rec {
           hostname = "nixedo";
           stateVersion = "24.11";
+
+          modules = [ config.flake.modules.nixos."nixosConfigurations/${hostname}" ];
         };
 
         t480 = mkNixosConfiguration rec {
