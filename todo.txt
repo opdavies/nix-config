@@ -8,3 +8,4 @@ websites
 forgejo
 
 Create a Home Manager module for bluetuith.
+Enable tree-fmt
