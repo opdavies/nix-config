@@ -38,12 +38,6 @@
     in
     {
       nixosConfigurations = {
-        lemp11 = mkNixosConfiguration rec {
-          hostname = "lemp11";
-
-          modules = [ config.flake.modules.nixos."nixosConfigurations/${hostname}" ];
-        };
-
         nixedo = mkNixosConfiguration rec {
           hostname = "nixedo";
           stateVersion = "24.11";
