@@ -35,4 +35,6 @@ in
     hosts.t480
   ]
   ++ [ users.opdavies ];
+
+  "secrets/vaultwarden-env.age".publicKeys = [ hosts.nixedo ] ++ [ users.opdavies ];
 }
