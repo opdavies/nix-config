@@ -9,3 +9,9 @@ forgejo
 
 Create a Home Manager module for bluetuith.
 Enable tree-fmt
+Configure dwmblocks.
+
+Error detected while processing BufWritePost Autocommands for "*":
+Error running vale: ENOENT: no such file or directory
+
+Re-add spellfile
