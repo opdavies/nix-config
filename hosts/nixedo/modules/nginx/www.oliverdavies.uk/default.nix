@@ -81,11 +81,9 @@ in
       };
     };
 
-    cloudflared.tunnels."e1514105-327f-4984-974e-e2fbaca76466" = {
-      ingress = {
-        "oliverdavies.uk" = "http://localhost:${toString port}";
-        "www.oliverdavies.uk" = "http://localhost:${toString port}";
-      };
+    cloudflared.tunnels."e1514105-327f-4984-974e-e2fbaca76466".ingress = {
+      "oliverdavies.uk" = "http://localhost:${toString port}";
+      "www.oliverdavies.uk" = "http://localhost:${toString port}";
     };
   };
 }
