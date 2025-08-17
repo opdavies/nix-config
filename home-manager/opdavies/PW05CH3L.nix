@@ -9,7 +9,6 @@
     time-until
     update-all-git-repos
     vic
-    zet-new
   ];
 
   xdg.configFile."pam-gnupg".text = ''

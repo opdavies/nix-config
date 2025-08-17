@@ -36,7 +36,6 @@ in
   unmounter = callPackage ./unmounter.nix { };
   update-all-git-repos = callPackage ./update-all-git-repos.nix { };
   vic = callPackage ./vic.nix { inherit inputs; };
-  zet-new = callPackage ./zet-new.nix { };
 
   vimPlugins = prev.vimPlugins // vimPlugins;
 }
