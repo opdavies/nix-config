@@ -43,8 +43,6 @@
 
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
-    nixos-wsl.url = "github:nix-community/NixOS-WSL/main";
-
     nixvim = {
       inputs.flake-parts.follows = "flake-parts";
       inputs.nixpkgs.follows = "nixpkgs";

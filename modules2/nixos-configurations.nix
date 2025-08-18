@@ -50,11 +50,6 @@
 
           modules = [ config.flake.modules.nixos."nixosConfigurations/${hostname}" ];
         };
-
-        PW05CH3L = mkNixosConfiguration rec {
-          hostname = "PW05CH3L";
-          modules = [ config.flake.modules.nixos."nixosConfigurations/${hostname}" ];
-        };
       };
     };
 }
