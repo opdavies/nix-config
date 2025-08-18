@@ -16,8 +16,7 @@ with lib;
     extraGroups = [
       "networkmanager"
       "wheel"
-    ]
-    ++ optional config.features.cli.podman.enable "podman";
+    ];
 
     packages = with pkgs; [
       magic-wormhole

@@ -19,10 +19,6 @@
     ../../users/opdavies.nix
   ];
 
-  features = {
-    cli.podman.enable = true;
-  };
-
   # TODO: why didn't it work when adding this to jitsi.nix?
   nixpkgs.config.permittedInsecurePackages = [
     "jitsi-meet-1.0.8043"

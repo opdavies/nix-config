@@ -8,7 +8,6 @@
 
     services = {
       audiobookshelf.enable = true;
-      gitea-actions-runner.enable = true;
       home-assistant.enable = true;
       homepage-dashboard.enable = true;
       jitsi.enable = true;
