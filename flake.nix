@@ -86,6 +86,6 @@
         overlays = import ./overlays { inherit inputs; };
       };
 
-      imports = [ (inputs.import-tree ./modules2) ];
+      imports = [ (inputs.import-tree ./modules) ];
     };
 }
