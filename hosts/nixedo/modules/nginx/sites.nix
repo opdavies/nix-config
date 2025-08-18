@@ -11,6 +11,8 @@ let
     { inherit port root url; } // overrides;
 
   sites = [
+    (mkSite "books" {})
+
     (mkSite "eric" {
       rootSuffix = "/public";
 
@@ -18,6 +20,8 @@ let
         add_header X-Robots-Tag "noindex, nofollow";
       '';
     })
+
+    (mkSite "examples" {})
   ]
   ++
     map

@@ -19,9 +19,10 @@ in
     nginx-website-sculpin = 8095;
     nginx-website-tome = 8098;
 
-    nginx-website-2025 = 9002;
+    nginx-books = 9002;
     nginx-bootstrap-with-tailwind = 8081;
     nginx-eric = 8084;
+    nginx-examples = 9003;
     nginx-florida-drupalcamp-tailwind-css = 8083;
     nginx-luke = 8094;
     nginx-phpsw-sculpin-demo = 8085;
