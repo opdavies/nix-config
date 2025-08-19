@@ -5,6 +5,11 @@
       url = "github:ryantm/agenix";
     };
 
+    bop-scripts = {
+      flake = false;
+      url = "github:breadonpenguins/scripts";
+    };
+
     conf-vim = {
       flake = false;
       url = "github:tjdevries/conf.vim";
