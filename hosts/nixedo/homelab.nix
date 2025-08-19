@@ -15,7 +15,7 @@
       peertube.enable = true;
       tubearchivist.enable = true;
       uptime-kuma.enable = true;
-      vaultwarden.enable = true;
+      vaultwarden.enable = false;
     };
   };
 }
