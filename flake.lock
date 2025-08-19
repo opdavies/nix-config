@@ -458,7 +458,8 @@
         "rwxrob-dot": "rwxrob-dot",
         "standard-vim": "standard-vim",
         "vim-heritage": "vim-heritage",
-        "vim-textobj-xmlattr": "vim-textobj-xmlattr"
+        "vim-textobj-xmlattr": "vim-textobj-xmlattr",
+        "voidrice": "voidrice"
       }
     },
     "rwxrob-dot": {
@@ -567,6 +568,22 @@
       "original": {
         "owner": "whatyouhide",
         "repo": "vim-textobj-xmlattr",
+        "type": "github"
+      }
+    },
+    "voidrice": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1744355318,
+        "narHash": "sha256-9U1Do0w2oT5E6uZxSKoHAzbGbSLQRQlT65KcPGzwhW8=",
+        "owner": "lukesmithxyz",
+        "repo": "voidrice",
+        "rev": "f853f1884a8f0c244765192dc6f5a910a7e2b8e5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lukesmithxyz",
+        "repo": "voidrice",
         "type": "github"
       }
     }

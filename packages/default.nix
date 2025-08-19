@@ -17,7 +17,6 @@ in
   count-tags = callPackage ./count-tags.nix { };
   create-script = callPackage ./create-script.nix { };
   dev-commit = callPackage ./dev-commit.nix { };
-  displayselect = callPackage ./displayselect { };
   get-tags = callPackage ./get-tags.nix { };
   git-exclude = callPackage ./git-exclude.nix { };
   git-graph = callPackage ./git-graph.nix { };

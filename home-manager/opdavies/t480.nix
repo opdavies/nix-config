@@ -17,7 +17,6 @@
     build-glove80
     count-tags
     create-script
-    displayselect
     get-tags
     qrencode
     mounter

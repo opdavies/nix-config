@@ -77,6 +77,11 @@
       flake = false;
       url = "github:whatyouhide/vim-textobj-xmlattr";
     };
+
+    voidrice = {
+      flake = false;
+      url = "github:lukesmithxyz/voidrice";
+    };
   };
 
   outputs =
