@@ -3,7 +3,12 @@
     { pkgs, ... }:
     {
       environment.systemPackages = with pkgs; [
-        dmenu
+        (dmenu.override {
+          patches = [
+            ./dmenu-center-noop.patch
+          ];
+        })
+
         dmenu-bluetooth
         dunst
         networkmanager_dmenu
