@@ -3063,8 +3063,4 @@
     from = "/yXhoS";
     to = "/talks/things-you-should-know-about-php";
   }
-  {
-    from = "/books";
-    to = "https://code.oliverdavies.uk/explore/repos?q=book&topic=1";
-  }
 ]
