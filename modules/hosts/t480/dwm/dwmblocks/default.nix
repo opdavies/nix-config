@@ -16,7 +16,7 @@
 
               {"", "status-cpu", 10, 0},
 
-              {"", "date '+%x %R'", 30, 0},
+              {"", "date '+%a %d %B %Y %H:%M %Z'", 30, 0},
             };
 
             static char delim[] = " | ";
