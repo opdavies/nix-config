@@ -14,3 +14,5 @@ Error detected while processing BufWritePost Autocommands for "*":
 Error running vale: ENOENT: no such file or directory
 
 Re-add spellfile
+
+Re-add low battery notifications.
