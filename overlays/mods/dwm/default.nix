@@ -112,8 +112,6 @@ prev.dwm.override {
   '';
 
   patches = with prev; [
-    ./restartsig.patch
-
     (fetchpatch {
       name = "preserveonrestart";
       url = "https://dwm.suckless.org/patches/preserveonrestart/dwm-preserveonrestart-6.3.diff";
