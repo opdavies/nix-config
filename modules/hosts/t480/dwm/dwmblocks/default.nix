@@ -16,6 +16,8 @@
 
               {"", "status-cpu", 10, 0},
 
+              {"", "status-weather", 600, 0},
+
               {"", "date '+%a %d %B %Y %H:%M %Z'", 30, 0},
             };
 
