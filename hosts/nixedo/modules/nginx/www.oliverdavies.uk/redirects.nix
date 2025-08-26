@@ -132,6 +132,10 @@
     to = "/talks/deploying-php-ansible-ansistrano";
   }
   {
+    from = "/archive";
+    to = "/blog";
+  }
+  {
     from = "/archive/2022-08-28/how-started-programming";
     to = "/daily/2022-08-28/how-started-programming";
   }
@@ -2418,6 +2422,10 @@
   {
     from = "/d7";
     to = "/drupal7";
+  }
+  {
+    from = "/daily";
+    to = "/blog";
   }
   {
     from = "/dcbristol-cfp";
