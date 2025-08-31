@@ -7,7 +7,7 @@
 
 {
   flake.modules.nixos = {
-    pc = {
+    base = {
       imports = [ inputs.home-manager.nixosModules.home-manager ];
 
       home-manager = {
