@@ -10,6 +10,7 @@
         DOMAIN = "code.oliverdavies.uk";
         LANDING_PAGE = "explore";
         ROOT_URL = "https://${config.services.forgejo.settings.server.DOMAIN}";
+        SSH_DOMAIN = "ssh.oliverdavies.uk";
       };
 
       service.DISABLE_REGISTRATION = true;
