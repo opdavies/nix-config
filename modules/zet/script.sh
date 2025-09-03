@@ -16,13 +16,13 @@ delete_zet() {
 }
 
 edit_zet() {
+  query="$1"
+
   file="${ZET_DIR}/${query}/index.adoc"
 
   if [[ -f "$file" ]]; then
     "$EDITOR" "$file"
   else
-    query="$1"
-
     result="$(search_zets "$query")"
     result_count="$(echo "$result" | grep -c '^')"
 
