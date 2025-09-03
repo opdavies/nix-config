@@ -50,7 +50,7 @@ generate_links() {
     id="${line%% *}"
     title="${line#* }"
     echo "* link:../${id}/index.adoc[${title}]"
-  done
+  done | sort
 }
 
 main() {
