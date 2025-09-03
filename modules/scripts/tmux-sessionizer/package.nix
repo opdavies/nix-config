@@ -4,9 +4,9 @@
     {
       home.packages = [
         (pkgs.writeShellApplication {
-          name = "t";
+          name = "tmux-sessionizer";
 
-          runtimeInputs = with pkgs; [ fzf ];
+          runtimeInputs = with pkgs; [ coreutils fzf tmux ];
 
           text = ''
             set -euo pipefail
