@@ -7,7 +7,7 @@ in
   perSystem =
     { pkgs, ... }:
     {
-      packages.ppp = pkgs.writeShellApplication {
+      packages.${name} = pkgs.writeShellApplication {
         inherit name;
 
         runtimeInputs = with pkgs; [ coreutils ];
