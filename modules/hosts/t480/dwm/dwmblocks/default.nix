@@ -18,7 +18,7 @@
 
               {"", "status-weather", 600, 0},
 
-              {"", "date '+%a %d %B %Y %H:%M %Z'", 30, 0},
+              {"", "date '+%a %d %b %Y %H:%M %Z'", 30, 0},
             };
 
             static char delim[] = " | ";
