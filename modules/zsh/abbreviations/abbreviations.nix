@@ -7,6 +7,7 @@
     cl = "clear";
     cs = "create-script";
     daily = "run create-daily next";
+    gru = "git-repo-updater";
     rst = "rst2pdf";
     st = "source .tmux";
     sz = "source ~/.config/zsh/.zshrc";
