@@ -32,7 +32,7 @@ edit_zet() {
     elif [[ "$result_count" -eq 1 ]]; then
       id="$(echo "$result" | awk '{print $1}')"
     else
-      selected="$(echo "$result" | fzf)" || exit 0
+      selected="$(echo "$result" | sort | fzf)" || exit 0
 
       id="$(echo "$selected" | awk '{print $1}')"
     fi
