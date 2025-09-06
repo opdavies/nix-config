@@ -10,6 +10,7 @@
             bashInteractive
             coreutils
             fzf
+            git
           ];
 
           text = builtins.readFile ./script.sh;
