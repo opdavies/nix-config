@@ -84,6 +84,7 @@ main() {
     delete) delete_zet "$2" ;;
     edit) edit_zet "$2" ;;
     find|search) shift 1; search_zets "$@" ;;
+    git) shift 1; run_git_command "$@" ;;
     links) generate_links "$2" ;;
     new|create) shift 1; new_zet "$@" ;;
     source) show_zet "$2" ;;
@@ -103,6 +104,10 @@ new_zet() {
 
   run_git_command add --intent-to-add "$filename"
   commit_changes "$filename" "Added $filename"
+}
+
+run_git_command() {
+  git -C "$ZET_DIR" "$@"
 }
 
 search_zets() {
