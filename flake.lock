@@ -476,7 +476,8 @@
         "standard-vim": "standard-vim",
         "vim-heritage": "vim-heritage",
         "vim-textobj-xmlattr": "vim-textobj-xmlattr",
-        "voidrice": "voidrice"
+        "voidrice": "voidrice",
+        "zet": "zet"
       }
     },
     "rwxrob-dot": {
@@ -602,6 +603,22 @@
         "owner": "lukesmithxyz",
         "repo": "voidrice",
         "type": "github"
+      }
+    },
+    "zet": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1757197595,
+        "narHash": "sha256-4Mo4z7I7W1XOhCJvsDS97zhsNc75iBwUQq4as56rWLs=",
+        "ref": "refs/heads/main",
+        "rev": "d4ade4fe6df2ca4c31e4fa897d989da3313e8166",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://code.oliverdavies.uk/opdavies/zet"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://code.oliverdavies.uk/opdavies/zet"
       }
     }
   },

@@ -87,6 +87,11 @@
       flake = false;
       url = "github:lukesmithxyz/voidrice";
     };
+
+    zet = {
+      flake = false;
+      url = "git+https://code.oliverdavies.uk/opdavies/zet";
+    };
   };
 
   outputs =
