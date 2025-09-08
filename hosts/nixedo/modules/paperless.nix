@@ -43,10 +43,7 @@ in
         enable = true;
 
         dataDir = "/mnt/media/${service}";
-
-        settings = {
-          PAPERLESS_URL = "https://${cfg.url}";
-        };
+        domain = "https://${cfg.url}";
       };
 
       nginx.virtualHosts."${cfg.url}" = {
