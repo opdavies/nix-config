@@ -23,6 +23,6 @@ in
         (withSystem pkgs.system (psArgs: psArgs.config.packages.${name}))
       ];
 
-      home.sessionVariables.TODO_FILE = "${config.xdg.userDirs.documents}/todo.adoc";
+      home.sessionVariables.TODO_FILE = "${config.home.sessionVariables.WIKI_DIRECTORY}/todo.adoc";
     };
 }
