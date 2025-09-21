@@ -20,7 +20,7 @@ in
         text = ''
           # Based on https://github.com/rwxrob/dot/blob/main/scripts/hnow.
 
-          echo "== $(${lib.getExe now})"
+          echo "== $(${lib.getExe now} "$*")"
         '';
       };
     };

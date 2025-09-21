@@ -15,7 +15,7 @@ in
         text = ''
           # Based on https://github.com/rwxrob/dot/blob/main/scripts/now.
 
-          out=$(date "+%A, %B %e, %Y, %R %Z")
+          out=$(date "+%A, %B %e, %Y, %R %Z" "-d ''${*:-now}")
 
           echo "''${out//  / }"
         '';
