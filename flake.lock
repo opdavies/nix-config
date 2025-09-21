@@ -608,11 +608,11 @@
     "zet": {
       "flake": false,
       "locked": {
-        "lastModified": 1758404808,
-        "narHash": "sha256-Uau/RlTXmvy3jAhV/n80PPi3XnJ7M3tQbFEwmMH66Yg=",
+        "lastModified": 1758481201,
+        "narHash": "sha256-AOcJ/t+39VfCG9wqjpryrU0rd0cG4cMHTvQA34cxeZk=",
         "ref": "refs/heads/main",
-        "rev": "03e21e4c1af7954cc715a332c9cfc3edac6c6368",
-        "revCount": 28,
+        "rev": "4e51264c243d25e72d2ce8748fed8bcd2702f499",
+        "revCount": 32,
         "type": "git",
         "url": "https://code.oliverdavies.uk/opdavies/zet"
       },
