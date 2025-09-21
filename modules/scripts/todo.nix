@@ -12,7 +12,7 @@ in
 
         runtimeInputs = with pkgs; [ coreutils ];
 
-        text = ''"$EDITOR" "$TODO_FILE"'';
+        text = ''"$EDITOR" +3 "$TODO_FILE"'';
       };
     };
 
