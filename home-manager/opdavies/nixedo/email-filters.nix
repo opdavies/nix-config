@@ -12,7 +12,7 @@ in
 {
   options.nixedo.${name} = {
     configFile = lib.mkOption {
-      default = "${config.xdg.userDirs.XDG_REPOS_DIR}/${name}/config.lua";
+      default = "${config.xdg.userDirs.extraConfig.XDG_REPOS_DIR}/${name}/config.lua";
       internal = true;
     };
   };
