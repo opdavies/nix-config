@@ -4,10 +4,7 @@
 
     settings.condition = ''
       function(buf)
-        local excluded_filetypes = {
-          "harpoon",
-          "oil",
-        }
+        local excluded_filetypes = {}
 
         local excluded_filenames = {}
 
