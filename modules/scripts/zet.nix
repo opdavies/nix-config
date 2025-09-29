@@ -32,7 +32,7 @@ in
       ];
 
       home.sessionVariables = {
-        ZET_DIR = "${config.xdg.userDirs.documents}/zet";
+        ZET_DIRECTORY = "${config.home.sessionVariables.WIKI_DIRECTORY}/zet";
       };
     };
 }
