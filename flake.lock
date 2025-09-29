@@ -608,17 +608,17 @@
     "zet": {
       "flake": false,
       "locked": {
-        "lastModified": 1758576585,
-        "narHash": "sha256-hWQE45nFaSN8agYMP8xt5kaUMfBXVj5k9zInZNs/xAI=",
+        "lastModified": 1758885848,
+        "narHash": "sha256-2RqWy1s4O8eoPNfx6t6SCBGqb1Z5JIPFXQFpfvfbsVI=",
         "ref": "refs/heads/main",
-        "rev": "23505f6c31c7cc903e63621b52b5f92eea1facc5",
-        "revCount": 35,
+        "rev": "06167c4b67bb6146819ff4bb0e4a1ecdde9882bf",
+        "revCount": 51,
         "type": "git",
-        "url": "https://code.oliverdavies.uk/opdavies/zet"
+        "url": "https://code.oliverdavies.uk/opdavies/cmd-zet"
       },
       "original": {
         "type": "git",
-        "url": "https://code.oliverdavies.uk/opdavies/zet"
+        "url": "https://code.oliverdavies.uk/opdavies/cmd-zet"
       }
     }
   },

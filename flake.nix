@@ -90,7 +90,7 @@
 
     zet = {
       flake = false;
-      url = "git+https://code.oliverdavies.uk/opdavies/zet";
+      url = "git+https://code.oliverdavies.uk/opdavies/cmd-zet";
     };
   };
 
