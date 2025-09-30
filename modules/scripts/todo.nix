@@ -12,7 +12,12 @@ in
 
         runtimeInputs = with pkgs; [ coreutils ];
 
-        text = ''"$EDITOR" +3 "$TODO_FILE"'';
+        text = ''
+          "$EDITOR" +3 "$TODO_FILE"
+          git add "$TODO_FILE"
+          git commit -m "Update TODOs"
+          git push
+        '';
       };
     };
 
