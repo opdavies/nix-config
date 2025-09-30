@@ -32,7 +32,7 @@ in
       ];
 
       home.sessionVariables = {
-        ZET_DIRECTORY = "${config.home.sessionVariables.WIKI_DIRECTORY}/zet";
+        ZET_DIRECTORY = "${config.home.sessionVariables.NOTES_DIRECTORY}/zet";
       };
     };
 }
