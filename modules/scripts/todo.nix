@@ -14,6 +14,7 @@ in
 
         text = ''
           "$EDITOR" +3 "$TODO_FILE"
+          cd "$NOTES_DIRECTORY"
           git add "$TODO_FILE"
           git commit -m "Update TODOs"
           git push
