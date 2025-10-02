@@ -9,7 +9,7 @@ pkgs.writeShellApplication {
   ];
 
   text = ''
-    # Update all top-level Git repository clones within my Code directories to their
+    # Update all top-level Git repository clones within my code directories to their
     # latest version.
 
     dirs=$(find "$XDG_REPOS_DIR" -mindepth 2 -maxdepth 3 -type d -name .git -not -path '*/*.old/*')

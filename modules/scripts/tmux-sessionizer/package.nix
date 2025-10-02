@@ -49,8 +49,8 @@
             selected=$1
           else
             items=$(
-              find "$HOME/Code" -maxdepth 3 -mindepth 1 -type d
-              find "$HOME/Documents" -maxdepth 1 -mindepth 1 -type d
+              find "$XDG_REPOS_DIR" -maxdepth 3 -mindepth 1 -type d
+              find "$XDG_DOCUMENTS_DIR" -maxdepth 1 -mindepth 1 -type d
               find "$HOME/tmp" -maxdepth 1 -type d
             )
 

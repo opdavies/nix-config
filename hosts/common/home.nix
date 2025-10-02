@@ -90,7 +90,7 @@ in
       enable = true;
 
       extraConfig = {
-        XDG_REPOS_DIR = "${config.home.homeDirectory}/Code";
+        XDG_REPOS_DIR = "${config.home.homeDirectory}/Repos";
       };
     };
   };
