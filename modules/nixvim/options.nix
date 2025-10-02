@@ -1,6 +1,5 @@
 {
   flake.modules.nixvim.custom.opts = {
-    cmdheight = 0;
     expandtab = true;
     exrc = true;
     foldlevel = 1;
