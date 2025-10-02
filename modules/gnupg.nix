@@ -1,6 +1,6 @@
 {
   flake.modules = {
-    nixos.pc =
+    nixos.base =
       { pkgs, ... }:
       {
         security.pam.services.login.gnupg.enable = true;

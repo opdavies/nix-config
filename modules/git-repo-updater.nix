@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.nixos.pc =
+  flake.modules.nixos.base =
     { system, ... }:
     {
       environment.systemPackages = [
