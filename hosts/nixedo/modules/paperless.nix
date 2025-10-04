@@ -43,7 +43,7 @@ in
         enable = true;
 
         dataDir = "/mnt/media/${service}";
-        domain = "https://${cfg.url}";
+        domain = cfg.url;
       };
 
       nginx.virtualHosts."${cfg.url}" = {
