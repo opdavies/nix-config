@@ -14,7 +14,7 @@ in
           coreutils
         ];
 
-        text = ''tail "$XDG_DOCUMENTS_DIR/wiki/2-areas/health-fitness/weight.csv"'';
+        text = ''tail "$XDG_DOCUMENTS_DIR/notes/2-areas/health-fitness/weight.csv"'';
       };
     };
 

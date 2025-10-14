@@ -63,7 +63,7 @@
 
     bind-key -r f run-shell "tmux new-window tmux-sessionizer"
 
-    bind-key -r D new-window -c "#{pane_current_path}" "[[ -e TODO.md ]] && nvim TODO.md || nvim ~/Documents/wiki/todo.txt"
-    bind-key -r W split-window -h -c ~/Documents/wiki "nvim '+Telescope find_files'"
+    bind-key -r D new-window -c "#{pane_current_path}" "[[ -e TODO.md ]] && nvim TODO.md || nvim ~/Documents/notes/todo.txt"
+    bind-key -r W split-window -h -c ~/Documents/notes "nvim '+Telescope find_files'"
   '';
 }

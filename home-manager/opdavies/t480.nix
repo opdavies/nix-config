@@ -8,7 +8,7 @@
       in
       {
         "wiki-push" =
-          "rsync -avzP ${documents}/wiki nixedo.oliverdavies.uk:${documents} --delete --delete-after";
+          "rsync -avzP ${documents}/notes nixedo.oliverdavies.uk:${documents} --delete --delete-after";
       };
   };
 

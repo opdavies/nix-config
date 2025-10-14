@@ -17,7 +17,7 @@ in
         ];
 
         text = ''
-          echo "$(today2),$1" >> "$XDG_DOCUMENTS_DIR/wiki/2-areas/health-fitness/weight.csv"
+          echo "$(today2),$1" >> "$XDG_DOCUMENTS_DIR/notes/2-areas/health-fitness/weight.csv"
 
           weight
         '';
