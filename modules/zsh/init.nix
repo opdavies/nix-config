@@ -52,7 +52,7 @@
           command yt-dlp --paths ~/Videos "$@"
         }
 
-        bindkey -s ^f "tmux-sessionizer\n"
+        bindkey -s ^f "start-tmux\n"
         bindkey -s ^v "nvim\n"
 
         setopt auto_cd
