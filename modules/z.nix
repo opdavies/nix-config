@@ -1,27 +1,13 @@
 { inputs, withSystem, ... }:
 
 let
-  name = "zet";
+  name = "z";
 in
 {
   perSystem =
     { pkgs, ... }:
     {
-      packages.${name} = pkgs.buildGoModule {
-        inherit name;
-
-        runtimeInputs = with pkgs; [
-          git
-        ];
-
-        src = inputs.zet;
-
-        vendorHash = "sha256-pprnK2JKmPuR3Q+F8+vMDEdowlb3oX4BOOzW8NGOqgs=";
-
-        postInstall = ''
-          mv $out/bin/cmd-${name} $out/bin/${name}
-        '';
-      };
+      packages.${name} = inputs.${name}.packages.${pkgs.system}.default;
     };
 
   flake.modules.homeManager.base =

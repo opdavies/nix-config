@@ -3,6 +3,9 @@
     { config, pkgs, ... }:
     {
       programs.zsh.initContent = ''
+        # Completions
+        source <(z completion zsh)
+
         background() {
           for ((i=2;i<=$#;i++)); do
             ''${@[1]} ''${@[$i]} &> /dev/null &

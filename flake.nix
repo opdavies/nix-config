@@ -88,9 +88,10 @@
       url = "github:lukesmithxyz/voidrice";
     };
 
-    zet = {
-      flake = false;
-      url = "git+https://code.oliverdavies.uk/opdavies/cmd-zet";
+    z = {
+      inputs.flake-parts.follows = "flake-parts";
+      inputs.nixpkgs.follows = "nixpkgs";
+      url = "git+https://code.oliverdavies.uk/opdavies/z";
     };
   };
 
