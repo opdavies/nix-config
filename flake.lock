@@ -39,22 +39,6 @@
         "type": "github"
       }
     },
-    "conf-vim": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1507549264,
-        "narHash": "sha256-AjiTJsoim0BAnyfqk1IQzNsa6jhFM2+A66E7q9sJqz0=",
-        "owner": "tjdevries",
-        "repo": "conf.vim",
-        "rev": "a716df0fd5d7ba558c07dac2e07f05d5eba11afb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tjdevries",
-        "repo": "conf.vim",
-        "type": "github"
-      }
-    },
     "darwin": {
       "inputs": {
         "nixpkgs": [
@@ -133,22 +117,6 @@
       "original": {
         "owner": "nix-community",
         "repo": "disko",
-        "type": "github"
-      }
-    },
-    "edit-alternate-vim": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1635180789,
-        "narHash": "sha256-mEKnqYAhgrdxPRoKf4S4yYecdFIHGg8bDxpqPuC1+S4=",
-        "owner": "tjdevries",
-        "repo": "edit_alternate.vim",
-        "rev": "ef3019115d9bb7ffd691d2859eda213dd99e0b0a",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tjdevries",
-        "repo": "edit_alternate.vim",
         "type": "github"
       }
     },
@@ -493,9 +461,7 @@
       "inputs": {
         "agenix": "agenix",
         "bop-scripts": "bop-scripts",
-        "conf-vim": "conf-vim",
         "disko": "disko",
-        "edit-alternate-vim": "edit-alternate-vim",
         "flake-parts": "flake-parts",
         "git-repo-updater": "git-repo-updater",
         "home-manager": "home-manager_2",
@@ -507,8 +473,6 @@
         "nixvim": "nixvim",
         "nur": "nur",
         "rwxrob-dot": "rwxrob-dot",
-        "standard-vim": "standard-vim",
-        "vim-heritage": "vim-heritage",
         "vim-textobj-xmlattr": "vim-textobj-xmlattr",
         "voidrice": "voidrice",
         "z": "z"
@@ -527,22 +491,6 @@
       "original": {
         "owner": "rwxrob",
         "repo": "dot",
-        "type": "github"
-      }
-    },
-    "standard-vim": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1539613748,
-        "narHash": "sha256-9VwkvV1Dv6cE4uDkPp36DozjWJOclDR883yDMYw000E=",
-        "owner": "tjdevries",
-        "repo": "standard.vim",
-        "rev": "b333ef9a9cf6cf66536deda017a542843613fa75",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tjdevries",
-        "repo": "standard.vim",
         "type": "github"
       }
     },
@@ -591,22 +539,6 @@
         "type": "github"
       }
     },
-    "vim-heritage": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1716350150,
-        "narHash": "sha256-YzqP2+Go8bW3heFyzzcS/91LrMkwjpZ89+ptrjjBKrM=",
-        "owner": "jessarcher",
-        "repo": "vim-heritage",
-        "rev": "574baeb0679681a710adce5110a0d8b2ae1c2637",
-        "type": "github"
-      },
-      "original": {
-        "owner": "jessarcher",
-        "repo": "vim-heritage",
-        "type": "github"
-      }
-    },
     "vim-textobj-xmlattr": {
       "flake": false,
       "locked": {
@@ -650,11 +582,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1761387244,
-        "narHash": "sha256-7w7GrOJzi7giQW8SsmTk8UwP6hEHMEKrCInW2pvPHlw=",
+        "lastModified": 1761392501,
+        "narHash": "sha256-aZiC/FtmjQ4K9T7YrdQIMYo9mmHXnqYCNHvxCrhoAVg=",
         "ref": "refs/heads/main",
-        "rev": "af97f36b65b5b6f4c3305205c442ac5aad1a2d01",
-        "revCount": 105,
+        "rev": "614e80b0d722b0a02dbda301e7e89b285c342a49",
+        "revCount": 107,
         "type": "git",
         "url": "https://code.oliverdavies.uk/opdavies/z"
       },

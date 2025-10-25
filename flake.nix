@@ -10,19 +10,9 @@
       url = "github:breadonpenguins/scripts";
     };
 
-    conf-vim = {
-      flake = false;
-      url = "github:tjdevries/conf.vim";
-    };
-
     disko = {
       inputs.nixpkgs.follows = "nixpkgs";
       url = "github:nix-community/disko";
-    };
-
-    edit-alternate-vim = {
-      flake = false;
-      url = "github:tjdevries/edit_alternate.vim";
     };
 
     flake-parts.url = "github:hercules-ci/flake-parts";
@@ -66,16 +56,6 @@
     rwxrob-dot = {
       flake = false;
       url = "github:rwxrob/dot";
-    };
-
-    standard-vim = {
-      flake = false;
-      url = "github:tjdevries/standard.vim";
-    };
-
-    vim-heritage = {
-      flake = false;
-      url = "github:jessarcher/vim-heritage";
     };
 
     vim-textobj-xmlattr = {
