@@ -18,7 +18,7 @@ in
       ];
 
       home.sessionVariables = {
-        ZET_DIRECTORY = "${config.home.sessionVariables.NOTES_DIRECTORY}/${name}";
+        ZET_DIRECTORY = "${config.home.sessionVariables.NOTES_DIRECTORY}/zet";
       };
     };
 }
