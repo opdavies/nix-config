@@ -43,7 +43,7 @@
     }
 
     {
-      action = "<cmd>silent !tmux new-window tmux-sessionizer<CR>";
+      action = "<cmd>silent !tmux new-window start-tmux<CR>";
       key = "<C-f>";
       options.silent = true;
     }

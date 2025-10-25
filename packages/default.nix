@@ -28,7 +28,6 @@ in
   tag-release = callPackage ./tag-release.nix { };
   time-until = callPackage ./time-until.nix { };
   timer = callPackage ./timer.nix { };
-  tmux-sessionizer = callPackage ./tmux-sessionizer { };
   unmounter = callPackage ./unmounter.nix { };
   update-all-git-repos = callPackage ./update-all-git-repos.nix { };
   vic = callPackage ./vic.nix { inherit inputs; };
