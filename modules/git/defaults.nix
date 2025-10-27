@@ -2,7 +2,7 @@
   flake.modules.homeManager.base =
     { config, ... }:
     {
-      programs.git.extraConfig = {
+      programs.git.settings = {
         branch = {
           autosetupmerge = true;
           autosetuprebase = "always";
