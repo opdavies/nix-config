@@ -16,9 +16,9 @@ in
         ];
 
         text = ''
-          selected="$(z tmux session list | fzf)"
+          selected="$(z tmux list | fzf)"
 
-          [[ -n $selected ]] && z tmux session connect "$selected"
+          [[ -n $selected ]] && z tmux connect "$selected"
         '';
       };
     };
