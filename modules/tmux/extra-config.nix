@@ -62,6 +62,7 @@
     bind l select-pane -R
 
     bind-key -r f run-shell "tmux new-window start-tmux"
+    bind-key -r g run-shell "tmux new-window open-repo-url"
 
     bind-key -r D new-window -c "#{pane_current_path}" "[[ -e TODO.md ]] && nvim TODO.md || nvim ~/Documents/notes/todo.txt"
     bind-key -r W split-window -h -c ~/Documents/notes "nvim '+Telescope find_files'"

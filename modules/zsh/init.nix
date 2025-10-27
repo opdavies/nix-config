@@ -56,6 +56,7 @@
         }
 
         bindkey -s ^f "start-tmux\n"
+        bindkey -s ^g "open-repo-url\n"
         bindkey -s ^v "nvim\n"
 
         setopt auto_cd
