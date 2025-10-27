@@ -17,7 +17,7 @@
 
           installPhase = ''
             mkdir -p $out/bin
-            cp $src/${pname} $out/bin
+            cp $src/shortcuts-menus/sys $out/bin/${pname}
             chmod +x $out/bin/${pname}
           '';
         })
