@@ -2,10 +2,10 @@
 
 {
   flake.modules.nixos.base =
-    { system, ... }:
+    { pkgs, ... }:
     {
       environment.systemPackages = [
-        inputs.git-repo-updater.packages.${system}.default
+        inputs.git-repo-updater.packages.${pkgs.stdenv.hostPlatform.system}.default
       ];
     };
 }

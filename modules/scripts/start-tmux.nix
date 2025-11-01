@@ -12,7 +12,7 @@ in
 
         runtimeInputs = with pkgs; [
           fzf
-          inputs.z.packages.${pkgs.system}.default
+          inputs.z.packages.${pkgs.stdenv.hostPlatform.system}.default
         ];
 
         text = ''
@@ -27,7 +27,7 @@ in
     { pkgs, ... }:
     {
       home.packages = [
-        (withSystem pkgs.system (psArgs: psArgs.config.packages.${name}))
+        (withSystem pkgs.stdenv.hostPlatform.system (psArgs: psArgs.config.packages.${name}))
       ];
     };
 }

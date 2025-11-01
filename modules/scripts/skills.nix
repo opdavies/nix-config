@@ -20,7 +20,7 @@ in
     { config, pkgs, ... }:
     {
       home.packages = [
-        (withSystem pkgs.system (psArgs: psArgs.config.packages.${name}))
+        (withSystem pkgs.stdenv.hostPlatform.system (psArgs: psArgs.config.packages.${name}))
       ];
 
       home.sessionVariables.SKILLS_FILE = "${config.home.sessionVariables.NOTES_DIRECTORY}/2-areas/skills.csv";

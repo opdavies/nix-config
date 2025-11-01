@@ -47,7 +47,7 @@
     { pkgs, ... }:
     {
       home.packages = [
-        (withSystem pkgs.system (psArgs: psArgs.config.packages.clone))
+        (withSystem pkgs.stdenv.hostPlatform.system (psArgs: psArgs.config.packages.clone))
       ];
     };
 }
