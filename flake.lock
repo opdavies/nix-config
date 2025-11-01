@@ -421,11 +421,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1762009359,
-        "narHash": "sha256-d6nVA9FRfgvLubgkRSut2OZHMC1dj+2oZPkEF65cPd8=",
+        "lastModified": 1762024599,
+        "narHash": "sha256-bdC2Y1/wTa6VbOUyCDsHbL0UAi8M/nZUEEf6Omyko88=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "024437792c0750dfab885880a193e81b44997034",
+        "rev": "64d040646b791571b0e3658bb934c7ce78c482bb",
         "type": "github"
       },
       "original": {
@@ -582,11 +582,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1762010154,
-        "narHash": "sha256-kGXtP2pRDAJcSc8N1yqXyvfggu9Ad/I2+5eAUAOYyRs=",
+        "lastModified": 1762020296,
+        "narHash": "sha256-vj15AivZ75IgBN1vrWtnEWfqpkrAl/9ZbSaSNXSqroQ=",
         "ref": "refs/heads/main",
-        "rev": "e3a615a6109bfc5a4c90530ba0a9b46b287a6a83",
-        "revCount": 132,
+        "rev": "84a52cef98273501469a066a26daeefbfb6fa50f",
+        "revCount": 134,
         "type": "git",
         "url": "https://code.oliverdavies.uk/opdavies/z"
       },
