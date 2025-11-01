@@ -2,7 +2,6 @@
   services.jellyfin = {
     enable = true;
 
-    configDir = "/mnt/media/jellyfin";
     group = "media";
     openFirewall = true;
   };
