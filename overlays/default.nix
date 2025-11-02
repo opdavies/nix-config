@@ -11,6 +11,7 @@
 
   modifications = final: prev: {
     dwm = import ./mods/dwm { inherit prev; };
+    st = import ./mods/st { inherit prev; };
   };
 
   stable-packages = final: _prev: {

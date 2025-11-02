@@ -28,8 +28,7 @@
           runtimeInputs = with pkgs; [
             dmenu
             inputs.z.packages.${pkgs.stdenv.hostPlatform.system}.default
-
-            # TODO: ensure st is installed and that my version is used.
+            st
           ];
         })
       ];
