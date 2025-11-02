@@ -5,9 +5,9 @@
     )
 
     (defvar
-      tap-time 150
       hold-time 200
       hold-time-slow 300
+      tap-time 150
     )
 
     (defalias
