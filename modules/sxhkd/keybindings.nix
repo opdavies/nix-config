@@ -13,6 +13,7 @@
         "super + shift + i" =
           "${pkgs.xdotool}/bin/xdotool type $(cat ~/.local/share/snippets.txt | grep -v '^#' | grep -v '^$' | sort | dmenu -i -l 50 | cut -d' ' -f1)";
         "super + shift + p" = "${lib.getExe pkgs.passmenu-otp} -i";
+        "super + shift + v" = "dmenu_mpv";
         "super + x; {1, 2, 3, 4}" = "st {notes, newsboat, nmtui, bluetuith}";
         "{_, shift +, super +}XF86MonBrightness{Down,Up}" =
           "${lib.getExe pkgs.brightnessctl} set {5%-,10%-,10%,+5%,+10%,100%} --quiet";
