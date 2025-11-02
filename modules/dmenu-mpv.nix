@@ -7,7 +7,7 @@
           name = "dmenu_mpv";
 
           text = ''
-            selected="$(find "$HOME/Videos" -type f | dmenu -l 15)"
+            selected="$(find "$HOME/Videos" -type f | dmenu -i -l 15)"
 
             if [[ -n "$selected" ]]; then
               mpv --speed=1.5 "$selected" >/dev/null 2>&1
