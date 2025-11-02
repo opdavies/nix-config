@@ -9,7 +9,7 @@
           name = "dmenu_tmux";
 
           text = ''
-            selected="$(z tmux list | dmenu -l 20)" || exit 0
+            selected="$(z tmux list | dmenu -l 40)" || exit 0
 
             if tmux list-sessions >/dev/null 2>&1; then
               if pgrep -x st >/dev/null; then
