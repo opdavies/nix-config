@@ -25,6 +25,11 @@ in
   ]
   ++ [ users.opdavies ];
 
+  "secrets/freshrss-password-file.age".publicKeys = [
+    hosts.nixedo
+  ]
+  ++ [ users.opdavies ];
+
   "secrets/peertube-env.age".publicKeys = [
     hosts.nixedo
   ]

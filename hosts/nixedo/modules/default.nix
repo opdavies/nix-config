@@ -23,6 +23,7 @@ with lib;
     ./cloudflared.nix
     ./containers
     ./forgejo.nix
+    ./freshrss.nix
     ./home-assistant.nix
     ./immich.nix
     ./jellyfin.nix
