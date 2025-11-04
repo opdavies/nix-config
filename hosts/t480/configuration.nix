@@ -94,4 +94,10 @@
     xsel
     yt-dlp
   ];
+
+  services.logind.settings.Login = {
+    HandleLidSwitch = "supend-then-hibernate";
+    HandleLidSwitchExternalPower = "ignore";
+    HandlePowerKey = "supend-then-hibernate";
+  };
 }
