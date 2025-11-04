@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 
-{ inputs, pkgs, ... }:
+{ inputs, lib, pkgs, ... }:
 
 {
   imports = [
@@ -48,4 +48,6 @@
     tree
     vim
   ];
+
+  security.sudo-rs.enable = lib.mkForce false;
 }
