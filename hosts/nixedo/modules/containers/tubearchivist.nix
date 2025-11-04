@@ -53,6 +53,7 @@ in
 
     virtualisation.oci-containers.containers."archivist-es" = {
       image = "bbilly1/tubearchivist-es";
+      pull = "newer";
 
       environment = {
         "ES_JAVA_OPTS" = "-Xms1g -Xmx1g";
@@ -155,6 +156,7 @@ in
 
     virtualisation.oci-containers.containers."tubearchivist" = {
       image = "bbilly1/tubearchivist";
+      pull = "newer";
 
       environment = {
         "ES_URL" = "http://archivist-es:9200";
