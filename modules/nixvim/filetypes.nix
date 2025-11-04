@@ -7,6 +7,7 @@
       module = "php";
       neon = "yaml";
       pcss = "scss";
+      tf = "terraform";
       theme = "php";
     };
 
