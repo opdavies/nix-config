@@ -11,7 +11,6 @@
     ./hardware-configuration.nix
     ./cron.nix
     ./neomutt.nix
-    ./newsboat
     ./secrets.nix
     ./xserver.nix
 
