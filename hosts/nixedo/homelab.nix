@@ -10,7 +10,6 @@
       audiobookshelf.enable = true;
       home-assistant.enable = true;
       homepage-dashboard.enable = true;
-      jitsi.enable = true;
       paperless.enable = true;
       peertube.enable = true;
       tubearchivist.enable = true;
