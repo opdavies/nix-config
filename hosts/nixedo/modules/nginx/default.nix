@@ -52,7 +52,7 @@ in
   users.users.${config.services.nginx.user}.extraGroups = [ "acme" ];
 
   imports = [
+    ./oliverdavies.uk
     ./ponthirtaekwondo.co.uk.nix
-    ./www.oliverdavies.uk
   ];
 }
