@@ -13,7 +13,7 @@ let
   service = "tubearchivist";
   homelab = config.homelab;
 
-  port = homelab.ports.${service};
+  port = homelab.ports.services.${service};
 in
 {
   options.homelab.services.${service} = {

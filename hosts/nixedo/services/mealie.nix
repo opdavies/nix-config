@@ -10,7 +10,7 @@ in
 
     database.createLocally = true;
 
-    port = ports.mealie;
+    port = ports.services.mealie;
 
     settings.ALLOW_SIGNUP = "false";
   };

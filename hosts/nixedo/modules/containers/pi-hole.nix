@@ -2,7 +2,7 @@
 
 let
   service = "pihole";
-  port = config.homelab.ports.${service};
+  port = config.homelab.ports.services.${service};
 in
 {
   virtualisation.oci-containers.containers.${service} = {

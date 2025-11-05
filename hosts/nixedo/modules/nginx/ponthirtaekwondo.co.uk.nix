@@ -3,7 +3,7 @@
 let
   name = "ponthirtaekwondo.co.uk";
   ports = config.homelab.ports;
-  port = ports.nginx-ponthir-taekwondo;
+  port = ports.nginx.ponthir-taekwondo;
 in
 {
   security.acme.certs = {

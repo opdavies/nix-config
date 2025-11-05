@@ -2,7 +2,7 @@
 
 let
   ports = config.homelab.ports;
-  port = ports.nginx-website-sculpin;
+  port = ports.nginx.website-sculpin;
 
   redirects = builtins.concatStringsSep "\n" (
     map (r: "rewrite ^${r.from}/?$ ${r.to} redirect;") (import ./redirects.nix)
@@ -26,7 +26,7 @@ let
       "themes/custom/opdavies"
     ];
 
-    port = ports.nginx-website-tome;
+    port = ports.nginx.website-tome;
   };
 
   tomeLocations = builtins.listToAttrs (

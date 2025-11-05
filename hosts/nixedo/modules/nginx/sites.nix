@@ -5,7 +5,7 @@ let
     name: overrides:
     let
       root = "/var/www/vhosts/${name}" + (overrides.rootSuffix or "");
-      port = ports."nginx-${name}";
+      port = ports.nginx.${name};
       url = "${name}.oliverdavies.uk";
     in
     { inherit port root url; } // overrides;
