@@ -15,26 +15,6 @@ in
       default = "home.${homelab.domain}";
       type = types.str;
     };
-
-    homepage.name = mkOption {
-      default = "Home Assisant";
-      type = types.str;
-    };
-
-    homepage.description = mkOption {
-      default = "Open source home automation that puts local control and privacy first.";
-      type = types.str;
-    };
-
-    homepage.icon = mkOption {
-      default = "home-assistant";
-      type = types.str;
-    };
-
-    homepage.category = mkOption {
-      default = "Services";
-      type = types.str;
-    };
   };
 
   config = mkIf cfg.enable {

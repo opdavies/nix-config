@@ -7,7 +7,6 @@
 
 {
   imports = [
-    ./homepage
     ./mealie.nix
     ./samba.nix
     ./uptime-kuma.nix
