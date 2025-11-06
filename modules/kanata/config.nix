@@ -12,14 +12,14 @@
 
     (defalias
       escctrl (tap-hold 100 100 esc lctl)
-      a (tap-hold $tap-time $hold-time-slow a lmet)
+      a (tap-hold $tap-time $hold-time-slow a lsft)
       s (tap-hold $tap-time $hold-time-slow s lalt)
-      d (tap-hold $tap-time $hold-time d lsft)
-      f (tap-hold $tap-time $hold-time f lctl)
-      j (tap-hold $tap-time $hold-time j rctl)
-      k (tap-hold $tap-time $hold-time k rsft)
+      d (tap-hold $tap-time $hold-time d lctl)
+      f (tap-hold $tap-time $hold-time f lmet)
+      j (tap-hold $tap-time $hold-time j rmet)
+      k (tap-hold $tap-time $hold-time k rctl)
       l (tap-hold $tap-time $hold-time-slow l ralt)
-      ; (tap-hold $tap-time $hold-time-slow ; rmet)
+      ; (tap-hold $tap-time $hold-time-slow ; rsft)
     )
 
     (deflayer base
