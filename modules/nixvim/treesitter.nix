@@ -11,6 +11,7 @@
             comment
             css
             csv
+            devicetree
             dockerfile
             gitattributes
             gitignore
