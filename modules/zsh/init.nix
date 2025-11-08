@@ -1,3 +1,5 @@
+{ lib, ... }:
+
 {
   flake.modules.homeManager.base =
     { config, pkgs, ... }:
@@ -45,6 +47,10 @@
 
         ttyper() {
           command ${pkgs.ttyper}/bin/ttyper --language english1000 --words 50 "''${@}"
+        }
+
+        watchexec() {
+          ${lib.getExe pkgs.watchexec} --clear "$@"
         }
 
         weather() {
