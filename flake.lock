@@ -197,11 +197,11 @@
         "rev": "19591ad8e1f3c261e84b487307c8534dd67a3707",
         "revCount": 37,
         "type": "git",
-        "url": "https://code.oliverdavies.uk/opdavies/git-repo-updater"
+        "url": "https://git.oliverdavies.uk/opdavies/git-repo-updater"
       },
       "original": {
         "type": "git",
-        "url": "https://code.oliverdavies.uk/opdavies/git-repo-updater"
+        "url": "https://git.oliverdavies.uk/opdavies/git-repo-updater"
       }
     },
     "home-manager": {
@@ -588,11 +588,11 @@
         "rev": "2e92d07eb740acce9ebadacd0507bda33521e04b",
         "revCount": 156,
         "type": "git",
-        "url": "https://code.oliverdavies.uk/opdavies/z"
+        "url": "https://git.oliverdavies.uk/opdavies/z"
       },
       "original": {
         "type": "git",
-        "url": "https://code.oliverdavies.uk/opdavies/z"
+        "url": "https://git.oliverdavies.uk/opdavies/z"
       }
     }
   },

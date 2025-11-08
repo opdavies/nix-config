@@ -7,7 +7,7 @@
 
     settings = {
       server = {
-        DOMAIN = "code.oliverdavies.uk";
+        DOMAIN = "git.oliverdavies.uk";
         LANDING_PAGE = "explore";
         ROOT_URL = "https://${config.services.forgejo.settings.server.DOMAIN}";
         SSH_DOMAIN = "ssh.oliverdavies.uk";

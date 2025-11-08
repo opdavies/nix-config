@@ -20,7 +20,7 @@
             domain="''${BASH_REMATCH[2]}"
 
             if [[ "$domain" == "ssh.oliverdavies.uk" ]]; then
-              domain="code.oliverdavies.uk"
+              domain="git.oliverdavies.uk"
             fi
 
             user="''${BASH_REMATCH[3]}"

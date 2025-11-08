@@ -21,7 +21,7 @@
       inputs.flake-parts.follows = "flake-parts";
       inputs.import-tree.follows = "import-tree";
       inputs.nixpkgs.follows = "nixpkgs";
-      url = "git+https://code.oliverdavies.uk/opdavies/git-repo-updater";
+      url = "git+https://git.oliverdavies.uk/opdavies/git-repo-updater";
     };
 
     home-manager = {
@@ -71,7 +71,7 @@
     z = {
       inputs.flake-parts.follows = "flake-parts";
       inputs.nixpkgs.follows = "nixpkgs";
-      url = "git+https://code.oliverdavies.uk/opdavies/z";
+      url = "git+https://git.oliverdavies.uk/opdavies/z";
     };
   };
 
