@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos.pc.services.kanata.enable = false;
+  flake.modules.nixos.pc.services.kanata.enable = true;
 }
