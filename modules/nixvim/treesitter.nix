@@ -42,7 +42,10 @@
             yaml
           ];
 
-          settings.highlight.enable = true;
+          settings = {
+            highlight.enable = true;
+            indent.enable = true;
+          };
         };
 
         treesitter-textobjects.enable = true;
