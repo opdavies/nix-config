@@ -12,18 +12,20 @@ let
     root = "/var/www/vhosts/website-tome";
 
     paths = [
+      "core"
+      "sites/default/files"
+      "themes/custom/opdavies"
+
+      # TODO: move back to Sculpin.
       "archive"
       "automated-testing"
-      "core"
       "daily/.+"
       "examples"
       "homelab"
       "podcast"
       "rss/bb.xml"
       "rss/daily.xml"
-      "sites/default/files"
       "testing"
-      "themes/custom/opdavies"
     ];
 
     port = ports.nginx.website-tome;
