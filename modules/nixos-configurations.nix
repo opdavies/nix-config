@@ -32,7 +32,7 @@
             ++ (
               # TODO: remove once everything has bee moved to modules.
               if builtins.pathExists "${self}/hosts/${hostname}/configuration.nix" then
-                "${self}/hosts/${hostname}/configuration.nix"
+                [ "${self}/hosts/${hostname}/configuration.nix" ]
               else
                 [ ]
             )

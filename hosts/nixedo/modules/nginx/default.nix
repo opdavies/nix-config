@@ -53,6 +53,5 @@ in
 
   imports = [
     ./oliverdavies.uk
-    ./ponthirtaekwondo.co.uk.nix
   ];
 }
