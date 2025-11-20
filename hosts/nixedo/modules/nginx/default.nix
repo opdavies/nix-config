@@ -50,8 +50,4 @@ in
   };
 
   users.users.${config.services.nginx.user}.extraGroups = [ "acme" ];
-
-  imports = [
-    ./oliverdavies.uk
-  ];
 }

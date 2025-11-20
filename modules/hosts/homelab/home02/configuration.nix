@@ -5,6 +5,7 @@
     imports = with inputs.self.modules.nixos; [
       inputs.agenix.nixosModules.default
 
+      nginx-oliverdavies-uk
       nginx-ponthir-taekwondo
     ];
 
