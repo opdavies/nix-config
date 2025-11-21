@@ -96,5 +96,7 @@
         clear
         ${lib.getExe pkgs.fastfetch}
       '';
+
+      services.fail2ban.enable = true;
     };
 }
