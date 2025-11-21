@@ -47,6 +47,11 @@
     in
     {
       nixosConfigurations = {
+        home01 = mkHost {
+          hostname = "home01";
+          stateVersion = "25.05";
+        };
+
         home02 = mkHost {
           hostname = "home02";
           stateVersion = "25.05";
