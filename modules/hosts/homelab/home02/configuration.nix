@@ -9,7 +9,22 @@
 
         nginx-oliverdavies-uk
         nginx-ponthir-taekwondo
+        server-forgejo
       ];
+
+      homelab.services =
+        let
+          cloudflareTunnelId = "c1537889-81ac-4d41-b80d-9657f8db30c7";
+        in
+        {
+          forgejo = {
+            inherit cloudflareTunnelId;
+
+            domain = "git.oliverdavies.uk";
+            enable = true;
+            sshDomain = "ssh.oliverdavies.uk";
+          };
+        };
 
       nix.settings = {
         auto-optimise-store = true;
