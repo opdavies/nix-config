@@ -5,7 +5,10 @@
     { pkgs, ... }:
     {
       imports = with inputs.self.modules.nixos; [
+        server-jellyfin
       ];
+
+      homelab.services.jellyfin.enable = true;
 
       nix.settings = {
         auto-optimise-store = true;
