@@ -75,5 +75,9 @@
         clear
         ${lib.getExe pkgs.fastfetch}
       '';
+
+      environment.systemPackages = with pkgs; [
+        cryptsetup
+      ];
     };
 }
