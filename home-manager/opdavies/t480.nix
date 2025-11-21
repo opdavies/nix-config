@@ -21,7 +21,6 @@
     qrencode
     mounter
     move-firefox-screenshots
-    set-background
     tag-release
     time-until
     timer

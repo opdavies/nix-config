@@ -24,7 +24,6 @@ in
   mounter = callPackage ./mounter.nix { };
   move-firefox-screenshots = callPackage ./move-firefox-screenshots.nix { };
   passmenu-otp = callPackage ./passmenu-otp.nix { };
-  set-background = callPackage ./set-background.nix { };
   tag-release = callPackage ./tag-release.nix { };
   time-until = callPackage ./time-until.nix { };
   timer = callPackage ./timer.nix { };

@@ -15,7 +15,6 @@
         poweralertd
         slock
         xdotool
-        xwallpaper
       ];
     };
 }

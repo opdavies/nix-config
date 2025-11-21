@@ -1,6 +1,5 @@
 systemctl --user import-environment DISPLAY
 poweralertd -s &
-set-background &
 dwmblocks &
 gammastep &
 
