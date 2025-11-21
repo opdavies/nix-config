@@ -82,7 +82,7 @@
           "wheel"
         ];
         packages = [ ];
-        shell= pkgs.zsh;
+        shell = pkgs.zsh;
       };
 
       nixpkgs.config.allowUnfree = true;
