@@ -10,7 +10,6 @@
 
     ./hardware-configuration.nix
     ./cron.nix
-    ./neomutt.nix
     ./secrets.nix
     ./xserver.nix
 
