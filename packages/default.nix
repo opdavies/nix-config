@@ -16,7 +16,6 @@ in
   build-glove80 = callPackage ./build-glove80.nix { };
   count-tags = callPackage ./count-tags.nix { };
   create-script = callPackage ./create-script.nix { };
-  dev-commit = callPackage ./dev-commit.nix { };
   get-tags = callPackage ./get-tags.nix { };
   git-exclude = callPackage ./git-exclude.nix { };
   git-graph = callPackage ./git-graph.nix { };
