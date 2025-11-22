@@ -1,7 +1,13 @@
+{ inputs, ... }:
+
 {
   flake.modules.nixos."nixosConfigurations/lemp11" =
-    { pkgs,stateVersion, ... }:
+    { pkgs, stateVersion, ... }:
     {
+      imports = with inputs.self.modules.nixos; [
+        cinnamon-desktop
+      ];
+
       boot.loader.systemd-boot.enable = true;
       boot.loader.efi.canTouchEfiVariables = true;
 
@@ -26,9 +32,6 @@
         LC_TELEPHONE = "en_GB.UTF-8";
         LC_TIME = "en_GB.UTF-8";
       };
-
-      services.xserver.enable = true;
-      services.xserver.desktopManager.cinnamon.enable = true;
 
       services.xserver.xkb = {
         layout = "gb";
