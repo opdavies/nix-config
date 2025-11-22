@@ -57,6 +57,11 @@
           stateVersion = "25.05";
         };
 
+        lemp11 = mkHost {
+          hostname = "lemp11";
+          stateVersion = "25.05";
+        };
+
         nixedo = mkHost {
           hostname = "nixedo";
           stateVersion = "24.11";
