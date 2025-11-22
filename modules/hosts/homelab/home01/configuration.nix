@@ -6,6 +6,7 @@
     {
       imports = with inputs.self.modules.nixos; [
         server-jellyfin
+        user-eric
       ];
 
       homelab.services.jellyfin.enable = true;
