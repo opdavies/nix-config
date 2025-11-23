@@ -9,7 +9,7 @@
           runtimeInputs = with pkgs; [ sysstat ];
 
           text = ''
-            mpstat | grep -A 5 "%idle" | tail -n 1 | awk -F " " '{printf "%s%% CPU", 100 -  $ 12}'
+            mpstat | grep -A 5 "%idle" | tail -n 1 | awk -F " " '{printf "CPU %.0f%%", 100 - $12}'
           '';
         })
       ];

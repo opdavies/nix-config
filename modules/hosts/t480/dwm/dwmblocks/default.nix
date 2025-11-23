@@ -12,7 +12,7 @@
 
               {"", "status-battery", 60, 0},
 
-              {"", "free -h | awk '/^Mem/ { printf \"%s/%s RAM\\n\", $3, $2 }' | sed 's/i//g'", 30, 0},
+              {"", "status-ram", 10, 0},
 
               {"", "status-cpu", 10, 0},
 
