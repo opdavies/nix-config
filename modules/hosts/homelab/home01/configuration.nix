@@ -10,6 +10,27 @@
         user-eric
       ];
 
+      homelab.services.acme =
+        let
+          domain = "opdavies.uk";
+        in
+        {
+          enable = true;
+
+          extraDomainNames = [
+            config.homelab.services.jellyfin.url
+          ];
+
+          inherit domain;
+        };
+
+      homelab.services.jellyfin = {
+        enable = true;
+
+        useACMEHost = "opdavies.uk";
+        url = "jellyfin.opdavies.uk";
+      };
+
       nix.settings = {
         auto-optimise-store = true;
 
