@@ -51,4 +51,6 @@ in
   ++ [ users.opdavies ];
 
   "secrets/vaultwarden-env.age".publicKeys = [ hosts.nixedo ] ++ [ users.opdavies ];
+
+  "secrets/wifi.age".publicKeys = [ hosts.t480 ] ++ [ users.opdavies ];
 }
