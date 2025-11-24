@@ -26,7 +26,6 @@
                 "code"
                 "eric"
                 "florida-drupalcamp-tailwind-css"
-                "freshrss"
                 "git"
                 "home"
                 "jellyfin"

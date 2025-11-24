@@ -6,6 +6,7 @@
     {
       imports = with inputs.self.modules.nixos; [
         server-acme
+        server-freshrss
         server-jellyfin
         user-eric
       ];
@@ -111,6 +112,7 @@
 
       age.secrets = {
         cloudflare.file = ../../../../secrets/cloudflare.age;
+        freshrss-password-file.file = ../../../../secrets/freshrss-password-file.age;
       };
 
       networking.firewall.allowedTCPPorts = [
