@@ -3,7 +3,8 @@
     { config, ... }:
     let
       domain = "ponthirtaekwondo.co.uk";
-      port = 9099;
+      port = 9098;
+      port2 = 9099;
     in
     {
       security.acme = {
@@ -14,7 +15,10 @@
           domain = "${domain}";
           email = "oliver@oliverdavies.uk";
           environmentFile = config.age.secrets.cloudflare.path;
-          extraDomainNames = [ "www.${domain}" ];
+          extraDomainNames = [
+            "test.${domain}"
+            "www.${domain}"
+          ];
           webroot = null;
         };
       };
@@ -22,8 +26,32 @@
       services.nginx = {
         enable = true;
 
+        virtualHosts."test.${domain}" = {
+          root = "/var/www/vhosts/test.${domain}";
+
+          listen = [
+            {
+              addr = "localhost";
+              port = port2;
+            }
+          ];
+
+          locations."/".tryFiles = "$uri $uri.html $uri/index.html =404";
+
+          extraConfig = ''
+            port_in_redirect off;
+
+            # Remove trailing slashes.
+            rewrite ^/(.*)/$ /$1 permanent;
+          '';
+
+          basicAuth = {
+            test = "test";
+          };
+        };
+
         virtualHosts."www.${domain}" = {
-          root = "/var/www/vhosts/${domain}";
+          root = "/var/www/vhosts/www.${domain}";
 
           listen = [
             {
@@ -50,6 +78,7 @@
         tunnels."c1537889-81ac-4d41-b80d-9657f8db30c7" = {
           credentialsFile = config.age.secrets.cloudflared.path;
           default = "http_status:404";
+          ingress."test.${domain}" = "http://localhost:${toString port2}";
           ingress."www.${domain}" = "http://localhost:${toString port}";
         };
       };
