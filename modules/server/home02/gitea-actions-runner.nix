@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/nixedo" =
+  flake.modules.nixos."nixosConfigurations/home02" =
     { config, pkgs, ... }:
     {
       services.gitea-actions-runner.instances.default = {

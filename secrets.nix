@@ -30,7 +30,7 @@ in
   ++ [ users.opdavies ];
 
   "secrets/forgejo-runner-token.age".publicKeys = [
-    hosts.nixedo
+    hosts.home02
   ]
   ++ [ users.opdavies ];
 
