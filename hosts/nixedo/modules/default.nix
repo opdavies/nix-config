@@ -22,10 +22,8 @@ with lib;
     ./audiobookshelf.nix
     ./cloudflared.nix
     ./containers
-    ./forgejo.nix
     ./home-assistant.nix
     ./immich.nix
-    ./jellyfin.nix
     ./nginx
     ./paperless.nix
     ./peertube.nix
