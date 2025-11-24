@@ -35,7 +35,7 @@ in
   ++ [ users.opdavies ];
 
   "secrets/freshrss-password-file.age".publicKeys = [
-    hosts.nixedo
+    hosts.home01
   ]
   ++ [ users.opdavies ];
 

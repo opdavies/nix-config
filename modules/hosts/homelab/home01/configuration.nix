@@ -18,11 +18,19 @@
           enable = true;
 
           extraDomainNames = [
+            config.homelab.services.freshrss.url
             config.homelab.services.jellyfin.url
           ];
 
           inherit domain;
         };
+
+      homelab.services.freshrss = {
+        enable = true;
+
+        useACMEHost = "opdavies.uk";
+        url = "freshrss.opdavies.uk";
+      };
 
       homelab.services.jellyfin = {
         enable = true;
