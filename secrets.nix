@@ -39,8 +39,13 @@ in
   ]
   ++ [ users.opdavies ];
 
+  "secrets/peertube-postgresql.age".publicKeys = [
+    hosts.home02
+  ]
+  ++ [ users.opdavies ];
+
   "secrets/peertube-env.age".publicKeys = [
-    hosts.nixedo
+    hosts.home02
   ]
   ++ [ users.opdavies ];
 

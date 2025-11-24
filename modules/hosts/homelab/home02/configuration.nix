@@ -10,6 +10,7 @@
         nginx-oliverdavies-uk
         nginx-ponthir-taekwondo
         server-forgejo
+        server-peertube
       ];
 
       homelab.services =
@@ -20,9 +21,18 @@
           forgejo = {
             inherit cloudflareTunnelId;
 
-            domain = "git.oliverdavies.uk";
             enable = true;
+
+            domain = "git.oliverdavies.uk";
             sshDomain = "ssh.oliverdavies.uk";
+          };
+
+          peertube = {
+            inherit cloudflareTunnelId;
+
+            enable = true;
+
+            domain = "videos.oliverdavies.uk";
           };
         };
 
