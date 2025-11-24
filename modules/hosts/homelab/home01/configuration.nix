@@ -2,14 +2,34 @@
 
 {
   flake.modules.nixos."nixosConfigurations/home01" =
-    { pkgs, ... }:
+    { config, pkgs, ... }:
     {
       imports = with inputs.self.modules.nixos; [
+        server-acme
         server-jellyfin
         user-eric
       ];
 
-      homelab.services.jellyfin.enable = true;
+      homelab.services.acme =
+        let
+          domain = "opdavies.uk";
+        in
+        {
+          enable = true;
+
+          extraDomainNames = [
+            config.homelab.services.jellyfin.url
+          ];
+
+          inherit domain;
+        };
+
+      homelab.services.jellyfin = {
+        enable = true;
+
+        useACMEHost = "opdavies.uk";
+        url = "jellyfin.opdavies.uk";
+      };
 
       nix.settings = {
         auto-optimise-store = true;
@@ -79,6 +99,15 @@
 
       environment.systemPackages = with pkgs; [
         cryptsetup
+      ];
+
+      age.secrets = {
+        cloudflare.file = ../../../../secrets/cloudflare.age;
+      };
+
+      networking.firewall.allowedTCPPorts = [
+        80
+        443
       ];
     };
 }
