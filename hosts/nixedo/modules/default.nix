@@ -25,6 +25,5 @@ with lib;
     ./home-assistant.nix
     ./immich.nix
     ./nginx
-    ./paperless.nix
   ];
 }

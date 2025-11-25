@@ -8,6 +8,7 @@
         server-acme
         server-freshrss
         server-jellyfin
+        server-paperless
         user-eric
       ];
 
@@ -38,6 +39,13 @@
 
         useACMEHost = "opdavies.uk";
         url = "jellyfin.opdavies.uk";
+      };
+
+      homelab.services.paperless = {
+        enable = true;
+
+        useACMEHost = "opdavies.uk";
+        url = "paperless.opdavies.uk";
       };
 
       nix.settings = {

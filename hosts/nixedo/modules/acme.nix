@@ -27,7 +27,6 @@
                 "home"
                 "mealie"
                 "nixedo"
-                "paperless"
                 "photos"
                 "phpsw-sculpin-demo"
                 "rebuilding-acquia"
