@@ -26,6 +26,5 @@ with lib;
     ./immich.nix
     ./nginx
     ./paperless.nix
-    ./peertube.nix
   ];
 }
