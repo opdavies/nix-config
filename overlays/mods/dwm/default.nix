@@ -91,7 +91,6 @@ prev.dwm.override {
       TAGKEYS(XK_9, 8)
       { MODKEY|ShiftMask, XK_f, spawn, SHCMD("${prev.xfce.thunar}/bin/thunar") },
       { MODKEY|ShiftMask, XK_q, quit, {0} },
-      { MODKEY|ShiftMask, XK_r, quit, {1} },
       { MODKEY|ShiftMask, XK_s, spawn, SHCMD("${prev.flameshot}/bin/flameshot gui") },
       { MODKEY, XK_w, spawn, SHCMD(BROWSER) },
     };
