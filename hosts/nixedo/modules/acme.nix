@@ -27,7 +27,6 @@
                 "home"
                 "mealie"
                 "nixedo"
-                "photos"
                 "phpsw-sculpin-demo"
                 "rebuilding-acquia"
                 "rebuilding-bartik"

@@ -48,7 +48,6 @@
       "home.oliverdavies.uk"
       "jellyfin.oliverdavies.uk"
       "nixedo.oliverdavies.uk"
-      "photos.oliverdavies.uk"
       "ssh.oliverdavies.uk"
       "tubearchivist.oliverdavies.uk"
     ];

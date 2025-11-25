@@ -7,6 +7,7 @@
       imports = with inputs.self.modules.nixos; [
         server-acme
         server-freshrss
+        server-immich
         server-jellyfin
         server-paperless
         user-eric
@@ -32,6 +33,13 @@
 
         useACMEHost = "opdavies.uk";
         url = "freshrss.opdavies.uk";
+      };
+
+      homelab.services.immich = {
+        enable = true;
+
+        useACMEHost = "opdavies.uk";
+        url = "photos.opdavies.uk";
       };
 
       homelab.services.jellyfin = {

@@ -23,7 +23,6 @@ with lib;
     ./cloudflared.nix
     ./containers
     ./home-assistant.nix
-    ./immich.nix
     ./nginx
   ];
 }
