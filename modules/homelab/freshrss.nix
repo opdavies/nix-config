@@ -39,6 +39,8 @@
           useACMEHost = cfg.useACMEHost;
           forceSSL = true;
         };
+
+        security.acme.certs.${cfg.useACMEHost}.extraDomainNames = [ cfg.url ];
       };
     };
 }

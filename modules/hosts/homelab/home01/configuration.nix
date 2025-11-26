@@ -20,11 +20,6 @@
         {
           enable = true;
 
-          extraDomainNames = [
-            config.homelab.services.freshrss.url
-            config.homelab.services.jellyfin.url
-          ];
-
           inherit domain;
         };
 

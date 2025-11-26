@@ -48,6 +48,8 @@
         };
 
         users.users.${config.services.nginx.user}.extraGroups = [ "acme" ];
+
+        security.acme.certs.${cfg.useACMEHost}.extraDomainNames = [ cfg.url ];
       };
     };
 }

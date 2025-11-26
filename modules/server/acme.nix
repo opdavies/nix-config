@@ -24,11 +24,6 @@
         domain = mkOption {
           type = types.str;
         };
-
-        extraDomainNames = mkOption {
-          default = [ ];
-          type = types.listOf types.str;
-        };
       };
 
       config = mkIf cfg.enable {
@@ -41,7 +36,6 @@
               dnsProvider = "cloudflare";
               email = "oliver@oliverdavies.uk";
               environmentFile = config.age.secrets.cloudflare.path;
-              extraDomainNames = cfg.extraDomainNames;
               reloadServices = [ "nginx" ];
               webroot = null;
             };
