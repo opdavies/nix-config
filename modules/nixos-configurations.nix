@@ -47,6 +47,11 @@
     in
     {
       nixosConfigurations = {
+        epic-pc = mkHost {
+          hostname = "epic-pc";
+          stateVersion = "25.05";
+        };
+
         home01 = mkHost {
           hostname = "home01";
           stateVersion = "25.05";
