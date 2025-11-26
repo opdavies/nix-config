@@ -13,43 +13,30 @@
         user-eric
       ];
 
-      homelab.services.acme =
+      homelab.services =
         let
           domain = "opdavies.uk";
         in
         {
-          enable = true;
+          acme.domain = domain;
+          acme.enable = true;
 
-          inherit domain;
+          freshrss.enable = true;
+          freshrss.url = "freshrss.${domain}";
+          freshrss.useACMEHost = domain;
+
+          immich.enable = true;
+          immich.url = "photos.${domain}";
+          immich.useACMEHost = domain;
+
+          jellyfin.enable = true;
+          jellyfin.url = "jellyfin.${domain}";
+          jellyfin.useACMEHost = domain;
+
+          paperless.enable = true;
+          paperless.url = "paperless.${domain}";
+          paperless.useACMEHost = domain;
         };
-
-      homelab.services.freshrss = {
-        enable = true;
-
-        useACMEHost = "opdavies.uk";
-        url = "freshrss.opdavies.uk";
-      };
-
-      homelab.services.immich = {
-        enable = true;
-
-        useACMEHost = "opdavies.uk";
-        url = "photos.opdavies.uk";
-      };
-
-      homelab.services.jellyfin = {
-        enable = true;
-
-        useACMEHost = "opdavies.uk";
-        url = "jellyfin.opdavies.uk";
-      };
-
-      homelab.services.paperless = {
-        enable = true;
-
-        useACMEHost = "opdavies.uk";
-        url = "paperless.opdavies.uk";
-      };
 
       nix.settings = {
         auto-optimise-store = true;
