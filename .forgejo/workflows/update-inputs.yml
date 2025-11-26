@@ -12,7 +12,7 @@ jobs:
     env:
       BASE_BRANCH: main
       BRANCH_PREFIX: flake-lock-update
-      FJ_URL: https://code.oliverdavies.uk
+      FJ_URL: https://git.oliverdavies.uk
       GIT_AUTHOR_EMAIL: flake-bot@local
       GIT_AUTHOR_NAME: flake-bot
       GIT_COMMITTER_EMAIL: ${{ env.GIT_AUTHOR_EMAIL }}
