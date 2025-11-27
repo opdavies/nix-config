@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base.programs.tmux.extraConfig = ''
+  flake.modules.homeManager.dev.programs.tmux.extraConfig = ''
     set-option -g status-keys "vi"
     set-option -sa terminal-features "''${TERM}:RGB"
 
