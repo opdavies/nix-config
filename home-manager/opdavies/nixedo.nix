@@ -6,7 +6,6 @@
   ];
 
   home.packages = with pkgs; [
-    import-to-jellyfin
     vic
     yt-dlp
   ];
