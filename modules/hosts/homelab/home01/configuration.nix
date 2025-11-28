@@ -10,7 +10,7 @@
         server-immich
         server-jellyfin
         server-paperless
-        user-eric
+        users-eric
       ];
 
       homelab.services =

@@ -6,7 +6,7 @@
     {
       imports = with inputs.self.modules.nixos; [
         cinnamon-desktop
-        user-eric
+        users-eric
       ];
 
       nix.settings = {
