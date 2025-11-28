@@ -1,6 +1,6 @@
 {
   flake.modules.homeManager.base.programs.git = {
-    settings.aliases = {
+    settings.alias = {
       aa = "add --all";
       assume = "update-index --assume-unchanged";
       assumed = "!git ls-files -v | grep '^[hsmrck?]' | cut -c 3-";
