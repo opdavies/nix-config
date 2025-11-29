@@ -1,9 +1,8 @@
 ''
-  autoload -Uz colors && colors
+  autoload -Uz colors vcs_info && colors
+  setopt prompt_subst
 
-  prompt_color() {
-    [[ -n $1 ]] && print "%{$fg_bold[$2]%}$1%{$reset_color%}"
-  }
+  prompt_color() { [[ -n $1 ]] && print "%{$fg_bold[$2]%}$1%{$reset_color%}"; }
 
   prompt_blue() { print "$(prompt_color "$1" blue)" }
   prompt_cyan() { print "$(prompt_color "$1" cyan)" }
@@ -13,55 +12,45 @@
   prompt_red() { print "$(prompt_color "$1" red)" }
   prompt_yellow() { print "$(prompt_color "$1" yellow)" }
 
-  prompt_spaced() { [[ -n $1 ]] && print " $@" }
+  prompt_shortened_path() { print "$(prompt_blue "%2~")"; }
 
-  prompt_shortened_path() {
-    print "$(prompt_blue "%2~")"
-  }
+  LAST_DIR=""
 
-  prompt_go_version() {
-    local version="$(go version | awk '{ print $3 }')" 2> /dev/null
+  update_versions() {
+    [[ "$PWD" != "$LAST_DIR" ]] || return
 
-    version="''${version%.*}"
-    version="''${version#go}"
+    LAST_DIR="$PWD"
 
-    [[ -n $version ]] && prompt_spaced "$(prompt_magenta "$version")"
-  }
+    GO_VERSION=""
+    NODE_VERSION=""
+    PHP_VERSION=""
+    TAILWIND_VERSION=""
 
-  prompt_node_version() {
-    local version="$(node --version)" 2> /dev/null
+    if show_node; then
+      NODE_VERSION="$(node --version 2>/dev/null | sed 's/^v//;s/\..*//')"
+    fi
 
-    version="''${version#v}"
-    version="''${version%.*}"
+    if show_go; then
+      GO_VERSION="$(go version 2>/dev/null | awk '{print $3}' | sed 's/^go//')"
+    fi
 
-    [[ -n $version ]] && prompt_spaced "$(prompt_magenta "$version")"
-  }
+    if show_php && command -v php >/dev/null; then
+      PHP_VERSION="$(php -r 'echo phpversion();')"
+    fi
 
-  prompt_php_version() {
-    local version="$(php -r 'echo phpversion();')" 2> /dev/null
-
-    version="''${version%.*}"
-
-    [[ -n $version ]] && prompt_spaced "$(prompt_magenta "$version")"
-  }
-
-  autoload -Uz vcs_info
-
-  zstyle ':vcs_info:*' enable git
-  zstyle ':vcs_info:git*' actionformats $(prompt_red "%b|%a")
-  zstyle ':vcs_info:git*' formats $(prompt_green "%b")
-
-  prompt_git_branch() {
-    local colored_branch_name="$vcs_info_msg_0_"
-
-    prompt_spaced "$colored_branch_name"
-  }
-
-  prompt_full_git_status() {
-    if [[ -n $vcs_info_msg_0_ ]]; then
-      printf "%s" "$(prompt_git_branch)$(prompt_git_last_commit)"
+    if show_tailwind && command -v tailwindcss >/dev/null 2>&1; then
+      TAILWIND_VERSION="$(tailwindcss --help 2>/dev/null | awk 'NF {print $2; exit}' | sed 's/^v//')"
     fi
   }
+
+  show_go() { [[ -f go.mod ]]; }
+  show_node() { [[ -f package.json || -d node_modules ]]; }
+  show_php() { [[ -f composer.json || -n *.php(#q) ]]; }
+  show_tailwind() { [[ -f tailwind.config.js || -f tailwind.config.ts || -f assets/tailwind.config.ts ]]; }
+
+  zstyle ':vcs_info:*' enable git
+  zstyle ':vcs_info:git*' formats $(prompt_green "%b")
+  zstyle ':vcs_info:git*' actionformats $(prompt_red "%b|%a")
 
   prompt_git_last_commit() {
     sha="$(git rev-parse --short HEAD 2> /dev/null)"
@@ -69,83 +58,31 @@
     [[ -n $sha ]] && printf " [%s]" "%{$fg_bold[yellow]%}$sha%{$reset_color%}"
   }
 
-  prompt_git_status() {
-    local git_status="$(git status . --porcelain 2> /dev/null)"
-
-    if [[ -n $git_status ]]; then
-      if grep -qE '^[AMDR]' <<<"$git_status"; then
-        print "staged"
-      elif grep -qE '^\?\?' <<<"$git_status"; then
-        print "untracked"
-      else
-        print "changed"
-      fi
-    else
-      print "unchanged"
-    fi
-  }
-
-  is_direnv() {
-    local parent=$(readlink -f /proc/$$/exe 2>/dev/null)
-
-    [[ $parent == *"/direnv"* ]]
-  }
-
-
-  is_nix_shell() {
-    local parent=$(readlink -f /proc/$$/exe 2>/dev/null)
-
-    [[ $parent == *"/nix-shell"* ]]
-  }
-
-  prompt_direnv() {
-    if [[ -n $IN_NIX_SHELL ]]; then
-      if command -v direnv >/dev/null; then
-        local state=$(direnv status --json | jq -r ".state.loadedRC.allowed" 2>/dev/null)
-
-        if [[ $state == "0" ]]; then
-          if [[ -n $NIX_SHELL ]]; then
-            prompt_spaced "$(prompt_cyan "nix-shell")"
-          else
-            prompt_spaced "$(prompt_cyan "direnv")"
-          fi
-          return
-        fi
-      fi
-    fi
-  }
-
-  function precmd {
-    vcs_info
-  }
-
-  prompt_git_status_symbol() {
-    local letter
-
-    case "$(prompt_git_status)" in
-      changed) letter="$(prompt_red "*")";;
-      staged) letter="$(prompt_yellow "S")";;
-      untracked) letter="$(prompt_cyan "UT")";;
-    esac
-
-    [[ -n $letter ]] && prompt_spaced "$letter"
-  }
-
-  setopt prompt_subst
-
   build_prompt() {
+    GO_VERSION="''${GO_VERSION%.*}"
+    NODE_VERSION="''${NODE_VERSION%.*}"
+    PHP_VERSION="''${PHP_VERSION%.*}"
+    TAILWIND_VERSION="''${TAILWIND_VERSION%.*}"
+
     local parts=()
 
-    parts+=("$(prompt_shortened_path)")
-    # parts+=("$(prompt_php_version)")
-    # parts+=("$(prompt_node_version)")
-    # parts+=("$(prompt_go_version)")
-    # parts+=("$(prompt_direnv)")
-    parts+=("$(prompt_full_git_status)")
+    parts+=("$(prompt_blue "%2~")")
+    [[ -n $PHP_VERSION ]] && parts+=("$(prompt_magenta "php-$PHP_VERSION")")
+    [[ -n $NODE_VERSION ]] && parts+=("$(prompt_magenta "node-$NODE_VERSION")")
+    [[ -n $TAILWIND_VERSION ]] && parts+=("$(prompt_magenta "tailwind-$TAILWIND_VERSION")")
+    [[ -n $GO_VERSION ]] && parts+=("$(prompt_magenta "go-$GO_VERSION")")
+    [[ -n $IN_NIX_SHELL ]] && parts+=("$(prompt_cyan "nix-shell")")
+    [[ -n $vcs_info_msg_0_ ]] && parts+=("$vcs_info_msg_0_$(prompt_git_last_commit)")
 
-    (IFS=""; printf "%s" "''${parts[*]}")
+    (IFS=" "; printf "%s" "''${parts[*]}")
+
     printf " $ "
   }
 
-  PROMPT='$(build_prompt)'
+  precmd() {
+    vcs_info
+    update_versions
+
+    PROMPT="$(build_prompt)"
+  }
 ''
