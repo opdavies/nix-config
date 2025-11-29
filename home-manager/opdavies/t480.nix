@@ -1,17 +1,6 @@
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 {
-  programs = {
-    zsh.shellAliases =
-      let
-        inherit (config.xdg.userDirs) documents;
-      in
-      {
-        "wiki-push" =
-          "rsync -avzP ${documents}/notes nixedo.oliverdavies.uk:${documents} --delete --delete-after";
-      };
-  };
-
   home.packages = with pkgs; [
     backup-websites
     build-glove80

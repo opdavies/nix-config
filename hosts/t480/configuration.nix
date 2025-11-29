@@ -43,15 +43,6 @@
 
   networking.networkmanager.enable = true;
 
-  networking.hosts = {
-    "192.168.1.116" = [
-      "home.oliverdavies.uk"
-      "jellyfin.oliverdavies.uk"
-      "nixedo.oliverdavies.uk"
-      "ssh.oliverdavies.uk"
-    ];
-  };
-
   security = {
     polkit.enable = true;
     rtkit.enable = true;

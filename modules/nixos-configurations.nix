@@ -67,11 +67,6 @@
           stateVersion = "25.05";
         };
 
-        nixedo = mkHost {
-          hostname = "nixedo";
-          stateVersion = "24.11";
-        };
-
         t480 = mkHost {
           hostname = "t480";
         };

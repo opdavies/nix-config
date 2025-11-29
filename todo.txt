@@ -1,4 +1,4 @@
-Configure external hard drives on nixedo.
+Configure external hard drives on home01.
 
 server:
 jellyfin

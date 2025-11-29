@@ -10,6 +10,6 @@ pkgs.writeShellApplication {
 
     mkdir -p "''$backup_path"
 
-    rsync -avzP nixedo.oliverdavies.uk:/var/www/vhosts/ "''$backup_path" --delete-after
+    rsync -avzP home02:/var/www/vhosts/ "''$backup_path" --delete-after
   '';
 }
