@@ -1576,10 +1576,6 @@
     to = "https://gist.github.com/opdavies/4e75e1753d8603113f07f8264bb783d6";
   }
   {
-    from = "/blog.xml";
-    to = "/rss.xml";
-  }
-  {
     from = "/blog/10-useful-drupal-6-modules";
     to = "/blog/useful-drupal-6-modules";
   }
@@ -2721,7 +2717,11 @@
   }
   {
     from = "/rss";
-    to = "/rss.xml";
+    to = "/blog.xml";
+  }
+  {
+    from = "/rss.xml";
+    to = "/blog.xml";
   }
   {
     from = "/rst2pdf";
