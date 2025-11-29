@@ -50,8 +50,7 @@ in
   ++ [ users.opdavies ];
 
   "secrets/tubearchivist-env.age".publicKeys = [
-    hosts.nixedo
-    hosts.t480
+    hosts.home01
   ]
   ++ [ users.opdavies ];
 

@@ -9,7 +9,6 @@
     services = {
       audiobookshelf.enable = true;
       home-assistant.enable = true;
-      tubearchivist.enable = true;
       uptime-kuma.enable = true;
       vaultwarden.enable = false;
     };

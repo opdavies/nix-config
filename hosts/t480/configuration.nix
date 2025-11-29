@@ -49,7 +49,6 @@
       "jellyfin.oliverdavies.uk"
       "nixedo.oliverdavies.uk"
       "ssh.oliverdavies.uk"
-      "tubearchivist.oliverdavies.uk"
     ];
   };
 

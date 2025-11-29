@@ -2,7 +2,7 @@
 
 {
   flake.modules.nixos."nixosConfigurations/home01" =
-    { config, pkgs, ... }:
+    { pkgs, ... }:
     {
       imports = with inputs.self.modules.nixos; [
         server-acme
@@ -10,6 +10,7 @@
         server-immich
         server-jellyfin
         server-paperless
+        server-tubearchivist
         users-eric
       ];
 
@@ -36,6 +37,10 @@
           paperless.enable = true;
           paperless.url = "paperless.${domain}";
           paperless.useACMEHost = domain;
+
+          tubearchivist.enable = true;
+          tubearchivist.url = "tubearchivist.${domain}";
+          tubearchivist.useACMEHost = domain;
         };
 
       nix.settings = {

@@ -34,7 +34,6 @@
                 "rebuilding-symfony"
                 "tailwindcss-demo"
                 "talking-drupal-tailwindcss"
-                "tubearchivist"
                 "uptime"
                 "vaultwarden"
                 "wp-tailwind"
