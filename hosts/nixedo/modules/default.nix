@@ -21,7 +21,6 @@ with lib;
     ./acme.nix
     ./audiobookshelf.nix
     ./cloudflared.nix
-    ./containers
     ./home-assistant.nix
     ./nginx
   ];
