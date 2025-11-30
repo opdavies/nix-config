@@ -473,6 +473,7 @@
         "nixvim": "nixvim",
         "nur": "nur",
         "rwxrob-dot": "rwxrob-dot",
+        "suckless": "suckless",
         "vim-textobj-xmlattr": "vim-textobj-xmlattr",
         "voidrice": "voidrice",
         "z": "z"
@@ -492,6 +493,26 @@
         "owner": "rwxrob",
         "repo": "dot",
         "type": "github"
+      }
+    },
+    "suckless": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1764530625,
+        "narHash": "sha256-UTp/OU4DnE7n5t9UHnAiG1gTHoUe41mp79/RKofLL9o=",
+        "ref": "refs/heads/main",
+        "rev": "fd7480db431d1c1353b262a8a52319d4eaa35631",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://git.oliverdavies.uk/opdavies/suckless"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.oliverdavies.uk/opdavies/suckless"
       }
     },
     "systems": {

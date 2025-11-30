@@ -10,8 +10,8 @@
     };
 
   modifications = final: prev: {
-    dwm = import ./mods/dwm { inherit prev; };
-    st = import ./mods/st { inherit prev; };
+    dwm = import ./mods/dwm { inherit inputs prev; };
+    st = import ./mods/st { inherit inputs prev; };
   };
 
   stable-packages = final: _prev: {

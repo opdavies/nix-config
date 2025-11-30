@@ -58,6 +58,11 @@
       url = "github:rwxrob/dot";
     };
 
+    suckless = {
+      inputs.nixpkgs.follows = "nixpkgs";
+      url = "git+https://git.oliverdavies.uk/opdavies/suckless";
+    };
+
     vim-textobj-xmlattr = {
       flake = false;
       url = "github:whatyouhide/vim-textobj-xmlattr";
