@@ -11,6 +11,7 @@
         "....." = "cd ../../../..";
         build = "z build";
         chmox = "chmod +x";
+        restart-dwmblocks = "pkill -9 dwmblocks && dwmblocks &";
         run = "./run";
         tag = "tag-release";
         todo = "z todo";
