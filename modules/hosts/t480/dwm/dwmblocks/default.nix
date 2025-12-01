@@ -8,8 +8,6 @@
             static const Block blocks[] = {
               {"", "status-audio", 10, 0},
 
-              {"", "status-network", 10, 0},
-
               {"", "status-battery", 60, 0},
 
               {"", "status-ram", 10, 0},
