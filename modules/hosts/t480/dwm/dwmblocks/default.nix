@@ -16,9 +16,7 @@
 
               {"", "status-cpu", 10, 0},
 
-              {"", "status-weather", 600, 0},
-
-              {"", "date '+%a %d %b %Y %H:%M:%S %Z'", 1, 0},
+              {"", "date '+%H:%M'", 10, 0},
             };
 
             static char delim[] = " | ";
