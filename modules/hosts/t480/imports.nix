@@ -8,6 +8,6 @@
     ];
 
     home-manager.users.${config.flake.meta.owner.username}.imports =
-      with config.flake.modules.homeManager; [ dwm ];
+      with config.flake.modules.homeManager; [ suckless ];
   };
 }
