@@ -1,5 +1,7 @@
 {
   flake.modules.homeManager.base.programs.zsh.zsh-abbr.globalAbbreviations = {
+    st = "source .tmux";
+    sz = "source ~/.config/zsh/.zshrc";
     A1 = "| awk '{print $1}'";
     C = "| xclip -sel clip";
     Fj = "| jq .";

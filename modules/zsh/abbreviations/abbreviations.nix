@@ -4,15 +4,13 @@
   ];
 
   flake.modules.homeManager.base.programs.zsh.zsh-abbr.abbreviations = {
+    "v." = "nvim .";
     cl = "clear";
     cs = "create-script";
     daily = "run create-daily next";
     gru = "git-repo-updater";
     rst = "rst2pdf";
-    st = "source .tmux";
-    sz = "source ~/.config/zsh/.zshrc";
     ti = "timer";
-    uagr = "update-all-git-repos";
     v = "nvim";
     yt = "yt-dlp";
 
@@ -25,10 +23,13 @@
     ff = "find . -type f";
     ffn = "find . -type f -name";
 
+    "ga." = "git add .";
+    "gap." = "git add --patch .";
+    "gs." = "git status .";
     g = "git";
     ga = "git add";
-    gan = "git add -N";
-    gap = "git add -p";
+    gan = "git add --intent-to-add";
+    gap = "git add --patch";
     gb = "git branch";
     gba = "git branch --all";
     gbl = "git blame";
@@ -36,7 +37,9 @@
     gca = "git commit --amend";
     gcan = "git commit --amend --no-edit";
     gcl = "git clone";
-    gcm = "git commit -m";
+    gcm = "git commit --message";
+    gcn = "git commit --no-verify";
+    gcnm = "git commit --no-verify --message";
     gco = "git checkout";
     gcob = "git checkout -b";
     gd = "git diff";
@@ -44,11 +47,13 @@
     gf = "git fetch";
     gfa = "git fetch --all";
     gl = "git log";
+    glS = "git log -S";
     glg = "git log --grep";
     glo = "git log --oneline";
+    gloS = "git log --oneline -S";
     glog = "git log --oneline --grep";
-    glos = "git log --oneline -S";
-    gls = "git log -S";
+    glos = "git log --oneline -s";
+    gls = "git log -s";
     gm = "git merge";
     gmf = "git merge --ff";
     gmnf = "git merge --no-ff";
@@ -73,38 +78,10 @@
     gstp = "git stash pop";
     gt = "git tag";
 
-    j = "just";
-    jb = "just build";
-    jt = "just test";
-    js = "just switch";
-
     # tmux
     ta = "tmux attach";
     tl = "tmux list-sessions";
     tk = "tmux kill-session";
-
-    # Docker and Docker Compose.
-    dk = "docker";
-    dkp = "docker ps";
-    dkpa = "docker ps -a";
-    dkpaq = "docker ps -a -q";
-    dkb = "docker build -t";
-    dks = "docker start";
-    dkt = "docker stop";
-    dkrm = "docker rm";
-    dkri = "docker rmi";
-    dke = "docker exec -ti";
-    dkl = "docker logs -f";
-    dki = "docker images";
-    dkpu = "docker pull";
-    dkph = "docker push";
-    dkbnc = "docker build --no-cache -t";
-    dkr = "docker run --rm";
-    dkrti = "docker run --rm -ti";
-    dkc = "docker compose";
-    dkcb = "docker compose build";
-    dkcu = "docker compose up";
-    dkclean = "docker ps -q -a -f status=exited | xargs -r docker rm && docker images -q -f dangling=true | xargs -r docker rmi";
 
     # Nix and direnv.
     dea = "direnv allow";
@@ -118,31 +95,12 @@
 
     # run scripts.
     r = "run";
-    rc = "run composer";
-    rcda = "run composer dump-autoload";
-    rci = "run composer install";
-    rcr = "run composer require";
-    rcu = "run composer update";
-    rd = "run drush";
-    rdce = "run drush config:export -y";
-    rdci = "run drush config:import -y";
-    rdcr = "run drush cache:rebuild";
-    rdscr = "run drush php:script";
-    rduli = "run drush uli";
-    rdup = "run drush updatedb -y";
     rpub = "run publish";
     rs = "run switch";
     rt = "run test";
 
     nah = "git reset --hard; git clean -fd";
     wip = "git commit -m wip";
-
-    dv = "devenv";
-    dvi = "devenv info";
-    dvp = "devenv processes";
-    dvs = "devenv shell";
-    dvt = "devenv tasks";
-    dvu = "devenv up";
 
     c = "composer";
     ci = "composer install";
@@ -163,12 +121,12 @@
     duli = "drush uli";
     dup = "drush updatedb -y";
 
-    sg = "vendor/bin/sculpin generate";
-    sge = "vendor/bin/sculpin generate --env";
-    sgs = "vendor/bin/sculpin generate --server";
-    sgsp = "vendor/bin/sculpin generate --server --port";
-    sgsw = "vendor/bin/sculpin generate --server --watch";
-    sgswp = "vendor/bin/sculpin generate --server --watch --port";
+    sg = "sculpin generate";
+    sge = "sculpin generate --env";
+    sgs = "sculpin generate --server";
+    sgsp = "sculpin generate --server --port";
+    sgsw = "sculpin generate --server --watch";
+    sgswp = "sculpin generate --server --watch --port";
 
     mnf = "man fzf";
     mnt = "man tmux";
