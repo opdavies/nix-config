@@ -5,7 +5,6 @@
     backup-websites
     build-glove80
     count-tags
-    create-script
     get-tags
     qrencode
     mounter
