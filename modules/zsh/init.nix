@@ -75,8 +75,16 @@
           command yt-dlp --paths ~/Videos "$@"
         }
 
+        git-status() {
+          clear
+          git status .
+          zle reset-prompt
+        }
+        zle -N git-status
+
         bindkey -s ^f "start-tmux\n"
-        bindkey -s ^g "open-repo-url\n"
+        bindkey -s ^g "git-status\n"
+        bindkey -s ^u "open-repo-url\n"
         bindkey -s ^v "nvim\n"
 
         setopt auto_cd
