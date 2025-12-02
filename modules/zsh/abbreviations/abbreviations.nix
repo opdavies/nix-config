@@ -52,7 +52,8 @@
     glo = "git log --oneline";
     gloS = "git log --oneline -S";
     glog = "git log --oneline --grep";
-    glos = "git log --oneline -s";
+    glos = "git log --oneline --stat";
+    glosp = "git log --oneline --stat --patch";
     gls = "git log -s";
     gm = "git merge";
     gmf = "git merge --ff";
