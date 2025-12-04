@@ -26,7 +26,9 @@
           tag = "tag-release";
           todo = "z todo";
           todo-add = " echo \"$@\" >> \"${notes}/todo.adoc\"";
+          ttyper="${pkgs.ttyper}/bin/ttyper --language english1000 --words 50";
           vss = "LC_ALL=C sort --unique ${XDG_REPOS_DIR}/nixos-config/modules/home-manager/cli/neovim/config/spell/en.utf-8.adddotfiles/nvim/spell/en.utf-8.add --output ${config.xdg.userDirs.extraConfig.XDG_REPOS_DIR}/nixos-config/modules/home-manager/cli/neovim/config/spell/en.utf-8.add";
+          watchexec="${getExe pkgs.watchexec} --clear";
           wt = "git worktree";
           zet = "z zet";
         };

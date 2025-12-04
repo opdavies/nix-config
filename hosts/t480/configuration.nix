@@ -76,7 +76,6 @@
     shotwell
     stable.gscan2pdf
     sxiv
-    ttyper
     xcape
     xsel
     yt-dlp
