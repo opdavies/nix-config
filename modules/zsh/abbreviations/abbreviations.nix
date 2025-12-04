@@ -73,6 +73,7 @@
     gr = "git rebase";
     gra = "git rebase --abort";
     grc = "git rebase --continue";
+    grev = "git revert";
     gri = "git rebase -i";
     grix = "git rebase -i -x";
     gs = "git status";
