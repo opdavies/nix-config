@@ -6,6 +6,7 @@
     {
       imports = with inputs.self.modules.nixos; [
         server-acme
+        server-audiobookshelf
         server-freshrss
         server-immich
         server-jellyfin
@@ -21,6 +22,10 @@
         {
           acme.domain = domain;
           acme.enable = true;
+
+          audiobookshelf.enable = true;
+          audiobookshelf.url = "audiobookshelf.${domain}";
+          audiobookshelf.useACMEHost = domain;
 
           freshrss.enable = true;
           freshrss.url = "freshrss.${domain}";
