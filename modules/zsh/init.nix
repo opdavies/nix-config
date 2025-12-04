@@ -23,18 +23,6 @@
         alias -s {pdf,PDF}="background okular"
         alias -s {zip,ZIP}="unzip -l"
 
-        # No arguments: runs `git status`.
-        # With arguments: acts like `git`.
-        g() {
-          if [[ $# -gt 0 ]]; then
-            ${lib.getExe pkgs.git} "$@"
-          else
-            ${lib.getExe pkgs.git} status . -sb
-          fi
-
-          compdef g=git
-        }
-
         git() {
           case "$1" in
             root)
