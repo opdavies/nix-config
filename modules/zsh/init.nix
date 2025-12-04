@@ -74,10 +74,38 @@
         }
         zle -N git-status
 
-        bindkey -s ^f "start-tmux\n"
-        bindkey -s ^g "git-status\n"
-        bindkey -s ^u "open-repo-url\n"
-        bindkey -s ^v "nvim\n"
+        start-tmux_() { start-tmux }
+        zle -N start-tmux_
+
+        clear-tree-2() {
+          clear
+          ${lib.getExe pkgs.tree} -L 2
+          zle reset-prompt
+        }
+        zle -N clear-tree-2
+
+        clear-tree-3() {
+          clear
+          ${lib.getExe pkgs.tree} -L 3
+          zle reset-prompt
+        }
+        zle -N clear-tree-3
+
+        clear-ls-all() {
+          clear
+          ls -lah
+          zle reset-prompt
+        }
+        zle -N clear-ls-all
+
+        bindkey ^g git-status
+        bindkey ^f start-tmux_
+        bindkey ^h clear-tree-2
+        bindkey ^j clear-tree-3
+        bindkey ^k clear-ls-all
+
+        # TODO: re-add this.
+        # bindkey -s ^u "open-repo-url\n"
 
         setopt auto_cd
         setopt auto_pushd
