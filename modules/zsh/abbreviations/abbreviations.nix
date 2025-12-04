@@ -24,6 +24,7 @@
     ffn = "find . -type f -name";
 
     "ga." = "git add .";
+    "gan." = "git add --intent-to-add .";
     "gap." = "git add --patch .";
     "gs." = "git status .";
     g = "git";
@@ -73,6 +74,7 @@
     gra = "git rebase --abort";
     grc = "git rebase --continue";
     gri = "git rebase -i";
+    grix = "git rebase -i -x";
     gs = "git status";
     gsh = "git show";
     gst = "git stash";
@@ -87,18 +89,22 @@
     # Nix and direnv.
     dea = "direnv allow";
     dee = "direnv edit";
-    nxf = "nix flake";
-    nxfc = "nix flake check";
-    nxfs = "nix flake show";
-    nxfu = "nix flake update";
-    nxr = "nix run nixpkgs#%";
-    nxs = "nix shell nixpkgs#%";
+    nb = "nix build";
+    nd = "nix develop";
+    nf = "nix flake";
+    nfc = "nix flake check";
+    nfs = "nix flake show";
+    nfu = "nix flake update";
+    nr = "nix run";
+    nrn = "nix run nixpkgs#%";
+    nsn = "nix shell nixpkgs#%";
 
     # run scripts.
-    r = "run";
-    rpub = "run publish";
-    rs = "run switch";
-    rt = "run test";
+    r = "./run";
+    rb = "./run build";
+    rpub = "./run publish";
+    rs = "./run switch";
+    rt = "./run test";
 
     nah = "git reset --hard; git clean -fd";
     wip = "git commit -m wip";
