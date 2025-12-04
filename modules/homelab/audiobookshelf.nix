@@ -1,8 +1,9 @@
 { lib, ... }:
 
 let
-      service = "audiobookshelf";
-in{
+  service = "audiobookshelf";
+in
+{
   flake.modules.nixos."server-${service}" =
     { config, ... }:
     let
@@ -39,7 +40,11 @@ in{
             locations."/" = {
               proxyPass = "http://localhost:${toString config.services.${service}.port}";
               proxyWebsockets = true;
-              recommendedProxySettings = true;
+
+              extraConfig = ''
+                # Allow large file uploads
+                client_max_body_size 10240M;
+              '';
             };
           };
         };
