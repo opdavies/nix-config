@@ -8,6 +8,7 @@
         server-acme
         server-audiobookshelf
         server-freshrss
+        server-home-assistant
         server-immich
         server-jellyfin
         server-paperless
@@ -30,6 +31,10 @@
           freshrss.enable = true;
           freshrss.url = "freshrss.${domain}";
           freshrss.useACMEHost = domain;
+
+          home-assistant.enable = true;
+          home-assistant.url = "home.${domain}";
+          home-assistant.useACMEHost = domain;
 
           immich.enable = true;
           immich.url = "photos.${domain}";
