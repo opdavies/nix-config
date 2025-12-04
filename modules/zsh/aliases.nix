@@ -17,6 +17,7 @@
           "...." = "cd ../../..";
           "....." = "cd ../../../..";
           build = "z build";
+          cal="cal --three";
           chmox = "chmod +x";
           laptops = "$EDITOR ${notes}/laptops.txt";
           laptop-checklist = "$EDITOR ${notes}/laptop-checklist.txt";
