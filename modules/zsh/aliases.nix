@@ -18,6 +18,7 @@
           "....." = "cd ../../../..";
           build = "z build";
           cal="cal --three";
+          cat="${getExe pkgs.bat} --plain --wrap character";
           chmox = "chmod +x";
           laptops = "$EDITOR ${notes}/laptops.txt";
           laptop-checklist = "$EDITOR ${notes}/laptop-checklist.txt";
