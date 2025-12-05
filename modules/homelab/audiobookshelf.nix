@@ -20,6 +20,26 @@ in
       options.homelab.services.${service} = {
         enable = mkEnableOption "Enable ${service}";
 
+        homepage.category = mkOption {
+          default = "Media";
+          type = lib.types.str;
+        };
+
+        homepage.description = mkOption {
+          default = "Self-hosted audiobook and podcast server.";
+          type = lib.types.str;
+        };
+
+        homepage.icon = mkOption {
+          default = "audiobookshelf.svg";
+          type = lib.types.str;
+        };
+
+        homepage.name = mkOption {
+          default = "Audio Bookshelf";
+          type = lib.types.str;
+        };
+
         url = mkOption {
           type = types.str;
         };

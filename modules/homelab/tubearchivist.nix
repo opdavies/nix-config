@@ -24,11 +24,31 @@ in
       options.homelab.services.${service} = {
         enable = mkEnableOption "Enable ${service}";
 
-        useACMEHost = mkOption {
-          type = types.str;
+        homepage.category = mkOption {
+          default = "Media";
+          type = lib.types.str;
+        };
+
+        homepage.description = mkOption {
+          default = "Your self hosted YouTube media server.";
+          type = lib.types.str;
+        };
+
+        homepage.icon = mkOption {
+          default = "tube-archivist.png";
+          type = lib.types.str;
+        };
+
+        homepage.name = mkOption {
+          default = "Tube Archivist";
+          type = lib.types.str;
         };
 
         url = mkOption {
+          type = types.str;
+        };
+
+        useACMEHost = mkOption {
           type = types.str;
         };
       };

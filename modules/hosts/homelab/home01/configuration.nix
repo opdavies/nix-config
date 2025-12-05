@@ -9,6 +9,7 @@
         server-audiobookshelf
         server-freshrss
         server-home-assistant
+        server-homepage-dashboard
         server-immich
         server-jellyfin
         server-paperless
@@ -35,6 +36,10 @@
           home-assistant.enable = true;
           home-assistant.url = "home.${domain}";
           home-assistant.useACMEHost = domain;
+
+          homepage.enable = true;
+          homepage.url = "home01.${domain}";
+          homepage.useACMEHost = domain;
 
           immich.enable = true;
           immich.url = "photos.${domain}";

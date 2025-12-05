@@ -20,6 +20,26 @@ in
       options.homelab.services.${service} = {
         enable = mkEnableOption "Enable ${service}";
 
+        homepage.category = mkOption {
+          default = "Services";
+          type = lib.types.str;
+        };
+
+        homepage.description = mkOption {
+          default = "Home automation software.";
+          type = lib.types.str;
+        };
+
+        homepage.icon = mkOption {
+          default = "home-assistant.png";
+          type = lib.types.str;
+        };
+
+        homepage.name = mkOption {
+          default = "Home Assistant";
+          type = lib.types.str;
+        };
+
         url = mkOption {
           type = types.str;
         };

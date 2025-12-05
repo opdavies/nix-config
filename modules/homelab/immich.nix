@@ -16,6 +16,27 @@
     {
       options.homelab.services.immich = {
         enable = mkEnableOption "Enable immich";
+
+        homepage.category = mkOption {
+          default = "Media";
+          type = lib.types.str;
+        };
+
+        homepage.description = mkOption {
+          default = "Self-hosted photo and video management solution.";
+          type = lib.types.str;
+        };
+
+        homepage.icon = mkOption {
+          default = "immich.png";
+          type = lib.types.str;
+        };
+
+        homepage.name = mkOption {
+          default = "Immich";
+          type = lib.types.str;
+        };
+
         url = mkOption {
           type = types.str;
         };

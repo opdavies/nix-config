@@ -17,6 +17,26 @@
       options.homelab.services.jellyfin = {
         enable = mkEnableOption "Enable jellyfin";
 
+        homepage.category = mkOption {
+          default = "Media";
+          type = lib.types.str;
+        };
+
+        homepage.description = mkOption {
+          default = "A free and open-source media server.";
+          type = lib.types.str;
+        };
+
+        homepage.icon = mkOption {
+          default = "jellyfin.svg";
+          type = lib.types.str;
+        };
+
+        homepage.name = mkOption {
+          default = "Jellyfin";
+          type = lib.types.str;
+        };
+
         useACMEHost = mkOption {
           type = types.str;
         };

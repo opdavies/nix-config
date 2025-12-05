@@ -17,6 +17,26 @@
       options.homelab.services.paperless = {
         enable = mkEnableOption "Enable paperless";
 
+        homepage.category = mkOption {
+          default = "Services";
+          type = lib.types.str;
+        };
+
+        homepage.description = mkOption {
+          default = "A community-supported supercharged document management system.";
+          type = lib.types.str;
+        };
+
+        homepage.icon = mkOption {
+          default = "paperless-ngx.png";
+          type = lib.types.str;
+        };
+
+        homepage.name = mkOption {
+          default = "Paperless-ngx";
+          type = lib.types.str;
+        };
+
         url = mkOption {
           type = types.str;
         };

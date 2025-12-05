@@ -17,6 +17,26 @@
       options.homelab.services.freshrss = {
         enable = mkEnableOption "Enable freshrss";
 
+        homepage.category = mkOption {
+          default = "Services";
+          type = lib.types.str;
+        };
+
+        homepage.description = mkOption {
+          default = "A self-hosted RSS and Atom feed aggregator.";
+          type = lib.types.str;
+        };
+
+        homepage.icon = mkOption {
+          default = "freshrss.png";
+          type = lib.types.str;
+        };
+
+        homepage.name = mkOption {
+          default = "FreshRSS";
+          type = lib.types.str;
+        };
+
         useACMEHost = mkOption {
           type = types.str;
         };
