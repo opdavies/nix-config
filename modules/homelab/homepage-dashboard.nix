@@ -50,7 +50,7 @@ in
                 display: none;
               }
 
-              .services-group.basis-full.flex-1.px-1.-my-1 {
+              .services-group.basis-full.flex-1.px-1 {
                 padding-bottom: 3rem;
               };
             '';
@@ -58,11 +58,20 @@ in
             settings = {
               layout = [
                 {
+                  Glances = {
+                    header = false;
+                    style = "row";
+                    columns = 4;
+                  };
+                }
+
+                {
                   Media = {
                     header = true;
                     style = "column";
                   };
                 }
+
                 {
                   Services = {
                     header = true;
@@ -98,13 +107,70 @@ in
                   lib.lists.forEach (lib.attrsets.mapAttrsToList (name: _value: name) (homepageServices "${cat}"))
                     (x: {
                       "${hl.${x}.homepage.name}" = {
-                        icon = hl.${x}.homepage.icon;
                         description = hl.${x}.homepage.description;
                         href = "https://${hl.${x}.url}";
+                        icon = hl.${x}.homepage.icon;
                         siteMonitor = "https://${hl.${x}.url}";
                       };
                     });
-              });
+              })
+              ++ [
+                {
+                  Glances =
+                    let
+                      port = toString config.services.glances.port;
+                    in
+                    [
+                      {
+                        Info = {
+                          widget = {
+                            chart = false;
+                            metric = "info";
+                            type = "glances";
+                            url = "http://localhost:${port}";
+                            version = 4;
+                          };
+                        };
+                      }
+
+                      {
+                        "CPU Temp" = {
+                          widget = {
+                            chart = false;
+                            metric = "sensor:Package id 0";
+                            type = "glances";
+                            url = "http://localhost:${port}";
+                            version = 4;
+                          };
+                        };
+                      }
+
+                      {
+                        Processes = {
+                          widget = {
+                            chart = false;
+                            metric = "process";
+                            type = "glances";
+                            url = "http://localhost:${port}";
+                            version = 4;
+                          };
+                        };
+                      }
+
+                      {
+                        Network = {
+                          widget = {
+                            chart = false;
+                            metric = "network:enp0s31f6";
+                            type = "glances";
+                            url = "http://localhost:${port}";
+                            version = 4;
+                          };
+                        };
+                      }
+                    ];
+                }
+              ];
           };
 
           nginx.virtualHosts.${cfg.url} = {
