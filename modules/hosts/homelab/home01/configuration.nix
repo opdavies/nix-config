@@ -14,6 +14,7 @@
         server-jellyfin
         server-paperless
         server-tubearchivist
+        server-uptime-kuma
         users-eric
       ];
 
@@ -56,6 +57,10 @@
           tubearchivist.enable = true;
           tubearchivist.url = "tubearchivist.${domain}";
           tubearchivist.useACMEHost = domain;
+
+          uptime-kuma.enable = true;
+          uptime-kuma.url = "uptime.${domain}";
+          uptime-kuma.useACMEHost = domain;
         };
 
       nix.settings = {
