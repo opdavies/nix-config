@@ -26,7 +26,6 @@
     "ga." = "git add .";
     "gan." = "git add --intent-to-add .";
     "gap." = "git add --patch .";
-    "gs." = "git status .";
     g = "git";
     ga = "git add";
     gan = "git add --intent-to-add";
@@ -76,7 +75,6 @@
     grev = "git revert";
     gri = "git rebase -i";
     grix = "git rebase -i -x";
-    gs = "git status";
     gsh = "git show";
     gst = "git stash";
     gstp = "git stash pop";
