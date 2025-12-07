@@ -13,13 +13,9 @@
 
             test "$percentage" == "100%" && exit 0
 
-            state=$(battery | grep "state:" | awk '{print $2}')
-
-            if [[ $state == "charging" ]]; then
-              echo "CHG $percentage";
-            else
-              echo "BAT $percentage";
-            fi
+            printf "%s %s" \
+              "$(battery | awk '/state:/ { print ($2 == "charging" ? "CHG" : "BAT") }')" \
+              "$percentage"
           '';
         })
       ];
