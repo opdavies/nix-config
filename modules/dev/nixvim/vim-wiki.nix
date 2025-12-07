@@ -4,9 +4,11 @@
 
     settings = {
       global_ext = 0;
+
       list = [
         {
           ext = ".md";
+          path  = "~/Nextcloud/Notes";
           syntax = "markdown";
         }
       ];

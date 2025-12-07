@@ -10,12 +10,14 @@
         nginx-oliverdavies-uk
         nginx-ponthir-taekwondo
         server-forgejo
+        server-nextcloud
         server-peertube
       ];
 
       homelab.services =
         let
           cloudflareTunnelId = "c1537889-81ac-4d41-b80d-9657f8db30c7";
+          domain = "oliverdavies.uk";
         in
         {
           forgejo = {
@@ -25,6 +27,14 @@
 
             domain = "git.oliverdavies.uk";
             sshDomain = "ssh.oliverdavies.uk";
+          };
+
+          nextcloud = {
+            inherit cloudflareTunnelId;
+
+            enable = true;
+
+            hostName = "cloud.${domain}";
           };
 
           peertube = {

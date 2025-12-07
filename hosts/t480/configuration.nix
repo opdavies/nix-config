@@ -67,6 +67,7 @@
     libnotify
     libreoffice
     meslo-lg
+    nextcloud-client
     obs-studio
     pam_gnupg
     pamixer
