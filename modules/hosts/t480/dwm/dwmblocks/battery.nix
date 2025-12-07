@@ -13,7 +13,13 @@
 
             test "$percentage" == "100%" && exit 0
 
-            echo "BAT $percentage";
+            state=$(battery | grep "state:" | awk '{print $2}')
+
+            if [[ $state == "charging" ]]; then
+              echo "CHG $percentage";
+            else
+              echo "BAT $percentage";
+            fi
           '';
         })
       ];
