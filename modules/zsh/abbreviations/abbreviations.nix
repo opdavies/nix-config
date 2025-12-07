@@ -80,6 +80,10 @@
     gstp = "git stash pop";
     gt = "git tag";
 
+    hb = "hugo build";
+    hbm = "hugo build --minify";
+    hs = "hugo serve";
+
     # tmux
     ta = "tmux attach";
     tl = "tmux list-sessions";
