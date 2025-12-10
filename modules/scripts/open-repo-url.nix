@@ -15,6 +15,7 @@ in
         text = ''
           repo_url=$(git remote get-url origin | sed -E 's#(git|forgejo)@([A-Za-z0-9.-]+):#https://\2/#;s#.git$##')
 
+          repo_url="''${repo_url//home02/git.oliverdavies.uk}"
           repo_url="''${repo_url//ssh.oliverdavies.uk/git.oliverdavies.uk}"
 
           xdg-open "$repo_url"
