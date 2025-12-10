@@ -37,6 +37,9 @@
           ];
 
           locations."/".tryFiles = "$uri $uri.html $uri/index.html =404";
+          locations."/".extraConfig = ''
+            add_header X-Robots-Tag "noindex, nofollow, nosnippet, noarchive";
+          '';
 
           extraConfig = ''
             port_in_redirect off;
@@ -44,10 +47,6 @@
             # Remove trailing slashes.
             rewrite ^/(.*)/$ /$1 permanent;
           '';
-
-          basicAuth = {
-            test = "test";
-          };
         };
 
         virtualHosts."www.${domain}" = {
