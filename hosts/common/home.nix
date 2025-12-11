@@ -65,15 +65,6 @@ in
     LC_ALL = "en_GB.UTF-8";
     LC_CTYPE = "en_GB.UTF-8";
     PASSWORD_STORE_DIR = "${dataHome}/pass";
-    PATH = lib.concatStringsSep ":" [
-      "$PATH"
-      "$HOME/go/bin"
-
-      # mkdir .git/safe in the root of repositories you trust.
-      ".git/safe/../../bin"
-      ".git/safe/../../node_modules/.bin"
-      ".git/safe/../../vendor/bin"
-    ];
     PULUMI_SKIP_UPDATE_CHECK = "true";
     W3M_DIR = "${stateHome}/w3m";
     WGETRC = "${configHome}/wgetrc";
