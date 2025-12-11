@@ -68,8 +68,11 @@ in
     PATH = lib.concatStringsSep ":" [
       "$PATH"
       "$HOME/go/bin"
-      "./vendor/bin"
-      "./node_modules/.bin"
+
+      # mkdir .git/safe in the root of repositories you trust.
+      ".git/safe/../../bin"
+      ".git/safe/../../node_modules/.bin"
+      ".git/safe/../../vendor/bin"
     ];
     PULUMI_SKIP_UPDATE_CHECK = "true";
     W3M_DIR = "${stateHome}/w3m";
