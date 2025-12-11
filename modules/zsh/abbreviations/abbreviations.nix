@@ -37,9 +37,7 @@
     gca = "git commit --amend";
     gcan = "git commit --amend --no-edit";
     gcl = "git clone";
-    gcm = "git commit --message";
     gcn = "git commit --no-verify";
-    gcnm = "git commit --no-verify --message";
     gco = "git checkout";
     gcob = "git checkout -b";
     gd = "git diff";
