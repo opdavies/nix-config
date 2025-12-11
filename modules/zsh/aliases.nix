@@ -26,6 +26,7 @@
           l = "${getExe pkgs.eza} -al";
           laptop-checklist = "$EDITOR ${notes}/laptop-checklist.txt";
           laptops = "$EDITOR ${notes}/laptops.txt";
+          path = "echo $PATH | ${pkgs.coreutils}/bin/tr \":\" \"\\n\"";
           restart-dwmblocks = "pkill -9 dwmblocks && dwmblocks &";
           run = "./run";
           tag = "tag-release";
