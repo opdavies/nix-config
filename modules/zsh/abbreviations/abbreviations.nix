@@ -108,7 +108,7 @@
     rt = "./run test";
 
     nah = "git reset --hard; git clean -fd";
-    wip = "git commit -m wip";
+    wip = "git commit -m wip --no-verify";
 
     c = "composer";
     ci = "composer install";
