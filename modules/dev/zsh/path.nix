@@ -7,10 +7,11 @@
         "$PATH"
         "$HOME/go/bin"
 
-        # mkdir .git/safe in the root of repositories you trust.
-        ".git/safe/../../bin"
-        ".git/safe/../../node_modules/.bin"
-        ".git/safe/../../vendor/bin"
+        # mkdir .safe in the root of trusted repositories.
+        ".safe/../../bin"
+        ".safe/../../node_modules/.bin"
+        ".safe/../../result/bin"
+        ".safe/../../vendor/bin"
       ];
     };
   };
