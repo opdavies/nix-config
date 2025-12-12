@@ -12,7 +12,9 @@
         checkout.defaultRemote = "origin";
         color.ui = true;
         column.ui = "auto";
+
         commit.template = "${config.xdg.configHome}/git/message";
+        commit.verbose = true;
 
         core = {
           editor = "nvim";
