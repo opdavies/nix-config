@@ -23,6 +23,7 @@
           cal = "cal --three";
           cat = "${getExe pkgs.bat} --plain --wrap character";
           chmox = "chmod +x";
+          grep = "grep --exclude-dir .git";
           l = "${getExe pkgs.eza} -al";
           laptop-checklist = "$EDITOR ${notes}/laptop-checklist.txt";
           laptops = "$EDITOR ${notes}/laptops.txt";
