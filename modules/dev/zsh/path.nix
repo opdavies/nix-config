@@ -9,10 +9,10 @@
         "$HOME/tmp/bin"
 
         # mkdir .safe in the root of trusted repositories.
-        ".safe/../../bin"
-        ".safe/../../node_modules/.bin"
-        ".safe/../../result/bin"
-        ".safe/../../vendor/bin"
+        ".safe/../bin"
+        ".safe/../node_modules/.bin"
+        ".safe/../result/bin"
+        ".safe/../vendor/bin"
       ];
     };
   };
