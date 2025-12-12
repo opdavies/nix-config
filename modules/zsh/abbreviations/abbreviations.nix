@@ -112,7 +112,6 @@
     nah = "git reset --hard; git clean -fd";
     wip = "git commit -m wip --no-verify";
 
-    c = "composer";
     ci = "composer install";
     cr = "composer require";
     crd = "composer require drupal/%";

@@ -23,6 +23,19 @@
         alias -s {pdf,PDF}="background okular"
         alias -s {zip,ZIP}="unzip -l"
 
+        # No arguments: runs `composer install`.
+        # With arguments: acts like `composer`.
+        c() {
+          if [[ $# -gt 0 ]]; then
+            composer "$@"
+          else
+            composer validate --strict
+            composer install
+          fi
+
+          compdef c=composer
+        }
+
         # No arguments: runs `git status`.
         # With arguments: acts like `git`.
         g() {
