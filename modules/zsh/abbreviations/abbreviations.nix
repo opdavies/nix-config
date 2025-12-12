@@ -92,12 +92,14 @@
     dee = "direnv edit";
     nb = "nix build";
     nd = "nix develop";
+    ndp = "nix develop path://$PWD";
     nf = "nix flake";
     nfc = "nix flake check";
     nfs = "nix flake show";
     nfu = "nix flake update";
     nr = "nix run";
     nrn = "nix run nixpkgs#%";
+    nrp = "nix run path://$PWD";
     nsn = "nix shell nixpkgs#%";
 
     # run scripts.
