@@ -15,6 +15,10 @@
           repo_url="$1"
           repo_url="''${repo_url%.git}"
 
+          # Expand `github:` to the full URL, similar to Nix.
+          # TODO: add `gitlab` and `forgejo`.
+          repo_url="''${repo_url/github:/https:\/\/github.com\/}"
+
           if [[ "$repo_url" =~ ^(git@|https://|ssh://forgejo@)?([^:/]+)[:/](.*)/(.*)$ ]]; then
             domain="''${BASH_REMATCH[2]}"
 
