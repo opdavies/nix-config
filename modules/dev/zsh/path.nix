@@ -8,11 +8,11 @@
         "$HOME/go/bin"
         "$HOME/tmp/bin"
 
-        # mkdir .safe in the root of trusted repositories.
-        ".safe/../bin"
-        ".safe/../node_modules/.bin"
-        ".safe/../result/bin"
-        ".safe/../vendor/bin"
+        # mkdir .git/safe in the root of repositories you trust.
+        ".git/safe/../../bin"
+        ".git/safe/../../node_modules/.bin"
+        ".git/safe/../../result/bin"
+        ".git/safe/../../vendor/bin"
       ];
     };
   };
