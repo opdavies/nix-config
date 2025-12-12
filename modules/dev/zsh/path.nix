@@ -6,6 +6,7 @@
       PATH = lib.concatStringsSep ":" [
         "$PATH"
         "$HOME/go/bin"
+        "$HOME/tmp/bin"
 
         # mkdir .safe in the root of trusted repositories.
         ".safe/../../bin"
