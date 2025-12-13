@@ -62,11 +62,6 @@
           stateVersion = "25.05";
         };
 
-        lemp11 = mkHost {
-          hostname = "lemp11";
-          stateVersion = "25.05";
-        };
-
         t480 = mkHost {
           hostname = "t480";
         };
