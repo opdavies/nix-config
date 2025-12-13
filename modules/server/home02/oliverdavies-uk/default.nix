@@ -23,38 +23,86 @@
         };
       };
 
-      services.nginx = {
-        enable = true;
+      services.nginx =
+        let
+          hugo = {
+            root = "/nginx-data/oliverdavies-hugo";
+          };
 
-        virtualHosts."www.${domain}" = {
-          root = "/var/www/vhosts/website-sculpin";
+          sculpin = {
+            root = "/nginx-data/oliverdavies-sculpin";
+          };
+        in
+        {
+          enable = true;
 
-          listen = [
+          virtualHosts."www.${domain}" =
+            let
+              mkHugoLocations =
+                {
+                  exact ? [ ],
+                  prefix ? [ ],
+                }:
+                (builtins.listToAttrs (
+                  map (path: {
+                    name = "= ${path}";
+
+                    value = {
+                      root = hugo.root;
+                      tryFiles = "$uri $uri.html $uri/index.html =404";
+                    };
+                  }) exact
+                ))
+                // (builtins.listToAttrs (
+                  map (path: {
+                    name = "^~ ${path}/";
+
+                    value = {
+                      root = hugo.root;
+                      tryFiles = "$uri $uri.html $uri.html $uri/index.html =404";
+                    };
+                  }) prefix
+                ));
+            in
             {
-              inherit port;
+              root = sculpin.root;
 
-              addr = "localhost";
-            }
-          ];
+              listen = [
+                {
+                  inherit port;
 
-          locations."/".tryFiles = "$uri $uri.html $uri/index.html =404";
+                  addr = "localhost";
+                }
+              ];
 
-          extraConfig = ''
-            port_in_redirect off;
+              locations =
+                mkHugoLocations {
+                  exact = [
+                    "/"
+                    "/homelab"
+                  ];
+                  prefix = [ ];
+                }
+                // {
+                  "/".tryFiles = "$uri $uri.html $uri/index.html =404";
+                };
 
-            # Remove trailing slashes.
-            rewrite ^/(.*)/$ /$1 permanent;
+              extraConfig = ''
+                port_in_redirect off;
 
-            error_page 404 /404;
+                # Remove trailing slashes.
+                rewrite ^/(.*)/$ /$1 permanent;
 
-            rewrite ^/talks/archive/?$ /talks permanent;
-            rewrite ^/talks/(.*)$ /presentations/$1 permanent;
-            rewrite ^/talks/?$ /presentations permanent;
+                error_page 404 /404;
 
-            ${redirects}
-          '';
+                rewrite ^/talks/archive/?$ /talks permanent;
+                rewrite ^/talks/(.*)$ /presentations/$1 permanent;
+                rewrite ^/talks/?$ /presentations permanent;
+
+                ${redirects}
+              '';
+            };
         };
-      };
 
       services.cloudflared = {
         enable = true;
