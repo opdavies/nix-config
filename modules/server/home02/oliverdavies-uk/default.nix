@@ -3,7 +3,39 @@
     { config, ... }:
     let
       domain = "oliverdavies.uk";
-      port = 9098;
+
+      ports = import ./_ports.nix;
+
+      sites = import ./_sites.nix { inherit domain ports; };
+
+      generatedIngresses = builtins.listToAttrs (
+        map (site: {
+          name = site.url;
+          value = "http://localhost:${toString site.port}";
+        }) sites
+      );
+
+      generatedVhosts = builtins.listToAttrs (
+        map (site: {
+          name = site.url;
+          value = {
+            root = site.root;
+
+            listen = [
+              {
+                addr = "localhost";
+                port = site.port;
+              }
+            ];
+
+            locations."/" = {
+              tryFiles = "$uri $uri.html $uri/index.html =404";
+            };
+
+            extraConfig = site.extraConfig;
+          };
+        }) sites
+      );
 
       redirects = builtins.concatStringsSep "\n" (
         map (r: "rewrite ^${r.from}/?$ ${r.to} redirect;") (import ./_redirects.nix)
@@ -36,72 +68,74 @@
         {
           enable = true;
 
-          virtualHosts."www.${domain}" =
-            let
-              mkHugoLocations =
-                {
-                  exact ? [ ],
-                  prefix ? [ ],
-                }:
-                (builtins.listToAttrs (
-                  map (path: {
-                    name = "= ${path}";
+          virtualHosts = {
+            "www.${domain}" =
+              let
+                mkHugoLocations =
+                  {
+                    exact ? [ ],
+                    prefix ? [ ],
+                  }:
+                  (builtins.listToAttrs (
+                    map (path: {
+                      name = "= ${path}";
 
-                    value = {
-                      root = hugo.root;
-                      tryFiles = "$uri $uri.html $uri/index.html =404";
-                    };
-                  }) exact
-                ))
-                // (builtins.listToAttrs (
-                  map (path: {
-                    name = "^~ ${path}/";
+                      value = {
+                        root = hugo.root;
+                        tryFiles = "$uri $uri.html $uri/index.html =404";
+                      };
+                    }) exact
+                  ))
+                  // (builtins.listToAttrs (
+                    map (path: {
+                      name = "^~ ${path}/";
 
-                    value = {
-                      root = hugo.root;
-                      tryFiles = "$uri $uri.html $uri.html $uri/index.html =404";
-                    };
-                  }) prefix
-                ));
-            in
-            {
-              root = sculpin.root;
+                      value = {
+                        root = hugo.root;
+                        tryFiles = "$uri $uri.html $uri.html $uri/index.html =404";
+                      };
+                    }) prefix
+                  ));
+              in
+              {
+                root = sculpin.root;
 
-              listen = [
-                {
-                  inherit port;
+                listen = [
+                  {
+                    addr = "localhost";
+                    port = ports.nginx.oliverdavies;
+                  }
+                ];
 
-                  addr = "localhost";
-                }
-              ];
+                locations =
+                  mkHugoLocations {
+                    exact = [
+                      "/"
+                      "/homelab"
+                    ];
+                    prefix = [ ];
+                  }
+                  // {
+                    "/".tryFiles = "$uri $uri.html $uri/index.html =404";
+                  };
 
-              locations =
-                mkHugoLocations {
-                  exact = [
-                    "/"
-                    "/homelab"
-                  ];
-                  prefix = [ ];
-                }
-                // {
-                  "/".tryFiles = "$uri $uri.html $uri/index.html =404";
-                };
+                extraConfig = ''
+                  port_in_redirect off;
 
-              extraConfig = ''
-                port_in_redirect off;
+                  # Remove trailing slashes.
+                  rewrite ^/(.*)/$ /$1 permanent;
 
-                # Remove trailing slashes.
-                rewrite ^/(.*)/$ /$1 permanent;
+                  error_page 404 /404;
 
-                error_page 404 /404;
+                  rewrite ^/talks/archive/?$ /talks permanent;
+                  rewrite ^/talks/(.*)$ /presentations/$1 permanent;
+                  rewrite ^/talks/?$ /presentations permanent;
 
-                rewrite ^/talks/archive/?$ /talks permanent;
-                rewrite ^/talks/(.*)$ /presentations/$1 permanent;
-                rewrite ^/talks/?$ /presentations permanent;
-
-                ${redirects}
-              '';
-            };
+                  ${redirects}
+                '';
+              };
+          }
+          // generatedVhosts;
         };
 
       services.cloudflared = {
@@ -110,7 +144,10 @@
         tunnels."c1537889-81ac-4d41-b80d-9657f8db30c7" = {
           credentialsFile = config.age.secrets.cloudflared.path;
           default = "http_status:404";
-          ingress."www.${domain}" = "http://localhost:${toString port}";
+          ingress = {
+            "www.${domain}" = "http://localhost:${toString ports.nginx.oliverdavies}";
+          }
+          // generatedIngresses;
         };
       };
     };
