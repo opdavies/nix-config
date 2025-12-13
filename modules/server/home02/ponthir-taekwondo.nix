@@ -27,7 +27,7 @@
         enable = true;
 
         virtualHosts."test.${domain}" = {
-          root = "/var/www/vhosts/test.${domain}";
+          root = "/nginx-data/test.${domain}";
 
           listen = [
             {
@@ -50,7 +50,7 @@
         };
 
         virtualHosts."www.${domain}" = {
-          root = "/var/www/vhosts/www.${domain}";
+          root = "/nginx-data/www.${domain}";
 
           listen = [
             {
