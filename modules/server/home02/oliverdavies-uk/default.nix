@@ -112,13 +112,34 @@
                     exact = [
                       "/"
                       "/blog"
+                      "/automated-testing"
+                      "/bcm"
+                      "/bco"
+                      "/books"
+                      "/brumphp"
+                      "/build-configs"
+                      "/dcg"
+                      "/drupalcamp-ghent"
+                      "/drupal-london"
+                      "/drupal-upgrade"
+                      "/examples"
                       "/homelab"
+                      "/mentor"
+                      "/mob"
+                      "/phpberks"
+                      "/press"
+                      "/sfs"
+                      "/speaker"
+                      "/sponsor"
+                      "/things-about-php"
+                      "/uses"
                     ];
                     prefix = [
                       "/blog"
                       "/build" # Needed for CSS.
                       "/daily"
                       "/dailys"
+                      "/notes"
                     ];
                   }
                   // {
