@@ -34,6 +34,7 @@
             "general.useragent.locale" = "en-GB";
             "intl.accept_languages" = "en-GB, en";
             "intl.regional_prefs.use_os_locales" = true;
+            "privacy.clearOnShutdown_v2.cookiesAndStorage" = false;
           };
         };
       };
