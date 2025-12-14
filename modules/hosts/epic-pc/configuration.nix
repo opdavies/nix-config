@@ -85,6 +85,7 @@
         gnome-software
         libreoffice
         mpv
+        rhythmbox
         vlc
         vscodium
       ];
