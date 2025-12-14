@@ -111,9 +111,15 @@
                   mkHugoLocations {
                     exact = [
                       "/"
+                      "/blog"
                       "/homelab"
                     ];
-                    prefix = [ ];
+                    prefix = [
+                      "/blog"
+                      "/build" # Needed for CSS.
+                      "/daily"
+                      "/dailys"
+                    ];
                   }
                   // {
                     "/".tryFiles = "$uri $uri.html $uri/index.html =404";
