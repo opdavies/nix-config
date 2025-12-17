@@ -127,6 +127,7 @@
                       "/mentor"
                       "/mob"
                       "/phpberks"
+                      "/podcast"
                       "/presentations"
                       "/press"
                       "/sfs"
@@ -141,6 +142,7 @@
                       "/daily"
                       "/dailys"
                       "/notes"
+                      "/podcast"
                       "/presentations"
                     ];
                   }
