@@ -71,7 +71,6 @@
     [[ -n $NODE_VERSION ]] && parts+=("$(prompt_magenta "node-$NODE_VERSION")")
     [[ -n $TAILWIND_VERSION ]] && parts+=("$(prompt_magenta "tailwind-$TAILWIND_VERSION")")
     [[ -n $GO_VERSION ]] && parts+=("$(prompt_magenta "go-$GO_VERSION")")
-    [[ -n $IN_NIX_SHELL ]] && parts+=("$(prompt_cyan "nix-shell")")
     [[ -n $vcs_info_msg_0_ ]] && parts+=("$vcs_info_msg_0_$(prompt_git_last_commit)")
 
     (IFS=" "; printf "%s" "''${parts[*]}")
