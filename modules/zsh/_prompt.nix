@@ -58,6 +58,26 @@
     [[ -n $sha ]] && printf " [%s]" "%{$fg_bold[yellow]%}$sha%{$reset_color%}"
   }
 
+  prompt_git_status() {
+    local git_status="$(git status .)"
+
+    if print "$git_status" | grep -qF "Changes not staged"; then
+      print "changed"
+    elif print "$git_status" | grep -qF "Changes to be committed"; then
+      print "staged"
+    elif print "$git_status" | grep -qF "Untracked files"; then
+      print "untracked"
+    else
+      print "unchanged"
+    fi
+  }
+
+  prompt_git_status_symbol() {
+    case $(prompt_git_status) in
+      changed|staged|untracked) prompt_red " (*)";;
+    esac
+  }
+
   build_prompt() {
     GO_VERSION="''${GO_VERSION%.*}"
     NODE_VERSION="''${NODE_VERSION%.*}"
@@ -71,7 +91,7 @@
     [[ -n $NODE_VERSION ]] && parts+=("$(prompt_magenta "node-$NODE_VERSION")")
     [[ -n $TAILWIND_VERSION ]] && parts+=("$(prompt_magenta "tailwind-$TAILWIND_VERSION")")
     [[ -n $GO_VERSION ]] && parts+=("$(prompt_magenta "go-$GO_VERSION")")
-    [[ -n $vcs_info_msg_0_ ]] && parts+=("$vcs_info_msg_0_$(prompt_git_last_commit)")
+    [[ -n $vcs_info_msg_0_ ]] && parts+=("$vcs_info_msg_0_$(prompt_git_last_commit)$(prompt_git_status_symbol)")
 
     (IFS=" "; printf "%s" "''${parts[*]}")
 
