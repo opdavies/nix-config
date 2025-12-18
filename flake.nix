@@ -44,7 +44,8 @@
       url = "github:nix-community/nixvim";
     };
 
-    nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-24.11";
+    nixpkgs-2411.url = "github:nixos/nixpkgs/nixos-24.11";
+    nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-25.11";
 
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 

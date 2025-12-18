@@ -15,6 +15,10 @@
   };
 
   stable-packages = final: _prev: {
+    nixpkgs-2411 = import inputs.nixpkgs-2411 {
+      system = final.system;
+    };
+
     stable = import inputs.nixpkgs-stable {
       system = final.system;
     };

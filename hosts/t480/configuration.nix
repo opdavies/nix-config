@@ -68,6 +68,7 @@
     libreoffice
     meslo-lg
     nextcloud-client
+    nixpkgs-2411.gscan2pdf
     obs-studio
     pam_gnupg
     pamixer
@@ -75,7 +76,6 @@
     peek
     pmutils
     shotwell
-    stable.gscan2pdf
     sxiv
     xcape
     xsel
