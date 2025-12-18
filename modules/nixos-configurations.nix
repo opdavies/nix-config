@@ -21,10 +21,11 @@
         {
           hostname,
           modules ? [ ],
+          nixpkgs ? inputs.nixpkgs,
           stateVersion ? "22.11",
           system ? "x86_64-linux",
         }:
-        inputs.nixpkgs.lib.nixosSystem {
+        nixpkgs.lib.nixosSystem {
           inherit system;
 
           modules =
@@ -59,6 +60,7 @@
 
         home02 = mkHost {
           hostname = "home02";
+          nixpkgs = inputs.nixpkgs-stable;
           stateVersion = "25.05";
         };
 
