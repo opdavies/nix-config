@@ -55,119 +55,40 @@
         };
       };
 
-      services.nginx =
-        let
-          hugo = {
+      services.nginx = {
+        enable = true;
+
+        virtualHosts = {
+          "www.${domain}" = {
             root = "/nginx-data/oliverdavies-hugo";
-          };
 
-          sculpin = {
-            root = "/nginx-data/oliverdavies-sculpin";
-          };
-        in
-        {
-          enable = true;
-
-          virtualHosts = {
-            "www.${domain}" =
-              let
-                mkHugoLocations =
-                  {
-                    exact ? [ ],
-                    prefix ? [ ],
-                  }:
-                  (builtins.listToAttrs (
-                    map (path: {
-                      name = "= ${path}";
-
-                      value = {
-                        root = hugo.root;
-                        tryFiles = "$uri $uri.html $uri/index.html =404";
-                      };
-                    }) exact
-                  ))
-                  // (builtins.listToAttrs (
-                    map (path: {
-                      name = "^~ ${path}/";
-
-                      value = {
-                        root = hugo.root;
-                        tryFiles = "$uri $uri.html $uri.html $uri/index.html =404";
-                      };
-                    }) prefix
-                  ));
-              in
+            listen = [
               {
-                root = sculpin.root;
+                addr = "localhost";
+                port = ports.nginx.oliverdavies;
+              }
+            ];
 
-                listen = [
-                  {
-                    addr = "localhost";
-                    port = ports.nginx.oliverdavies;
-                  }
-                ];
+            locations."/".tryFiles = "$uri $uri.html $uri/index.html =404";
 
-                locations =
-                  mkHugoLocations {
-                    exact = [
-                      "/"
-                      "/blog"
-                      "/automated-testing"
-                      "/bcm"
-                      "/bco"
-                      "/books"
-                      "/brumphp"
-                      "/build-configs"
-                      "/dcg"
-                      "/drupalcamp-ghent"
-                      "/drupal-london"
-                      "/drupal-upgrade"
-                      "/examples"
-                      "/homelab"
-                      "/mentor"
-                      "/mob"
-                      "/phpberks"
-                      "/podcast"
-                      "/presentations"
-                      "/press"
-                      "/sfs"
-                      "/speaker"
-                      "/sponsor"
-                      "/things-about-php"
-                      "/uses"
-                    ];
-                    prefix = [
-                      "/blog"
-                      "/build" # Needed for CSS.
-                      "/daily"
-                      "/dailys"
-                      "/notes"
-                      "/podcast"
-                      "/presentations"
-                    ];
-                  }
-                  // {
-                    "/".tryFiles = "$uri $uri.html $uri/index.html =404";
-                  };
+            extraConfig = ''
+              port_in_redirect off;
 
-                extraConfig = ''
-                  port_in_redirect off;
+              # Remove trailing slashes.
+              rewrite ^/(.*)/$ /$1 permanent;
 
-                  # Remove trailing slashes.
-                  rewrite ^/(.*)/$ /$1 permanent;
+              error_page 404 /404;
 
-                  error_page 404 /404;
+              rewrite ^/talks/archive/?$ /talks permanent;
+              rewrite ^/talks/(.*)$ /presentations/$1 permanent;
+              rewrite ^/talks/?$ /presentations permanent;
 
-                  rewrite ^/talks/archive/?$ /talks permanent;
-                  rewrite ^/talks/(.*)$ /presentations/$1 permanent;
-                  rewrite ^/talks/?$ /presentations permanent;
-
-                  ${redirects}
-                '';
-              };
-          }
-          // generatedVhosts;
-        };
+              ${redirects}
+            '';
+          };
+        }
+        // generatedVhosts;
+      };
 
       services.cloudflared = {
         enable = true;
