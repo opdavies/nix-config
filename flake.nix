@@ -64,6 +64,9 @@
       url = "git+https://git.oliverdavies.uk/opdavies/suckless";
     };
 
+    treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
+    treefmt-nix.url = "github:numtide/treefmt-nix";
+
     vim-textobj-xmlattr = {
       flake = false;
       url = "github:whatyouhide/vim-textobj-xmlattr";

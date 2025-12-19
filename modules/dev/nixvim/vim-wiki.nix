@@ -8,7 +8,7 @@
       list = [
         {
           ext = ".md";
-          path  = "~/Nextcloud/Notes";
+          path = "~/Nextcloud/Notes";
           syntax = "markdown";
         }
       ];

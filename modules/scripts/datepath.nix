@@ -1,4 +1,4 @@
-{  withSystem, ... }:
+{ withSystem, ... }:
 
 let
   name = "datepath";

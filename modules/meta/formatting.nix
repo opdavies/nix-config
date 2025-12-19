@@ -1,7 +1,22 @@
+{ inputs, ... }:
 {
-  perSystem =
-    { pkgs, ... }:
-    {
-      formatter = pkgs.nixfmt-rfc-style;
+  imports = [
+    inputs.treefmt-nix.flakeModule
+  ];
+
+  perSystem.treefmt = {
+    flakeCheck = true;
+
+    programs = {
+      nixfmt.enable = true;
+
+      shellcheck = {
+        enable = true;
+
+        excludes = [ ".envrc" ];
+        includes = [ "bin/*" ];
+      };
     };
+  };
+
 }

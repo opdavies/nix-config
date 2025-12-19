@@ -1,6 +1,6 @@
 {
   flake.modules.homeManager.base =
-    { config, ...}:
+    { config, ... }:
     {
       home.sessionVariables.NOTES_DIRECTORY = "${config.xdg.userDirs.documents}/notes";
     };

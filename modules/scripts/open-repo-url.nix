@@ -10,7 +10,10 @@ in
       packages.${name} = pkgs.writeShellApplication {
         inherit name;
 
-        runtimeInputs = with pkgs; [ coreutils git ];
+        runtimeInputs = with pkgs; [
+          coreutils
+          git
+        ];
 
         text = ''
           repo_url=$(git remote get-url origin | sed -E 's#(git|forgejo)@([A-Za-z0-9.-]+):#https://\2/#;s#.git$##')
