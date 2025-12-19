@@ -12,6 +12,7 @@
         server-forgejo
         server-nextcloud
         server-peertube
+        tailscale
       ];
 
       homelab.services =

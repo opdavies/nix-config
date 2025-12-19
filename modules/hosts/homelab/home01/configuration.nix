@@ -15,6 +15,7 @@
         server-paperless
         server-tubearchivist
         server-uptime-kuma
+        tailscale
         users-eric
       ];
 
