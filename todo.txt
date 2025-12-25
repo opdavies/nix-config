@@ -1,18 +1,16 @@
 Configure external hard drives on home01.
 
-server:
-jellyfin
-immich
-tubearchivist
-websites
-forgejo
-
-Create a Home Manager module for bluetuith.
-Enable tree-fmt
-
 Error detected while processing BufWritePost Autocommands for "*":
 Error running vale: ENOENT: no such file or directory
 
-Re-add spellfile
-
 Re-add low battery notifications.
+
+move neovim into config?
+move alacritty into config?
+move tmux into config?
+
+neovim:
+re-add cmp
+re-add snippets
+re-add conform?
+re-add nvim-lint?
