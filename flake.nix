@@ -5,6 +5,11 @@
       url = "github:ryantm/agenix";
     };
 
+    betterfox = {
+      flake = false;
+      url = "github:yokoffing/Betterfox";
+    };
+
     bop-scripts = {
       flake = false;
       url = "github:breadonpenguins/scripts";
