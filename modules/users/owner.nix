@@ -27,6 +27,13 @@
           "/home/${config.flake.meta.owner.username}/.ssh/id_rsa"
         ];
       };
+
+      home-manager.users.${config.flake.meta.owner.username} = {
+        home.xdg.configFile."pam-gnupg".text = ''
+          098EE055DAD2B9CB68154C6759DD38292D2273B6
+          1E21B58D69FFEFAD077F152A50FEA938A3413F50
+        '';
+      };
     };
   };
 }
