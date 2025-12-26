@@ -8,7 +8,6 @@
 
     ../common
 
-    ./secrets.nix
     ./xserver.nix
   ];
 
