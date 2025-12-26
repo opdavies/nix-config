@@ -1,4 +1,4 @@
-{ self, ... }:
+{ inputs, ... }:
 
 {
   flake.modules.homeManager.dev =
@@ -60,7 +60,7 @@
 
       xdg.configFile."nvim" = {
         recursive = true;
-        source = config.lib.file.mkOutOfStoreSymlink "${self}/config/neovim";
+        source = config.lib.file.mkOutOfStoreSymlink "${inputs.dotfiles}/neovim";
       };
     };
 }

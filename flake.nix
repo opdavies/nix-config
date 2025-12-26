@@ -20,6 +20,11 @@
       url = "github:nix-community/disko";
     };
 
+    dotfiles = {
+      flake = false;
+      url = "git+https://git.oliverdavies.uk/opdavies/dotfiles";
+    };
+
     flake-parts.url = "github:hercules-ci/flake-parts";
 
     git-repo-updater = {
