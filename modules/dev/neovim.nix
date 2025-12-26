@@ -19,14 +19,16 @@
           cmp-buffer
           cmp-nvim-lsp
           cmp-path
+          cmp_luasnip
           gitsigns-nvim
           lazydev-nvim
           lspkind-nvim
+          luasnip
           nvim-cmp
           nvim-lspconfig
           phpactor
-          telescope-nvim
           telescope-fzf-native-nvim
+          telescope-nvim
           vimwiki
 
           (nvim-treesitter.withPlugins (p: [
