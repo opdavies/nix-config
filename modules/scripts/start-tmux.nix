@@ -11,6 +11,7 @@ in
         inherit name;
 
         runtimeInputs = with pkgs; [
+          fd
           fzf
           inputs.z.packages.${pkgs.stdenv.hostPlatform.system}.default
         ];
