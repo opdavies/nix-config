@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ lib, self, ... }:
 
 let
   service = "nextcloud";
@@ -50,7 +50,7 @@ in
         };
 
         age.secrets = {
-          nextcloud-admin-pass-file.file = ../../secrets/nextcloud-admin-pass-file.age;
+          nextcloud-admin-pass-file.file = "${self}/secrets/nextcloud-admin-pass-file.age";
         };
       };
     };
