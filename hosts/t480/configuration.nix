@@ -11,8 +11,6 @@
     ./hardware-configuration.nix
     ./secrets.nix
     ./xserver.nix
-
-    ../../users/opdavies.nix
   ];
 
   services = {
