@@ -13,6 +13,10 @@
     ];
 
     home-manager.users.${config.flake.meta.owner.username}.imports =
-      with config.flake.modules.homeManager; [ suckless ];
+      with config.flake.modules.homeManager; [
+        browser-firefox
+        dev
+        suckless
+      ];
   };
 }

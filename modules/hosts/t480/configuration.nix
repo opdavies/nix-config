@@ -87,11 +87,5 @@
       };
 
       security.sudo.wheelNeedsPassword = false;
-
-      home-manager.users.${config.flake.meta.owner.username}.imports =
-        with config.flake.modules.homeManager; [
-          browser-firefox
-          dev
-        ];
     };
 }
