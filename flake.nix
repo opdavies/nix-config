@@ -41,11 +41,6 @@
 
     import-tree.url = "github:vic/import-tree";
 
-    nix-index-database = {
-      inputs.nixpkgs.follows = "nixpkgs";
-      url = "github:nix-community/nix-index-database";
-    };
-
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
     nixpkgs-2411.url = "github:nixos/nixpkgs/nixos-24.11";
