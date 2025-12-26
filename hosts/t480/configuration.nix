@@ -8,7 +8,6 @@
 
     ../common
 
-    ./hardware-configuration.nix
     ./secrets.nix
     ./xserver.nix
   ];
