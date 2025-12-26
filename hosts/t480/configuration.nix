@@ -7,8 +7,6 @@
     inputs.nixos-hardware.nixosModules.lenovo-thinkpad-t480
 
     ../common
-
-    ./xserver.nix
   ];
 
   services = {
