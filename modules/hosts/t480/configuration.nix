@@ -85,7 +85,5 @@
         HandleLidSwitchExternalPower = "ignore";
         HandlePowerKey = "supend-then-hibernate";
       };
-
-      security.sudo.wheelNeedsPassword = false;
     };
 }
