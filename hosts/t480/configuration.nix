@@ -9,7 +9,6 @@
     ../common
 
     ./hardware-configuration.nix
-    ./cron.nix
     ./secrets.nix
     ./xserver.nix
 
