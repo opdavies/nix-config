@@ -1,3 +1,7 @@
 {
-  flake.modules.homeManager.dev.programs.tmux.enable = true;
+  flake.modules.homeManager.dev =
+    { pkgs, ... }:
+    {
+      home.packages = [ pkgs.tmux ];
+    };
 }
