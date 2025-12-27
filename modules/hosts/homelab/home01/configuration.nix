@@ -16,7 +16,6 @@
         server-tubearchivist
         server-uptime-kuma
         tailscale
-        users-eric
       ];
 
       homelab.services =
