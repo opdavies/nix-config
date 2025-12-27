@@ -6,7 +6,6 @@
       modulesPath,
       ...
     }:
-
     {
       imports = [
         (modulesPath + "/installer/scan/not-detected.nix")
@@ -14,24 +13,22 @@
 
       boot.initrd.availableKernelModules = [
         "xhci_pci"
-        "ahci"
+        "nvme"
         "usb_storage"
-        "usbhid"
         "sd_mod"
-        "sr_mod"
-        "rtsx_usb_sdmmc"
+        "rtsx_pci_sdmmc"
       ];
       boot.initrd.kernelModules = [ ];
       boot.kernelModules = [ "kvm-intel" ];
       boot.extraModulePackages = [ ];
 
       fileSystems."/" = {
-        device = "/dev/disk/by-uuid/91aef16d-86b5-403a-9557-8f4744d14b4c";
+        device = "/dev/disk/by-uuid/74082ac9-b4b4-4382-972d-ba9abf20d18f";
         fsType = "ext4";
       };
 
       fileSystems."/boot" = {
-        device = "/dev/disk/by-uuid/AC53-593E";
+        device = "/dev/disk/by-uuid/E415-7C87";
         fsType = "vfat";
         options = [
           "fmask=0077"
@@ -39,7 +36,9 @@
         ];
       };
 
-      swapDevices = [ ];
+      swapDevices = [
+        { device = "/dev/disk/by-uuid/66b796b9-3efd-4251-97b5-96f5a9d4ca52"; }
+      ];
 
       networking.useDHCP = lib.mkDefault true;
 
