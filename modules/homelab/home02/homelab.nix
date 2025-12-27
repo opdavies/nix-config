@@ -14,7 +14,7 @@
           enable = true;
 
           domain = config.flake.meta.accounts.forgejo.domain;
-          sshDomain = "ssh.oliverdavies.uk";
+          sshDomain = "ssh.${domain}";
         };
 
         nextcloud = {
@@ -30,7 +30,7 @@
 
           enable = true;
 
-          domain = "videos.oliverdavies.uk";
+          domain = "videos.${domain}";
         };
       };
   };
