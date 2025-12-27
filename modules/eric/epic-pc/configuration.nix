@@ -1,6 +1,6 @@
 {
   flake.modules.nixos."nixosConfigurations/epic-pc" =
-    { pkgs, stateVersion, ... }:
+    { pkgs, ... }:
     {
       nix.settings = {
         auto-optimise-store = true;
