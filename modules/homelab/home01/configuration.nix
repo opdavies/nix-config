@@ -1,4 +1,9 @@
-{ inputs, lib, ... }:
+{
+  inputs,
+  lib,
+  self,
+  ...
+}:
 
 {
   flake.modules.nixos."nixosConfigurations/home01" =
@@ -134,8 +139,8 @@
       ];
 
       age.secrets = {
-        cloudflare.file = ../../../../secrets/cloudflare.age;
-        freshrss-password-file.file = ../../../../secrets/freshrss-password-file.age;
+        cloudflare.file = "${self}/secrets/cloudflare.age";
+        freshrss-password-file.file = "${self}/secrets/freshrss-password-file.age";
       };
 
       networking.firewall.allowedTCPPorts = [
