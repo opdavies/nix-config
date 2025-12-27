@@ -1,14 +1,7 @@
-{ inputs, ... }:
-
 {
   flake.modules.nixos."nixosConfigurations/epic-pc" =
     { pkgs, stateVersion, ... }:
     {
-      imports = with inputs.self.modules.nixos; [
-        cinnamon-desktop
-        eric
-      ];
-
       nix.settings = {
         auto-optimise-store = true;
 
