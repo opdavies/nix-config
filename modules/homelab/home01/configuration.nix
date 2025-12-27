@@ -15,8 +15,6 @@
         warn-dirty = false;
       };
 
-      networking.hostName = "home01";
-
       system.stateVersion = "25.05";
 
       boot.loader.efi.canTouchEfiVariables = true;
