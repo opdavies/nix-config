@@ -1,22 +1,28 @@
+{ config, ... }:
+
 {
-  flake.modules.nixos.eric = {
-    system.autoUpgrade = {
-      enable = true;
-
-      flake = "git+https://git.oliverdavies.uk/opdavies/nix-config";
-      operation = "boot";
-      upgrade = false;
-    };
-
-    programs.nh = {
-      enable = true;
-
-      clean = {
+  flake.modules.nixos.eric =
+    let
+      inherit (config.flake.meta) repo;
+    in
+    {
+      system.autoUpgrade = {
         enable = true;
 
-        dates = "daily";
-        extraArgs = "--keep 5";
+        flake = repo.flakeUri;
+        operation = "boot";
+        upgrade = false;
+      };
+
+      programs.nh = {
+        enable = true;
+
+        clean = {
+          enable = true;
+
+          dates = "daily";
+          extraArgs = "--keep 5";
+        };
       };
     };
-  };
 }
