@@ -74,10 +74,5 @@
         cloudflare.file = "${self}/secrets/cloudflare.age";
         freshrss-password-file.file = "${self}/secrets/freshrss-password-file.age";
       };
-
-      networking.firewall.allowedTCPPorts = [
-        80
-        443
-      ];
     };
 }
