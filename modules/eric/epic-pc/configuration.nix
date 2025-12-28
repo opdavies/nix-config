@@ -16,8 +16,6 @@
       boot.loader.systemd-boot.enable = true;
       boot.loader.efi.canTouchEfiVariables = true;
 
-      networking.hostName = "epic-pc";
-
       networking.networkmanager.enable = true;
 
       services.pulseaudio.enable = false;
