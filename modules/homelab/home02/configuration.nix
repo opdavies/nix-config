@@ -61,10 +61,6 @@
       security.sudo.wheelNeedsPassword = false;
 
       programs.zsh.enable = true;
-      programs.zsh.interactiveShellInit = ''
-        clear
-        ${lib.getExe pkgs.fastfetch}
-      '';
 
       services.fail2ban.enable = true;
 
