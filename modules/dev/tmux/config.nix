@@ -6,7 +6,7 @@
     {
       xdg.configFile.tmux = {
         recursive = true;
-        source = config.lib.file.mkOutOfStoreSymlink "${inputs.dotfiles}/config/tmux";
+        source = config.lib.file.mkOutOfStoreSymlink "${inputs.dotfiles}/tmux";
       };
     };
 }
