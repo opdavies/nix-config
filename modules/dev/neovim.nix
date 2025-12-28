@@ -29,6 +29,7 @@
           phpactor
           telescope-fzf-native-nvim
           telescope-nvim
+          vim-fugitive
           vimwiki
 
           (nvim-treesitter.withPlugins (p: [
