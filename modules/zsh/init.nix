@@ -5,8 +5,6 @@
     { config, pkgs, ... }:
     {
       programs.zsh.initContent = ''
-        ${import ./_prompt.nix}
-
         # Completions
         source <(z completion zsh)
 
