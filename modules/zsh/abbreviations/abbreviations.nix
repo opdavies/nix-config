@@ -139,5 +139,6 @@
 
     mnf = "man fzf";
     mnt = "man tmux";
+    t = "start-tmux";
   };
 }

@@ -85,9 +85,6 @@
         }
         zle -N git-status
 
-        start-tmux_() { start-tmux }
-        zle -N start-tmux_
-
         clear-tree-2() {
           clear
           ${lib.getExe pkgs.tree} -L 2
@@ -110,7 +107,6 @@
         zle -N clear-ls-all
 
         bindkey ^g git-status
-        bindkey ^f start-tmux_
         bindkey ^h clear-tree-2
         bindkey ^j clear-tree-3
         bindkey ^k clear-ls-all
