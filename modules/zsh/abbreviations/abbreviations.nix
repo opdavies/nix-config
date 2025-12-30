@@ -4,14 +4,12 @@
   ];
 
   flake.modules.homeManager.base.programs.zsh.zsh-abbr.abbreviations = {
-    "v." = "nvim .";
     cl = "clear";
     cs = "create-script";
     daily = "run create-daily next";
     gru = "git-repo-updater";
     rst = "rst2pdf";
     ti = "timer";
-    v = "nvim";
     yt = "yt-dlp";
 
     evl = "export-video-list";
@@ -139,6 +137,16 @@
 
     mnf = "man fzf";
     mnt = "man tmux";
+
+    "v." = "nvim .";
+    v = "nvim";
+    vc = "nvim composer.json";
+    vf = "nvim flake.nix";
+    vp = "nvim package.json";
+
     t = "start-tmux";
+    zt = "z tmux";
+    ztc = "z tmux connect";
+    ztl = "z tmux list";
   };
 }
