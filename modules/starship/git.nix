@@ -1,6 +1,9 @@
 {
   flake.modules.homeManager.base.programs.starship.settings = {
-    git_branch.symbol = "";
+    git_branch = {
+      ignore_branches = [ "main" ];
+      symbol = "";
+    };
 
     git_commit.tag_symbol = "";
 
