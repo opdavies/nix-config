@@ -130,6 +130,7 @@
 
     t = "start-tmux";
     ta = "tmux attach";
+    tat = "tmux attach -t";
     ti = "timer";
     tk = "tmux kill-session";
     tl = "tmux list-sessions";
