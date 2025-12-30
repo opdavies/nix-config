@@ -92,6 +92,7 @@
     gri = "git rebase -i";
     grix = "git rebase -i -x";
     gru = "git-repo-updater";
+    gs = "git status";
     gsh = "git show";
     gst = "git stash";
     gstp = "git stash pop";
