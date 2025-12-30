@@ -4,16 +4,36 @@
   ];
 
   flake.modules.homeManager.base.programs.zsh.zsh-abbr.abbreviations = {
+    alb = "apply local build";
+    als = "apply local switch";
+    alt = "apply local test";
+
+    b = "build";
+
+    ci = "composer install";
     cl = "clear";
+    cr = "composer require";
+    crd = "composer require drupal/%";
     cs = "create-script";
-    daily = "run create-daily next";
-    gru = "git-repo-updater";
-    rst = "rst2pdf";
-    ti = "timer";
-    yt = "yt-dlp";
+    cu = "composer update";
+    cul = "composer update --lock";
+    cw = "composer why";
+    cwn = "composer why-not";
+    cx = "chmod +x";
+
+    d = "dev";
+    dce = "drush config:export -y";
+    dci = "drush config:import -y";
+    dcr = "drush cache:rebuild";
+    dea = "direnv allow";
+    dee = "direnv edit";
+    den = "drush pm:enable -y";
+    deu = "drush pm:uninstall";
+    dscr = "drush php:script";
+    duli = "drush uli";
+    dup = "drush updatedb -y";
 
     evl = "export-video-list";
-    vv = "cat ~/Documents/videos.json";
 
     f = "find .";
     fd = "find . -type d";
@@ -71,6 +91,7 @@
     grev = "git revert";
     gri = "git rebase -i";
     grix = "git rebase -i -x";
+    gru = "git-repo-updater";
     gsh = "git show";
     gst = "git stash";
     gstp = "git stash pop";
@@ -80,14 +101,10 @@
     hbm = "hugo build --minify";
     hs = "hugo serve";
 
-    # tmux
-    ta = "tmux attach";
-    tl = "tmux list-sessions";
-    tk = "tmux kill-session";
+    mnf = "man fzf";
+    mnt = "man tmux";
 
-    # Nix and direnv.
-    dea = "direnv allow";
-    dee = "direnv edit";
+    nah = "git reset --hard; git clean -fd";
     nb = "nix build";
     nd = "nix develop";
     ndp = "nix develop path://$PWD";
@@ -100,33 +117,8 @@
     nrp = "nix run path://$PWD";
     nsn = "nix shell nixpkgs#%";
 
-    # run scripts.
-    r = "./run";
-    rb = "./run build";
-    rpub = "./run publish";
-    rs = "./run switch";
-    rt = "./run test";
-
-    nah = "git reset --hard; git clean -fd";
-    wip = "git commit -m wip --no-verify";
-
-    ci = "composer install";
-    cr = "composer require";
-    crd = "composer require drupal/%";
-    cu = "composer update";
-    cul = "composer update --lock";
-    cw = "composer why";
-    cwn = "composer why-not";
-
-    d = "drush";
-    dce = "drush config:export -y";
-    dci = "drush config:import -y";
-    dcr = "drush cache:rebuild";
-    den = "drush pm:enable -y";
-    deu = "drush pm:uninstall";
-    dscr = "drush php:script";
-    duli = "drush uli";
-    dup = "drush updatedb -y";
+    rmr = "rm -fr";
+    rst = "rst2pdf";
 
     sg = "sculpin generate";
     sge = "sculpin generate --env";
@@ -135,8 +127,11 @@
     sgsw = "sculpin generate --server --watch";
     sgswp = "sculpin generate --server --watch --port";
 
-    mnf = "man fzf";
-    mnt = "man tmux";
+    t = "start-tmux";
+    ta = "tmux attach";
+    ti = "timer";
+    tk = "tmux kill-session";
+    tl = "tmux list-sessions";
 
     "v." = "nvim .";
     v = "nvim";
@@ -144,7 +139,10 @@
     vf = "nvim flake.nix";
     vp = "nvim package.json";
 
-    t = "start-tmux";
+    wip = "git commit -m wip --no-verify";
+
+    yt = "yt-dlp";
+
     zt = "z tmux";
     ztc = "z tmux connect";
     ztl = "z tmux list";
