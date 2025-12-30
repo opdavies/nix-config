@@ -13,7 +13,7 @@
     V = "| nvim -";
     X = "| xargs -I1";
     nv = "--no-verify";
-    st = "source .tmux";
-    sz = "source ~/.config/zsh/.zshrc";
+    sot = "source .tmux";
+    soz = "source ~/.config/zsh/.zshrc";
   };
 }
