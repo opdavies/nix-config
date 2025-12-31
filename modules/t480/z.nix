@@ -51,6 +51,17 @@
           }
 
           {
+            name = "neovim-config";
+            path = "~/Repos/git.oliverdavies.uk/opdavies/dotfiles/neovim";
+          }
+
+          {
+            name = "tmux-config";
+            path = "~/Repos/git.oliverdavies.uk/opdavies/dotfiles/tmux";
+            startup_command = "nvim tmux.conf";
+          }
+
+          {
             name = "todo";
             path = "~";
             startup_command = "z todo";
