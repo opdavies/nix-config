@@ -21,7 +21,7 @@ in
 
           tmux new-window -d -n scratch
 
-          "$EDITOR +Files"
+          "$EDITOR" +Files
         '';
       };
     };
