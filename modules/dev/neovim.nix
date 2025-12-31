@@ -28,6 +28,7 @@
           nvim-lspconfig
           phpactor
           telescope-fzf-native-nvim
+          telescope-live-grep-args-nvim
           telescope-nvim
           vim-fugitive
           vimwiki
