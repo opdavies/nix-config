@@ -27,6 +27,7 @@
 
           runtimeInputs = with pkgs; [
             dmenu
+            fd
             inputs.z.packages.${pkgs.stdenv.hostPlatform.system}.default
             st
           ];
