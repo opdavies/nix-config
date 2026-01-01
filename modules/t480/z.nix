@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.homeManager."nixosConfigurations/t480" = {
+  flake.modules.homeManager.base = {
     xdg.configFile."z/config.yaml".text = lib.generators.toYAML { } {
       tmux = {
         directories = [
