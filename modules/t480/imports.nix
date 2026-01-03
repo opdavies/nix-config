@@ -16,7 +16,6 @@
       with config.flake.modules.homeManager; [
         browser-firefox
         dev
-        suckless
       ];
   };
 }

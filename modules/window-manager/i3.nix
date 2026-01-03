@@ -1,0 +1,68 @@
+{
+  flake.modules = {
+    nixos.gui =
+      { pkgs, ... }:
+      {
+        services = {
+          xserver.windowManager.i3 = {
+            enable = true;
+
+            extraPackages = with pkgs; [
+              # i3status
+              i3blocks
+              i3lock
+            ];
+          };
+        };
+      };
+
+    homeManager.gui =
+      { pkgs, ... }:
+      {
+        programs.i3status = {
+          enable = true;
+
+          general.colors = false;
+
+          modules = {
+            "battery all".settings.last_full_capacity = true;
+
+            "tztime local".settings.format = "%d-%m-%Y %H:%M:%S";
+            cpu_temperature.enable = false;
+            ipv6.enable = false;
+            load.enable = false;
+          };
+        };
+
+        xsession.windowManager.i3 = {
+          enable = true;
+
+          config = {
+            bars = [
+              {
+                position = "bottom";
+                statusCommand = "${pkgs.i3status}/bin/i3status";
+                trayOutput = "none";
+              }
+            ];
+
+            defaultWorkspace = "workspace number 1";
+
+            gaps = {
+              smartBorders = "on";
+              smartGaps = true;
+            };
+
+            modifier = "Mod4";
+
+            terminal = "st";
+          };
+
+          extraConfig = ''
+            # smart_borders on
+            # smart_gaps on
+          '';
+        };
+      };
+  };
+}

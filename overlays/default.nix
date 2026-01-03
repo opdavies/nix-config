@@ -10,7 +10,6 @@
     };
 
   modifications = final: prev: {
-    dwm = import ./mods/dwm { inherit inputs prev; };
     st = import ./mods/st { inherit inputs prev; };
   };
 

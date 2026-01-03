@@ -1,6 +1,6 @@
 systemctl --user import-environment DISPLAY
+i3blocks &
 poweralertd -s &
-dwmblocks &
 gammastep &
 
 sxhkd &
@@ -9,4 +9,4 @@ export GPG_TTY=$(tty)
 export SSH_AUTH_SOCK=$(gpgconf --list-dirs agent-ssh-socket)
 gpg-connect-agent updatestartuptty /bye
 
-exec dwm
+exec i3
