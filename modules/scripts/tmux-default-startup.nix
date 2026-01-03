@@ -11,10 +11,6 @@ in
         inherit name;
 
         text = ''
-          if [[ -x "$PWD/.tmux-sessionizer" ]]; then
-            "$PWD/.tmux-sessionizer"
-          fi
-
           if [[ -x "$PWD/.tmux" ]]; then
             "$PWD/.tmux"
           fi
