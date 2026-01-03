@@ -78,39 +78,6 @@
           command yt-dlp --paths ~/Videos "$@"
         }
 
-        git-status() {
-          clear
-          git status .
-          zle reset-prompt
-        }
-        zle -N git-status
-
-        clear-tree-2() {
-          clear
-          ${lib.getExe pkgs.tree} -L 2
-          zle reset-prompt
-        }
-        zle -N clear-tree-2
-
-        clear-tree-3() {
-          clear
-          ${lib.getExe pkgs.tree} -L 3
-          zle reset-prompt
-        }
-        zle -N clear-tree-3
-
-        clear-ls-all() {
-          clear
-          ls -lah
-          zle reset-prompt
-        }
-        zle -N clear-ls-all
-
-        bindkey ^g git-status
-        bindkey ^h clear-tree-2
-        bindkey ^j clear-tree-3
-        bindkey ^k clear-ls-all
-
         # TODO: re-add this.
         # bindkey -s ^u "open-repo-url\n"
 
