@@ -23,7 +23,7 @@
                 "git.oliverdavies.uk/opdavies/oliverdavies.uk/main"
                 "git.oliverdavies.uk/opdavies/nix-config"
                 "git.oliverdavies.uk/opdavies/dotfiles"
-                "git.oliverdavies.uk/opdavies/z"
+                "git.oliverdavies.uk/opdavies/z/main"
               ];
             in
             # Build a list of abbreviations, such as t1, t2, etc, for the above
