@@ -529,11 +529,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1767394166,
-        "narHash": "sha256-/qrK5fBo3BQf2a52vSejdBAfTnYPHGu6Cuz6sTl2H18=",
+        "lastModified": 1767410336,
+        "narHash": "sha256-T7v3tXojD2P1fBMeaYRZF+sN2eynzTJB2vCK1vJe4pM=",
         "ref": "refs/heads/main",
-        "rev": "b657b8617c30803c5d0427598d198fd1854aeb0b",
-        "revCount": 208,
+        "rev": "4ae62b0e191c0fd47c63cc25679410ab4a2d295c",
+        "revCount": 215,
         "type": "git",
         "url": "https://git.oliverdavies.uk/opdavies/z"
       },
