@@ -82,7 +82,7 @@
 
           {
             name = "website";
-            path = "~/Repos/git.oliverdavies.uk/opdavies/oliverdavies.uk/hugo";
+            path = "~/Repos/git.oliverdavies.uk/opdavies/oliverdavies.uk/main";
           }
         ];
       };
