@@ -129,7 +129,6 @@
     sgswp = "sculpin generate --server --watch --port";
 
     "t." = "z tmux connect .";
-    t = "start-tmux";
     ta = "tmux attach";
     tat = "tmux attach -t";
     ti = "timer";

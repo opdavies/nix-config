@@ -78,8 +78,8 @@
           command yt-dlp --paths ~/Videos "$@"
         }
 
-        # TODO: re-add this.
-        # bindkey -s ^u "open-repo-url\n"
+        bindkey -s ^f "start-tmux\n"
+        bindkey -s ^u "open-repo-url\n"
 
         setopt auto_cd
         setopt auto_pushd
