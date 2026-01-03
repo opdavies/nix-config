@@ -6,6 +6,7 @@
       experimental-features = [
         "flakes"
         "nix-command"
+        "pipe-operators"
       ];
 
       warn-dirty = false;
