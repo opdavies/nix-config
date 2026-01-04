@@ -55,7 +55,7 @@
 
             modifier = "Mod4";
 
-            terminal = "st";
+            terminal = "alacritty";
           };
 
           extraConfig = ''

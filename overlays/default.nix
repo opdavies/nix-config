@@ -9,9 +9,7 @@
       pkgs = final;
     };
 
-  modifications = final: prev: {
-    st = import ./mods/st { inherit inputs prev; };
-  };
+  modifications = final: prev: { };
 
   stable-packages = final: _prev: {
     nixpkgs-2411 = import inputs.nixpkgs-2411 {
