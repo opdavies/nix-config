@@ -1,5 +1,3 @@
-{ inputs, lib, ... }:
-
 {
   flake.modules.nixos."nixosConfigurations/home01" =
     { pkgs, ... }:
