@@ -15,7 +15,7 @@ in
             "$PWD/.tmux"
           fi
 
-          tmux new-window -d -n scratch
+          tmux new-window -dn scratch
 
           "$EDITOR" +Files
         '';
