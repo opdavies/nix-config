@@ -10,11 +10,6 @@
       url = "github:yokoffing/Betterfox";
     };
 
-    bop-scripts = {
-      flake = false;
-      url = "github:breadonpenguins/scripts";
-    };
-
     disko = {
       inputs.nixpkgs.follows = "nixpkgs";
       url = "github:nix-community/disko";

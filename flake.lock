@@ -39,22 +39,6 @@
         "type": "github"
       }
     },
-    "bop-scripts": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1762468291,
-        "narHash": "sha256-kvhro91rmPgSX8LYLTsesLJlOlKp1YJsIg9e+Cb9u6o=",
-        "owner": "breadonpenguins",
-        "repo": "scripts",
-        "rev": "c1c94c3f4b89076dc8f788fae12f639dda663ddb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "breadonpenguins",
-        "repo": "scripts",
-        "type": "github"
-      }
-    },
     "darwin": {
       "inputs": {
         "nixpkgs": [
@@ -395,7 +379,6 @@
       "inputs": {
         "agenix": "agenix",
         "betterfox": "betterfox",
-        "bop-scripts": "bop-scripts",
         "disko": "disko",
         "dotfiles": "dotfiles",
         "flake-parts": "flake-parts",
