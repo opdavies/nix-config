@@ -1,4 +1,5 @@
 systemctl --user import-environment DISPLAY
+xset r rate 200 35 &
 i3blocks &
 poweralertd -s &
 gammastep &
