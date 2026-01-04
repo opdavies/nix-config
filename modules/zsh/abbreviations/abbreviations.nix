@@ -52,11 +52,14 @@
     gba = "git branch --all";
     gbl = "git blame";
     gc = "git commit";
-    gca = "git commit --amend";
-    gcan = "git commit --amend --no-edit";
+    gca = "git commit --all";
+    gcam = "git commit --amend";
+    gcamn = "git commit --amend --no-edit";
+    gci = "git commit --interactive";
     gcl = "git clone";
     gcn = "git commit --no-verify";
     gco = "git checkout";
+    gcp = "git commit --patch";
     gcob = "git checkout -b";
     gd = "git diff";
     gds = "git diff --staged";
