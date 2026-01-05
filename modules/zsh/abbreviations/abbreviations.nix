@@ -121,6 +121,11 @@
     nrp = "nix run path://$PWD";
     nsn = "nix shell nixpkgs#%";
 
+    o = "opd";
+    ot = "opd tmux";
+    otc = "opd tmux connect";
+    otl = "opd tmux list";
+
     rmr = "rm -fr";
     rst = "rst2pdf";
 
@@ -131,7 +136,7 @@
     sgsw = "sculpin generate --server --watch";
     sgswp = "sculpin generate --server --watch --port";
 
-    "t." = "z tmux connect .";
+    "t." = "opd tmux connect .";
     ta = "tmux attach";
     tat = "tmux attach -t";
     ti = "timer";
@@ -146,9 +151,5 @@
     wip = "git commit -m wip --no-verify";
 
     yt = "yt-dlp";
-
-    zt = "z tmux";
-    ztc = "z tmux connect";
-    ztl = "z tmux list";
   };
 }

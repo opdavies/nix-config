@@ -48,6 +48,12 @@
       url = "github:nix-community/NUR";
     };
 
+    opd-cli = {
+      inputs.flake-parts.follows = "flake-parts";
+      inputs.nixpkgs.follows = "nixpkgs";
+      url = "git+https://git.oliverdavies.uk/opdavies/opd";
+    };
+
     rwxrob-dot = {
       flake = false;
       url = "github:rwxrob/dot";
@@ -69,12 +75,6 @@
     voidrice = {
       flake = false;
       url = "github:lukesmithxyz/voidrice";
-    };
-
-    z = {
-      inputs.flake-parts.follows = "flake-parts";
-      inputs.nixpkgs.follows = "nixpkgs";
-      url = "git+https://git.oliverdavies.uk/opdavies/z";
     };
   };
 

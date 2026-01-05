@@ -9,11 +9,11 @@
           name = "dmenu_tmux";
 
           text = ''
-            selected="$(z tmux list | dmenu -i -l 40)" || exit 0
+            selected="$(opd tmux list | dmenu -i -l 40)" || exit 0
 
             if tmux list-sessions >/dev/null 2>&1; then
               if pgrep -x alacritty >/dev/null; then
-                z tmux connect "$selected"
+                opd tmux connect "$selected"
 
                 exit 0
               fi
@@ -22,14 +22,14 @@
             pkill -x alacritty 2>/dev/null || true
             sleep 0.1
 
-            exec alacritty -e z tmux connect "$selected"
+            exec alacritty -e opd tmux connect "$selected"
           '';
 
           runtimeInputs = with pkgs; [
             alacritty
             dmenu
             fd
-            inputs.z.packages.${pkgs.stdenv.hostPlatform.system}.default
+            inputs.opd-cli.packages.${pkgs.stdenv.hostPlatform.system}.default
           ];
         })
       ];

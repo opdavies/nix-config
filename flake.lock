@@ -375,6 +375,30 @@
         "type": "github"
       }
     },
+    "opd-cli": {
+      "inputs": {
+        "devshell": "devshell_2",
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1767576147,
+        "narHash": "sha256-trZBnStGzj4xneO46MkXbjfLjYYW4UHGDMaT8sgMbPA=",
+        "ref": "refs/heads/main",
+        "rev": "3d8039edf20fc132c0e38c94d1b804f6dc530964",
+        "revCount": 224,
+        "type": "git",
+        "url": "https://git.oliverdavies.uk/opdavies/opd"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.oliverdavies.uk/opdavies/opd"
+      }
+    },
     "root": {
       "inputs": {
         "agenix": "agenix",
@@ -390,12 +414,12 @@
         "nixpkgs-2411": "nixpkgs-2411",
         "nixpkgs-stable": "nixpkgs-stable",
         "nur": "nur",
+        "opd-cli": "opd-cli",
         "rwxrob-dot": "rwxrob-dot",
         "suckless": "suckless",
         "treefmt-nix": "treefmt-nix",
         "vim-textobj-xmlattr": "vim-textobj-xmlattr",
-        "voidrice": "voidrice",
-        "z": "z"
+        "voidrice": "voidrice"
       }
     },
     "rwxrob-dot": {
@@ -499,30 +523,6 @@
         "owner": "lukesmithxyz",
         "repo": "voidrice",
         "type": "github"
-      }
-    },
-    "z": {
-      "inputs": {
-        "devshell": "devshell_2",
-        "flake-parts": [
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1767489140,
-        "narHash": "sha256-LTM4PkT7sW28RkImYPevFoBnjYaE6VHPairtLvJyb3s=",
-        "ref": "refs/heads/main",
-        "rev": "646be75ebe43feaf43c94e3144504ff3890b0751",
-        "revCount": 223,
-        "type": "git",
-        "url": "https://git.oliverdavies.uk/opdavies/z"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://git.oliverdavies.uk/opdavies/z"
       }
     }
   },

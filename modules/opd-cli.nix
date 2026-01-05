@@ -5,7 +5,7 @@
     { config, pkgs, ... }:
     {
       home.packages = [
-        inputs.z.packages.${pkgs.stdenv.hostPlatform.system}.default
+        inputs.opd-cli.packages.${pkgs.stdenv.hostPlatform.system}.default
       ];
 
       home.sessionVariables = {

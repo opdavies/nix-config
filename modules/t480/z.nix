@@ -2,7 +2,7 @@
 
 {
   flake.modules.homeManager.base = {
-    xdg.configFile."z/config.yaml".text = lib.generators.toYAML { } {
+    xdg.configFile."opd-cli/config.yaml".text = lib.generators.toYAML { } {
       tmux = {
         directories = [
           {
@@ -13,8 +13,8 @@
           { path = "~/Repos/git.oliverdavies.uk/opdavies/books"; }
           { path = "~/Repos/git.oliverdavies.uk/opdavies/dotfiles"; }
           { path = "~/Repos/git.oliverdavies.uk/opdavies/nix-config"; }
+          { path = "~/Repos/git.oliverdavies.uk/opdavies/opd"; }
           { path = "~/Repos/git.oliverdavies.uk/opdavies/presentations"; }
-          { path = "~/Repos/git.oliverdavies.uk/opdavies/z"; }
 
           {
             path = "~/Repos/github.com";

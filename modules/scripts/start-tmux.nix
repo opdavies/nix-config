@@ -13,13 +13,13 @@ in
         runtimeInputs = with pkgs; [
           fd
           fzf
-          inputs.z.packages.${pkgs.stdenv.hostPlatform.system}.default
+          inputs.opd-cli.packages.${pkgs.stdenv.hostPlatform.system}.default
         ];
 
         text = ''
-          selected="$(z tmux list | fzf)"
+          selected="$(opd tmux list | fzf)"
 
-          [[ -n $selected ]] && z tmux connect "$selected"
+          [[ -n $selected ]] && opd tmux connect "$selected"
         '';
       };
     };

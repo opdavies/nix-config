@@ -6,7 +6,7 @@
     {
       programs.zsh.initContent = ''
         # Completions
-        source <(z completion zsh)
+        source <(opd completion zsh)
 
         background() {
           for ((i=2;i<=$#;i++)); do
