@@ -57,6 +57,8 @@
     gca = "git commit --all";
     gcam = "git commit --amend";
     gcamn = "git commit --amend --no-edit";
+    gcamp = "git commit --amend --patch";
+    gcampn = "git commit --amend --patch --no-edit";
     gci = "git commit --interactive";
     gcl = "git clone";
     gcn = "git commit --no-verify";
