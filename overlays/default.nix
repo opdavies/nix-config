@@ -11,13 +11,14 @@
 
   modifications = final: prev: { };
 
-  stable-packages = final: _prev: {
-    nixpkgs-2411 = import inputs.nixpkgs-2411 {
-      system = final.system;
-    };
+  stable-packages =
+    final: _prev:
+    let
+      inherit (final.stdenv.hostPlatform) system;
+    in
+    {
+      nixpkgs-2411 = import inputs.nixpkgs-2411 { inherit system; };
 
-    stable = import inputs.nixpkgs-stable {
-      system = final.system;
+      stable = import inputs.nixpkgs-stable { inherit system; };
     };
-  };
 }
