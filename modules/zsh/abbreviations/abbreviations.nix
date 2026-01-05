@@ -100,6 +100,10 @@
     gst = "git stash";
     gstp = "git stash pop";
     gt = "git tag";
+    gw = "git worktree";
+    gwa = "git worktree add";
+    gwp = "git worktree prune";
+    gwr = "git worktree remove";
 
     hb = "hugo build";
     hbm = "hugo build --minify";
