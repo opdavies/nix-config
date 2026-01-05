@@ -56,18 +56,15 @@
         dvdbackup
         dvdplusrwtools
         ffmpegthumbnailer
-        gimp3
         gtypist
         hunspellDicts.en-gb-large
         isync
-        kdePackages.kdenlive
         kdePackages.okular
         libnotify
         libreoffice
         meslo-lg
         nextcloud-client
         nixpkgs-2411.gscan2pdf
-        obs-studio
         pam_gnupg
         pamixer
         pavucontrol

@@ -8,6 +8,7 @@
       inputs.nixos-hardware.nixosModules.lenovo-thinkpad-t480
 
       desktop
+      media-production
       tailscale
       wifi
     ];
