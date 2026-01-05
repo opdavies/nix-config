@@ -44,6 +44,8 @@
     "ga." = "git add .";
     "gan." = "git add --intent-to-add .";
     "gap." = "git add --patch .";
+    "gcp." = "git commit --patch .";
+    "gs." = "git status .";
     g = "git";
     ga = "git add";
     gan = "git add --intent-to-add";
