@@ -4,7 +4,12 @@
     depth = 2;
   }
 
-  { path = "~/Repos/git.oliverdavies.uk/opdavies/books"; }
+  {
+    path = "~/Repos/git.oliverdavies.uk/opdavies/books";
+    depth = 2;
+  }
+
+
   { path = "~/Repos/git.oliverdavies.uk/opdavies/dotfiles"; }
   { path = "~/Repos/git.oliverdavies.uk/opdavies/nix-config"; }
   { path = "~/Repos/git.oliverdavies.uk/opdavies/opd"; }
