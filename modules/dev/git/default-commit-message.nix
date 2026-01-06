@@ -5,21 +5,20 @@
       home.file."${config.xdg.configHome}/git/message".text = ''
 
 
-        # Description
+        # 50-character subject line
         #
-        # - Why is this change necessary?
-        # - How does it address the issue?
-        # - What side effects does this change have?
+        # 72-character wrapped longer description. This should answer:
         #
-        # For breaking changes, uncomment the following line and describe the change:
+        # * Why was this change necessary?
+        # * How does it address the problem?
+        # * Are there any side effects?
         #
-        # BREAKING CHANGE:
+        # Include a link to the ticket, if any.
         #
+        # Add co-authors if you worked on this code with others:
         #
-        # Add any issue IDs or commit SHAs that this commit references:
-        #
-        # Refs:
-
+        # Co-authored-by: Full Name <email@example.com>
+        # Co-authored-by: Full Name <email@example.com>
       '';
     };
 }
