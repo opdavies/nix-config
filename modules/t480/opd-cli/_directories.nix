@@ -1,4 +1,6 @@
 [
+  { path = "~/Code"; }
+
   {
     path = "~/Repos/git.oliverdavies.uk";
     depth = 2;
