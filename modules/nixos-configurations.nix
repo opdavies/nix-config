@@ -72,6 +72,10 @@
         t480 = mkHost {
           hostname = "t480";
         };
+
+        PW05CH3L = mkHost {
+          hostname = "PW05CH3L";
+        };
       };
     };
 }
