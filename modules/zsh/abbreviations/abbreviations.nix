@@ -122,6 +122,7 @@
     ndp = "nix develop path://$PWD";
     nf = "nix flake";
     nfc = "nix flake check";
+    nfl = "nix flake lock";
     nfs = "nix flake show";
     nfu = "nix flake update";
     nr = "nix run";
@@ -129,6 +130,7 @@
     nrp = "nix run path://$PWD";
     nsn = "nix shell nixpkgs#%";
 
+    "otc." = "opd tmux connect .";
     o = "opd";
     ot = "opd tmux";
     otc = "opd tmux connect";
@@ -144,11 +146,12 @@
     sgsw = "sculpin generate --server --watch";
     sgswp = "sculpin generate --server --watch --port";
 
-    "t." = "opd tmux connect .";
     ta = "tmux attach";
     tat = "tmux attach -t";
     ti = "timer";
     tk = "tmux kill-session";
+    tka = "tmux kill-server";
+    tkt = "tmux kill-session -t";
     tl = "tmux list-sessions";
 
     v = "nvim +Files";
@@ -156,7 +159,7 @@
     vf = "nvim flake.nix";
     vp = "nvim package.json";
 
-    wip = "git commit -m wip --no-verify";
+    wip = "git commit --all --message wip --no-verify";
 
     yt = "yt-dlp";
   };
