@@ -7,7 +7,7 @@
           enable = true;
 
           extraConfig = {
-            XDG_REPOS_DIR = "${config.home.homeDirectory}/Repos";
+            XDG_REPOS_DIR = "${config.home.homeDirectory}/Development/repository";
           };
         };
       };
