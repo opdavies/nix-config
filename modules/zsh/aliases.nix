@@ -27,7 +27,6 @@
           laptop-checklist = "$EDITOR ${notes}/laptop-checklist.txt";
           laptops = "$EDITOR ${notes}/laptops.txt";
           path = "echo $PATH | ${pkgs.coreutils}/bin/tr \":\" \"\\n\"";
-          run = "./run";
           tag = "tag-release";
           todo = "z todo";
           todo-add = " echo \"$@\" >> \"${notes}/todo.adoc\"";
