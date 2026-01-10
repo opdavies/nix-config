@@ -17,6 +17,12 @@ in
         ];
 
         text = ''
+          if [[ -n "''${1:-}" ]]; then
+            opd tmux connect "$1"
+
+            exit "$?"
+          fi
+
           selected="$(opd tmux list | fzf)"
 
           [[ -n $selected ]] && opd tmux connect "$selected"
