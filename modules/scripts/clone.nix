@@ -22,7 +22,9 @@
           if [[ "$repo_url" =~ ^(git@|https://|ssh://forgejo@)?([^:/]+)[:/](.*)/(.*)$ ]]; then
             domain="''${BASH_REMATCH[2]}"
 
-            if [[ "$domain" == "ssh.oliverdavies.uk" ]]; then
+            if [[ "$domain" == "forgejo@home02" ]]; then
+              domain="git.oliverdavies.uk"
+            elif [[ "$domain" == "ssh.oliverdavies.uk" ]]; then
               domain="git.oliverdavies.uk"
             fi
 
