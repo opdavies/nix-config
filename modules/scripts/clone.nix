@@ -34,7 +34,10 @@
             user_path="$XDG_REPOS_DIR/$domain/$user"
             repo_path="$user_path/$name"
 
-            [[ -d "$repo_path" ]] && start-tmux "$repo_path" && exit 0
+            if [[ -d $repo_path ]]; then
+              start-tmux "$repo_path"
+              exit 0
+            fi
 
             mkdir -pv "$repo_path"
 
