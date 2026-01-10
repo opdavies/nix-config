@@ -38,7 +38,11 @@
 
             mkdir -pv "$repo_path"
 
-            git clone "$repo_url" "$repo_path"
+            cd "$repo_path"
+
+            git clone --bare "$repo_url" .git
+
+            start-tmux "$repo_path"
           else
             exit 1
           fi
