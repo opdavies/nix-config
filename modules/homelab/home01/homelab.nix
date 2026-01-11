@@ -35,7 +35,7 @@
       paperless.url = "paperless.${domain}";
       paperless.useACMEHost = domain;
 
-      tubearchivist.enable = true;
+      tubearchivist.enable = false;
       tubearchivist.url = "tubearchivist.${domain}";
       tubearchivist.useACMEHost = domain;
 
