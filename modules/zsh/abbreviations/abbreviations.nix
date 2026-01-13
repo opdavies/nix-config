@@ -106,6 +106,7 @@
     gt = "git tag";
     gw = "git worktree";
     gwa = "git worktree add";
+    gwl = "git worktree list";
     gwp = "git worktree prune";
     gwr = "git worktree remove";
 
