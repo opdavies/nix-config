@@ -16,7 +16,7 @@
 
         # suffix
         alias -s gz="tar -tf"
-        alias -s {html,HTML}="background zsh"
+        alias -s {html,HTML}="background firefox"
         alias -s {jpg,JPG,png,PNG}="background okular"
         alias -s {pdf,PDF}="background okular"
         alias -s {zip,ZIP}="unzip -l"
