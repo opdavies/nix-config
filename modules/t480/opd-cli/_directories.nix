@@ -1,17 +1,13 @@
 [
-  { path = "~/Code/personal"; }
-
   {
-    path = "~/Code/personal/books";
-    depth = 2;
+    path = "~/Development";
+    depth = 3;
   }
 
-  { path = "~/Code/personal/dotfiles"; }
-  { path = "~/Code/personal/nix-config"; }
-  { path = "~/Code/personal/opd-cli"; }
-  { path = "~/Code/personal/presentations"; }
-
-  { path = "~/Code/work"; }
+  {
+    path = "~/Development/repository/git.oliverdavies.uk/opdavies";
+    depth = 2;
+  }
 
   { path = "~/Documents"; }
   { path = "~/Documents/notes"; }
