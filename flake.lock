@@ -123,11 +123,11 @@
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1767483570,
-        "narHash": "sha256-ce+l2FEgVJ8f3UQ6xuArDBjFrwroi9VhCjIKPwUP50k=",
+        "lastModified": 1768468133,
+        "narHash": "sha256-OlElnNzJpT/f7VqzUHPRk3mEwk6AcAxr215SEQKrMM4=",
         "ref": "refs/heads/main",
-        "rev": "60ec61cf18529022c82ad0974589193ddd3006af",
-        "revCount": 3292,
+        "rev": "662dd4a1baf425b4e0acfbca50072cd71911b26a",
+        "revCount": 3295,
         "type": "git",
         "url": "https://git.oliverdavies.uk/opdavies/dotfiles"
       },
