@@ -31,6 +31,7 @@
           telescope-live-grep-args-nvim
           telescope-nvim
           vim-fugitive
+          vim-sort-motion
           vimwiki
 
           (nvim-treesitter.withPlugins (p: [
