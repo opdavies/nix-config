@@ -129,7 +129,9 @@
     nr = "nix run";
     nrn = "nix run nixpkgs#%";
     nrp = "nix run path://$PWD";
+    ns = "nix-shell";
     nsn = "nix shell nixpkgs#%";
+    nsp = "nix-shell -p";
 
     "otc." = "opd tmux connect .";
     o = "opd";
