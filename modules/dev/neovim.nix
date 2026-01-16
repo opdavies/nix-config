@@ -24,6 +24,7 @@
           lazydev-nvim
           lspkind-nvim
           luasnip
+          mini-nvim
           nvim-cmp
           nvim-lspconfig
           phpactor
