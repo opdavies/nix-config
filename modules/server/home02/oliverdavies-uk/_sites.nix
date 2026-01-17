@@ -34,7 +34,7 @@ in
   (mkSite "examples" { })
 
   (mkSite "files" {
-    extraConfig = ''error_page 404 =301 https://www.oliverdavies.uk;'';
+    extraConfig = ''error_page 404 =302 https://www.oliverdavies.uk;'';
   })
 ]
 ++
