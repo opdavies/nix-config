@@ -38,9 +38,5 @@
       programs.zsh.enable = true;
 
       services.fail2ban.enable = true;
-
-      environment.systemPackages = with pkgs; [
-        cryptsetup
-      ];
     };
 }
