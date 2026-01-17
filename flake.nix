@@ -62,11 +62,6 @@
       url = "github:rwxrob/dot";
     };
 
-    suckless = {
-      inputs.nixpkgs.follows = "nixpkgs";
-      url = "git+https://git.oliverdavies.uk/opdavies/suckless";
-    };
-
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
     treefmt-nix.url = "github:numtide/treefmt-nix";
 
