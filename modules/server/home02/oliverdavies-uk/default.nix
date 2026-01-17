@@ -60,7 +60,7 @@
 
         virtualHosts = {
           "www.${domain}" = {
-            root = "/nginx-data/oliverdavies-hugo";
+            root = "/nginx-data/oliverdavies.uk";
 
             listen = [
               {
