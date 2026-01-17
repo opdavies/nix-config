@@ -1,5 +1,3 @@
-{ lib, ... }:
-
 {
   flake.modules.nixos."nixosConfigurations/home02" =
     { pkgs, ... }:
