@@ -86,6 +86,7 @@
     gpam = "git push acquia main";
     gpap = "git push acquia HEAD:production";
     gpf = "git push --force-with-lease";
+    gpF = "git push --force";
     gpfo = "git push --force-with-lease origin";
     gpl = "git pull";
     gplr = "git pull --rebase";
