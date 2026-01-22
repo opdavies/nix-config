@@ -13,7 +13,6 @@ in
 {
   _timer = callPackage ./_timer.nix { };
   backup-websites = callPackage ./backup-websites.nix { };
-  build-glove80 = callPackage ./build-glove80.nix { };
   count-tags = callPackage ./count-tags.nix { };
   create-script = callPackage ./create-script.nix { };
   get-tags = callPackage ./get-tags.nix { };
