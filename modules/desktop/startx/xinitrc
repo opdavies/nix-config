@@ -3,6 +3,7 @@ xset r rate 200 35 &
 i3blocks &
 poweralertd -s &
 gammastep &
+i3-battery-popup &
 
 sxhkd &
 
