@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ self, ... }:
 
 {
   flake.modules.homeManager.dev =
@@ -6,7 +6,7 @@
     {
       xdg.configFile.tmux = {
         recursive = true;
-        source = config.lib.file.mkOutOfStoreSymlink "${inputs.dotfiles}/tmux";
+        source = config.lib.file.mkOutOfStoreSymlink "${self}/config/tmux";
       };
     };
 }

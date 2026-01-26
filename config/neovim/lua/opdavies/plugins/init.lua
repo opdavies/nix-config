@@ -1,0 +1,6 @@
+require "opdavies.plugins.completion"
+require "opdavies.plugins.fugitive"
+require "opdavies.plugins.gitsigns"
+require "opdavies.plugins.lsp"
+require "opdavies.plugins.snippets"
+require "opdavies.plugins.telescope"

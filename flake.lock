@@ -120,22 +120,6 @@
         "type": "github"
       }
     },
-    "dotfiles": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1769158985,
-        "narHash": "sha256-AmLdNuuacEAC977GNi16+JjprRSVVfDnNRME2auNbtE=",
-        "ref": "refs/heads/main",
-        "rev": "fb81d51d0a0eb363545a83683e44e2518a5c44bc",
-        "revCount": 3302,
-        "type": "git",
-        "url": "https://git.oliverdavies.uk/opdavies/dotfiles"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://git.oliverdavies.uk/opdavies/dotfiles"
-      }
-    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -442,7 +426,6 @@
         "agenix": "agenix",
         "betterfox": "betterfox",
         "disko": "disko",
-        "dotfiles": "dotfiles",
         "flake-parts": "flake-parts",
         "git-repo-updater": "git-repo-updater",
         "home-manager": "home-manager_2",

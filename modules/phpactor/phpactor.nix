@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ self, ... }:
 
 {
   flake.modules.homeManager.base =
@@ -6,7 +6,7 @@
     {
       xdg.configFile.phpactor = {
         recursive = true;
-        source = config.lib.file.mkOutOfStoreSymlink "${inputs.dotfiles}/phpactor";
+        source = config.lib.file.mkOutOfStoreSymlink "${self}/config/phpactor";
       };
     };
 }
