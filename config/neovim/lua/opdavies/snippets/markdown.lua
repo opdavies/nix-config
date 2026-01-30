@@ -4,7 +4,6 @@ require("luasnip.session.snippet_collection").clear_snippets "markdown"
 
 local ls = require "luasnip"
 
-local i = ls.insert_node
 local s = ls.snippet
 local t = ls.text_node
 
