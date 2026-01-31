@@ -4,6 +4,10 @@
   flake.modules.homeManager.gui =
     { pkgs, ... }:
     {
+      # Re-add this temporarily for the below keybindings to work, unless all
+      # scripts are migrated to rofi.
+      home.packages = [ pkgs.dmenu ];
+
       services.sxhkd.keybindings = {
         "@F10" = "/home/opdavies/.local/bin/unmounter";
         "@F3" = "displayselect";
