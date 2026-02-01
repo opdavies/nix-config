@@ -79,5 +79,37 @@
       };
 
       imports = [ (inputs.import-tree ./modules) ];
+
+      perSystem = { lib, pkgs, ... }: {
+        devShells.deploy = pkgs.mkShellNoCC {
+          packages = [
+            (pkgs.writeScriptBin "apply" ''
+              #!${lib.getExe pkgs.bash}
+
+              set -euo pipefail
+
+              readonly command="$2"
+              readonly hostname="$1"
+              shift 2
+
+              args=""
+
+              case "$hostname" in
+                home01|home02|home03) args="--target-host \"$hostname\"";;
+              esac
+
+              sudo nixos-rebuild "$command" --flake ".#$hostname" $args
+            '')
+
+            (pkgs.writeScriptBin "apply-local" ''
+              #!${lib.getExe pkgs.bash}
+
+              set -euo pipefail
+
+              sudo nixos-rebuild "$1" --flake ".#$(hostname)"
+            '')
+          ];
+        };
+      };
     };
 }
