@@ -57,11 +57,6 @@
 
             terminal = "alacritty";
           };
-
-          extraConfig = ''
-            # smart_borders on
-            # smart_gaps on
-          '';
         };
 
         home.packages = [
