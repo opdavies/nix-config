@@ -10,7 +10,6 @@
 
       services.sxhkd.keybindings = {
         "@F3" = "displayselect";
-        "super + BackSpace" = "dmenu_sys";
         "super + shift + b" = "/etc/profiles/per-user/opdavies/bin/bookmarkthis";
         "super + shift + i" = "rofi-snippets";
         "super + shift + p" = "${lib.getExe pkgs.passmenu-otp} -i";
