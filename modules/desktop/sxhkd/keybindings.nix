@@ -9,9 +9,7 @@
       home.packages = [ pkgs.dmenu ];
 
       services.sxhkd.keybindings = {
-        "@F10" = "/home/opdavies/.local/bin/unmounter";
         "@F3" = "displayselect";
-        "@F9" = "/home/opdavies/.local/bin/mounter";
         "super + BackSpace" = "dmenu_sys";
         "super + shift + b" = "/etc/profiles/per-user/opdavies/bin/bookmarkthis";
         "super + shift + i" = "rofi-snippets";
