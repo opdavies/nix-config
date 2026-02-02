@@ -3,6 +3,7 @@
 {
   # https://starship.rs/config/#prompt
   flake.modules.homeManager.base.programs.starship.settings.format = lib.concatStringsSep "" [
+    "$hostname"
     "$directory"
     "\${custom.drupal}"
     "$php"
