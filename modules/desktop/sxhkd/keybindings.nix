@@ -9,7 +9,6 @@
       home.packages = [ pkgs.dmenu ];
 
       services.sxhkd.keybindings = {
-        "@F3" = "displayselect";
         "super + shift + b" = "/etc/profiles/per-user/opdavies/bin/bookmarkthis";
         "super + shift + i" = "rofi-snippets";
         "super + shift + p" = "${lib.getExe pkgs.passmenu-otp} -i";
