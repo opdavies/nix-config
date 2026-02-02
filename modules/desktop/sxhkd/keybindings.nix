@@ -4,10 +4,6 @@
   flake.modules.homeManager.gui =
     { pkgs, ... }:
     {
-      # Re-add this temporarily for the below keybindings to work, unless all
-      # scripts are migrated to rofi.
-      home.packages = [ pkgs.dmenu ];
-
       services.sxhkd.keybindings = {
         "super + shift + b" = "/etc/profiles/per-user/opdavies/bin/bookmarkthis";
         "super + shift + i" = "rofi-snippets";
