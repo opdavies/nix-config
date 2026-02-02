@@ -19,7 +19,6 @@ in
   git-exclude = callPackage ./git-exclude.nix { };
   git-graph = callPackage ./git-graph.nix { };
   move-firefox-screenshots = callPackage ./move-firefox-screenshots.nix { };
-  passmenu-otp = callPackage ./passmenu-otp.nix { };
   tag-release = callPackage ./tag-release.nix { };
   time-until = callPackage ./time-until.nix { };
   timer = callPackage ./timer.nix { };
