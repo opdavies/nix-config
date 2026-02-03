@@ -64,11 +64,6 @@
           stateVersion = "25.05";
         };
 
-        home03 = mkHost {
-          hostname = "home03";
-          stateVersion = "25.05";
-        };
-
         t480 = mkHost {
           hostname = "t480";
         };
