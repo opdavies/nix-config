@@ -28,11 +28,12 @@
           laptops = "$EDITOR ${notes}/laptops.txt";
           path = "echo $PATH | ${pkgs.coreutils}/bin/tr \":\" \"\\n\"";
           tag = "tag-release";
-          todo = "z todo";
-          todo-add = " echo \"$@\" >> \"${notes}/todo.adoc\"";
+          today = "opd todos today";
+          tomorrow = "opd todos tomorrow";
           ttyper = "${pkgs.ttyper}/bin/ttyper --language english1000 --words 50";
           watchexec = "${getExe pkgs.watchexec} --clear";
           wt = "git worktree";
+          yesterday = "opd todos yesterday";
           zet = "z zet";
         };
     };
