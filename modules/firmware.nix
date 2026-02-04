@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos.desktop.services.fwupd.enable = true;
+  flake.nixosModules.desktop.services.fwupd.enable = true;
 }

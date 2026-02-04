@@ -10,7 +10,7 @@ in
       username = "eric";
     };
 
-    modules.nixos.eric = {
+    nixosModules.eric = {
       users.users.${config.flake.meta.eric.username} = {
         description = config.flake.meta.eric.name;
         isNormalUser = true;

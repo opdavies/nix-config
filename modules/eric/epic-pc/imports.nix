@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/epic-pc".imports = with inputs.self.modules.nixos; [
+  flake.nixosModules."nixosConfigurations/epic-pc".imports = with inputs.self.nixosModules; [
     cinnamon-desktop
     eric
   ];

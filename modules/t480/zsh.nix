@@ -1,7 +1,7 @@
 { config, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/t480" = {
+  flake.nixosModules."nixosConfigurations/t480" = {
     home-manager.users.${config.flake.meta.owner.username} = hmArgs: {
       programs.zsh = {
         enable = true;

@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.nixos.server-immich =
+  flake.nixosModules.server-immich =
     { config, pkgs, ... }:
     let
       cfg = config.homelab.services.immich;

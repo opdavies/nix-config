@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.nixos.server-freshrss =
+  flake.nixosModules.server-freshrss =
     { config, ... }:
     let
       cfg = config.homelab.services.freshrss;

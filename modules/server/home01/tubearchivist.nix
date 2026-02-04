@@ -4,7 +4,7 @@ let
   service = "tubearchivist";
 in
 {
-  flake.modules.nixos."server-${service}" =
+  flake.nixosModules."server-${service}" =
     { config, pkgs, ... }:
 
     let

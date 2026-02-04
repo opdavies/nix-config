@@ -1,7 +1,7 @@
 { inputs, lib, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/PW05CH3L" = {
+  flake.nixosModules."nixosConfigurations/PW05CH3L" = {
     home-manager.users.${inputs.self.meta.owner.username} = {
       xdg.configFile."opd-cli/config.yaml".text = lib.generators.toYAML { } {
         tmux = {

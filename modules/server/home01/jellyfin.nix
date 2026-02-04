@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.nixos.server-jellyfin =
+  flake.nixosModules.server-jellyfin =
     { config, ... }:
     let
       cfg = config.homelab.services.jellyfin;

@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos."nixosConfigurations/t480".services.xserver.enable = true;
+  flake.nixosModules."nixosConfigurations/t480".services.xserver.enable = true;
 }

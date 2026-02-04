@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.cinnamon-desktop = {
+  flake.nixosModules.cinnamon-desktop = {
     services.xserver = {
       enable = true;
 

@@ -1,7 +1,7 @@
 { config, ... }:
 
 {
-  flake.modules.nixos.eric =
+  flake.nixosModules.eric =
     let
       inherit (config.flake.meta) repo;
     in

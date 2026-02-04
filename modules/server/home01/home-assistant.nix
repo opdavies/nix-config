@@ -4,7 +4,7 @@ let
   service = "home-assistant";
 in
 {
-  flake.modules.nixos."server-${service}" =
+  flake.nixosModules."server-${service}" =
     { config, ... }:
     let
       cfg = config.homelab.services.${service};

@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.nginx-oliverdavies-uk =
+  flake.nixosModules.nginx-oliverdavies-uk =
     { config, ... }:
     let
       domain = "oliverdavies.uk";

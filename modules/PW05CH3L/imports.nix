@@ -1,8 +1,8 @@
 { config, inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/PW05CH3L" = {
-    imports = with config.flake.modules.nixos; [
+  flake.nixosModules."nixosConfigurations/PW05CH3L" = {
+    imports = with config.flake.nixosModules; [
       inputs.agenix.nixosModules.default
 
       base

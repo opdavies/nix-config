@@ -38,7 +38,7 @@
                 [ ]
             )
             ++ [
-              (config.flake.modules.nixos."nixosConfigurations/${hostname}" or { })
+              (config.flake.nixosModules."nixosConfigurations/${hostname}" or { })
             ];
 
           specialArgs = specialArgs // {

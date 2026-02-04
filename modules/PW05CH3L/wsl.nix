@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/PW05CH3L" = {
+  flake.nixosModules."nixosConfigurations/PW05CH3L" = {
     imports = [
       inputs.nixos-wsl.nixosModules.default
     ];

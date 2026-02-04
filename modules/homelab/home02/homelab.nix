@@ -1,7 +1,7 @@
 { config, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/home02" = {
+  flake.nixosModules."nixosConfigurations/home02" = {
     homelab.services =
       let
         cloudflareTunnelId = "c1537889-81ac-4d41-b80d-9657f8db30c7";

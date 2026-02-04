@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.nixos.server-paperless =
+  flake.nixosModules.server-paperless =
     { config, ... }:
     let
       cfg = config.homelab.services.paperless;

@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.nixos.pc =
+  flake.nixosModules.pc =
     { config, ... }:
     {
       options.services.kanata.devices = lib.mkOption {

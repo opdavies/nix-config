@@ -4,7 +4,7 @@ let
   service = "uptime-kuma";
 in
 {
-  flake.modules.nixos."server-${service}" =
+  flake.nixosModules."server-${service}" =
     { config, ... }:
     let
       cfg = homelab.services.${service};

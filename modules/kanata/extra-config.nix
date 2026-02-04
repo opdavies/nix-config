@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos.pc.services.kanata.keyboards.default.extraDefCfg = "process-unmapped-keys yes";
+  flake.nixosModules.pc.services.kanata.keyboards.default.extraDefCfg = "process-unmapped-keys yes";
 }

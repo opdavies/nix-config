@@ -1,7 +1,7 @@
 { inputs, lib, ... }:
 
 {
-  flake.modules.nixos.server-acme =
+  flake.nixosModules.server-acme =
     { config, ... }:
     let
       cfg = config.homelab.services.acme;

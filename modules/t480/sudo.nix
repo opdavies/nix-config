@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."nixosConfigurations/t480" = {
+  flake.nixosModules."nixosConfigurations/t480" = {
     security.sudo.wheelNeedsPassword = false;
   };
 }

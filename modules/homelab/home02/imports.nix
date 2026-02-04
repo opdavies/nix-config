@@ -1,8 +1,8 @@
 { inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/home02" = {
-    imports = with inputs.self.modules.nixos; [
+  flake.nixosModules."nixosConfigurations/home02" = {
+    imports = with inputs.self.nixosModules; [
       base
 
       inputs.agenix.nixosModules.default

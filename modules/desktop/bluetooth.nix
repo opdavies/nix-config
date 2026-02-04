@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.desktop = {
+  flake.nixosModules.desktop = {
     hardware.bluetooth.enable = true;
 
     services.blueman.enable = true;

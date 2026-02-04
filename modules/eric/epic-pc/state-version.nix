@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos."nixosConfigurations/epic-pc".system.stateVersion = "25.05";
+  flake.nixosModules."nixosConfigurations/epic-pc".system.stateVersion = "25.05";
 }

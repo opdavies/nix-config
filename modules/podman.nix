@@ -1,7 +1,7 @@
 { config, ... }:
 
 {
-  flake.modules.nixos.pc = {
+  flake.nixosModules.pc = {
     virtualisation = {
       oci-containers.backend = "podman";
 

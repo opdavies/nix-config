@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos."nixosConfigurations/epic-pc".services.flatpak.enable = true;
+  flake.nixosModules."nixosConfigurations/epic-pc".services.flatpak.enable = true;
 }

@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos.pc.programs.dconf.enable = true;
+  flake.nixosModules.pc.programs.dconf.enable = true;
 }

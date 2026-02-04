@@ -1,8 +1,8 @@
 { config, inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/t480" = {
-    imports = with config.flake.modules.nixos; [
+  flake.nixosModules."nixosConfigurations/t480" = {
+    imports = with config.flake.nixosModules; [
       inputs.agenix.nixosModules.default
       inputs.nixos-hardware.nixosModules.common-gpu-intel
       inputs.nixos-hardware.nixosModules.lenovo-thinkpad-t480

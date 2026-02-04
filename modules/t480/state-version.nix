@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos."nixosConfigurations/t480".system.stateVersion = "22.05";
+  flake.nixosModules."nixosConfigurations/t480".system.stateVersion = "22.05";
 }

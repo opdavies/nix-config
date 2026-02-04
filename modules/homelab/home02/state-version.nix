@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos."nixosConfigurations/home02".system.stateVersion = "25.05";
+  flake.nixosModules."nixosConfigurations/home02".system.stateVersion = "25.05";
 }

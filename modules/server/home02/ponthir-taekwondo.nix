@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.nginx-ponthir-taekwondo =
+  flake.nixosModules.nginx-ponthir-taekwondo =
     { config, ... }:
     let
       domain = "ponthirtaekwondo.co.uk";

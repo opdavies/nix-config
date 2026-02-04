@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."nixosConfigurations/home01" =
+  flake.nixosModules."nixosConfigurations/home01" =
     { pkgs, ... }:
     {
       environment.systemPackages = with pkgs; [

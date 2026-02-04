@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."nixosConfigurations/t480".services.xserver.xkb = {
+  flake.nixosModules."nixosConfigurations/t480".services.xserver.xkb = {
     layout = "gb";
     variant = "";
   };

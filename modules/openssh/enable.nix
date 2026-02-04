@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos.pc.services.openssh.enable = true;
+  flake.nixosModules.pc.services.openssh.enable = true;
 }

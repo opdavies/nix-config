@@ -6,7 +6,7 @@
 }:
 
 {
-  flake.modules.nixos = {
+  flake.nixosModules = {
     base = {
       imports = [ inputs.home-manager.nixosModules.home-manager ];
 

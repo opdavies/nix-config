@@ -1,7 +1,7 @@
 { inputs, lib, ... }:
 
 {
-  flake.modules.nixos.server-peertube =
+  flake.nixosModules.server-peertube =
     { config, ... }:
     let
       inherit (lib)

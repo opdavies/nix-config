@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."nixosConfigurations/epic-pc" = {
+  flake.nixosModules."nixosConfigurations/epic-pc" = {
     services.printing.enable = true;
 
     services.avahi = {

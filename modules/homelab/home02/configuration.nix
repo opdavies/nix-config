@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."nixosConfigurations/home02" =
+  flake.nixosModules."nixosConfigurations/home02" =
     { pkgs, ... }:
     {
       nix.settings = {

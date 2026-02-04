@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."nixosConfigurations/home01".homelab.services =
+  flake.nixosModules."nixosConfigurations/home01".homelab.services =
     let
       domain = "opdavies.uk";
     in

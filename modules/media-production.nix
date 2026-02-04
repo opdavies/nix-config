@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.media-production =
+  flake.nixosModules.media-production =
     { pkgs, ... }:
     {
       environment.systemPackages = with pkgs; [

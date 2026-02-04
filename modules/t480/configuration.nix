@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/t480" =
+  flake.nixosModules."nixosConfigurations/t480" =
     { outputs, pkgs, ... }:
     {
       nixpkgs.overlays = [

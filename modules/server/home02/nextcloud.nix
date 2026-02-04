@@ -4,7 +4,7 @@ let
   service = "nextcloud";
 in
 {
-  flake.modules.nixos."server-${service}" =
+  flake.nixosModules."server-${service}" =
     { config, pkgs, ... }:
     let
       inherit (lib)

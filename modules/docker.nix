@@ -1,7 +1,7 @@
 { config, lib, ... }:
 
 {
-  flake.modules.nixos.pc = args: {
+  flake.nixosModules.pc = args: {
     options.docker.enable = lib.mkEnableOption "Enable Docker";
 
     config = lib.mkIf args.config.docker.enable {

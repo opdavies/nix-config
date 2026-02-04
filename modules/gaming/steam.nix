@@ -4,5 +4,5 @@
     "steam-unwrapped"
   ];
 
-  flake.modules.nixos.desktop.programs.steam.enable = true;
+  flake.nixosModules.desktop.programs.steam.enable = true;
 }

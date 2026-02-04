@@ -1,8 +1,8 @@
 { config, inputs, ... }:
 
 {
-  flake.modules.nixos."nixosConfigurations/home01" = {
-    imports = with inputs.self.modules.nixos; [
+  flake.nixosModules."nixosConfigurations/home01" = {
+    imports = with inputs.self.nixosModules; [
       pc
 
       server-acme

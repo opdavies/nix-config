@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos."nixosConfigurations/home01".networking.hostName = "home01";
+  flake.nixosModules."nixosConfigurations/home01".networking.hostName = "home01";
 }

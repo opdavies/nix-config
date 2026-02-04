@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos."nixosConfigurations/PW05CH3L" =
+  flake.nixosModules."nixosConfigurations/PW05CH3L" =
     { outputs, ... }:
     {
       nixpkgs.overlays = with outputs.overlays; [

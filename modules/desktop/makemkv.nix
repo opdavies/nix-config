@@ -3,7 +3,7 @@
 {
   nixpkgs.allowedUnfreePackages = [ "makemkv" ];
 
-  flake.modules.nixos.desktop =
+  flake.nixosModules.desktop =
     { pkgs, ... }:
     {
       boot.kernelModules = [ "sg" ];

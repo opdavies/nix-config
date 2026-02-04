@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.nixos.server-forgejo =
+  flake.nixosModules.server-forgejo =
     { config, ... }:
     let
       cfg = config.homelab.services.forgejo;

@@ -1,3 +1,3 @@
 {
-  flake.modules.nixos.pc.services.xbanish.enable = true;
+  flake.nixosModules.pc.services.xbanish.enable = true;
 }
