@@ -29,8 +29,6 @@
         shell = pkgs.zsh;
       };
 
-      nixpkgs.config.allowUnfree = true;
-
       services.openssh.enable = true;
 
       security.sudo.wheelNeedsPassword = false;
