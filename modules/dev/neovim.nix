@@ -35,7 +35,7 @@
           vim-fugitive
           vim-sort-motion
 
-          (nvim-treesitter.withPlugins (p: [
+          (pkgs.stable.vimPlugins.nvim-treesitter.withPlugins (p: [
             p.bash
             p.comment
             p.css
