@@ -10,7 +10,6 @@
       nginx-oliverdavies-uk
       nginx-ponthir-taekwondo
       server-forgejo
-      server-nextcloud
       server-peertube
       tailscale
     ];

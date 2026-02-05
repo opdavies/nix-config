@@ -17,14 +17,6 @@
           sshDomain = "ssh.${domain}";
         };
 
-        nextcloud = {
-          inherit cloudflareTunnelId;
-
-          enable = true;
-
-          hostName = "cloud.${domain}";
-        };
-
         peertube = {
           inherit cloudflareTunnelId;
 

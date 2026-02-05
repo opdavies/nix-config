@@ -63,7 +63,6 @@
         libnotify
         libreoffice
         meslo-lg
-        nextcloud-client
         nixpkgs-2411.gscan2pdf
         pam_gnupg
         pamixer
