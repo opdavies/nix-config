@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base.programs.fzf = {
+  flake.homeModules.base.programs.fzf = {
     enable = true;
     enableZshIntegration = true;
   };

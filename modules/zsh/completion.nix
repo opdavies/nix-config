@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.zsh.enableCompletion = true;
+  flake.homeModules.base.programs.zsh.enableCompletion = true;
 }

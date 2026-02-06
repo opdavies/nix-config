@@ -6,9 +6,15 @@
 }:
 
 {
+  imports = [
+    inputs.home-manager.flakeModules.home-manager
+  ];
+
   flake.nixosModules = {
     base = {
-      imports = [ inputs.home-manager.nixosModules.home-manager ];
+      imports = [
+        inputs.home-manager.nixosModules.home-manager
+      ];
 
       home-manager = {
         extraSpecialArgs.hasGlobalPkgs = true;
@@ -26,13 +32,13 @@
             }
           )
 
-          config.flake.modules.homeManager.base
+          config.flake.homeModules.base
         ];
       };
     };
 
     desktop.home-manager.users.${config.flake.meta.owner.username}.imports = [
-      config.flake.modules.homeManager.gui
+      config.flake.homeModules.gui
     ];
   };
 }

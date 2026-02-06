@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.password-store.enable = true;
+  flake.homeModules.base.programs.password-store.enable = true;
 }

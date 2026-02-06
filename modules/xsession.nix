@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.gui.xsession.enable = true;
+  flake.homeModules.gui.xsession.enable = true;
 }

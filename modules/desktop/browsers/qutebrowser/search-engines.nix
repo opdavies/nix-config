@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.gui.programs.qutebrowser.searchEngines = {
+  flake.homeModules.gui.programs.qutebrowser.searchEngines = {
     dp = "https://www.drupal.org/project/{}";
     du = "https://www.drupal.org/u/{}";
     gh = "https://github.com/search?q={}";

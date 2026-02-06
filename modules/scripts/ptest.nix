@@ -32,7 +32,7 @@ in
       };
     };
 
-  flake.modules.homeManager.base =
+  flake.homeModules.base =
     { pkgs, ... }:
     {
       home.packages = [

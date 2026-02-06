@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.gui.programs.chromium.enable = true;
+  flake.homeModules.gui.programs.chromium.enable = true;
 }

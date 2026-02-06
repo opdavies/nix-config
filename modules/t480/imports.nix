@@ -13,11 +13,10 @@
       wifi
     ];
 
-    home-manager.users.${config.flake.meta.owner.username}.imports =
-      with config.flake.modules.homeManager; [
-        browser-firefox
-        desktop
-        dev
-      ];
+    home-manager.users.${config.flake.meta.owner.username}.imports = with config.flake.homeModules; [
+      browser-firefox
+      desktop
+      dev
+    ];
   };
 }

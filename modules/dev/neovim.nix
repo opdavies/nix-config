@@ -1,7 +1,7 @@
 { self, ... }:
 
 {
-  flake.modules.homeManager.dev =
+  flake.homeModules.dev =
     { config, pkgs, ... }:
     {
       programs.neovim = {

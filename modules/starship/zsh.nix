@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.starship.enableZshIntegration = true;
+  flake.homeModules.base.programs.starship.enableZshIntegration = true;
 }

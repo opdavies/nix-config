@@ -1,7 +1,7 @@
 { self, ... }:
 
 {
-  flake.modules.homeManager.base =
+  flake.homeModules.base =
     { config, ... }:
     {
       xdg.configFile.phpactor = {

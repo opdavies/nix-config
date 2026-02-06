@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.homeManager.gui.programs.qutebrowser.keyBindings.normal = {
+  flake.homeModules.gui.programs.qutebrowser.keyBindings.normal = {
     "<Ctrl-d>" = "config-cycle colors.webpage.darkmode.enabled true false";
 
     "xb" = "config-cycle statusbar.show always never";

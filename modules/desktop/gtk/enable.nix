@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.gui.gtk.enable = true;
+  flake.homeModules.gui.gtk.enable = true;
 }

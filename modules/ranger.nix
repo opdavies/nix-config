@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.ranger.enable = true;
+  flake.homeModules.base.programs.ranger.enable = true;
 }

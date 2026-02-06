@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base.programs.git = {
+  flake.homeModules.base.programs.git = {
     settings.alias = {
       aa = "add --all";
       assume = "update-index --assume-unchanged";

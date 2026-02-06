@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.homeManager.base =
+  flake.homeModules.base =
     { config, pkgs, ... }:
     {
       options.programs.password-store.extensions = lib.mkOption {

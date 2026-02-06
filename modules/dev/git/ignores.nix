@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base.programs.git.ignores = [
+  flake.homeModules.base.programs.git.ignores = [
     ".ignored/"
     "/.ddev/providers/"
     "/.direnv/"

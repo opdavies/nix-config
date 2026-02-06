@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.homeManager.browser-firefox =
+  flake.homeModules.browser-firefox =
     { pkgs, ... }:
     {
       programs.firefox = {

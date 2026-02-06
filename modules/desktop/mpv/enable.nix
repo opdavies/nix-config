@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.gui.programs.mpv.enable = true;
+  flake.homeModules.gui.programs.mpv.enable = true;
 }

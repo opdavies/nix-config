@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.gui.programs.qutebrowser.enable = true;
+  flake.homeModules.gui.programs.qutebrowser.enable = true;
 }

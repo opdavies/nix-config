@@ -1,6 +1,6 @@
 {
-  flake.modules = {
-    nixos.gui =
+  flake = {
+    nixosModules.gui =
       { pkgs, ... }:
       {
         services = {
@@ -16,7 +16,7 @@
         };
       };
 
-    homeManager.gui =
+    homeModules.gui =
       { pkgs, ... }:
       {
         programs.i3status = {

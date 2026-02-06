@@ -13,7 +13,7 @@
     {
       nixosModules.base.nixpkgs.config.allowUnfreePredicate = predicate;
 
-      modules.homeManager.base = args: {
+      homeModules.base = args: {
         nixpkgs.config = lib.mkIf (!(args.hasGlobalPkgs or false)) {
           allowUnfreePredicate = predicate;
         };

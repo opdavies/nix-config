@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.homeManager.gui =
+  flake.homeModules.gui =
     { config, pkgs, ... }:
     {
       options.programs.bookmarkthis.snippetsFile = lib.mkOption {

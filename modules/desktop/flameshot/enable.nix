@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.gui.services.flameshot.enable = true;
+  flake.homeModules.gui.services.flameshot.enable = true;
 }

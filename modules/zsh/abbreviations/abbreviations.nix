@@ -3,7 +3,7 @@
     "zsh-abbr"
   ];
 
-  flake.modules.homeManager.base.programs.zsh.zsh-abbr.abbreviations = {
+  flake.homeModules.base.programs.zsh.zsh-abbr.abbreviations = {
     alb = "apply local build";
     als = "apply local switch";
     alt = "apply local test";

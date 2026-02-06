@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.homeManager.base =
+  flake.homeModules.base =
     { config, pkgs, ... }:
     {
       home.packages = [

@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.starship.settings.add_newline = false;
+  flake.homeModules.base.programs.starship.settings.add_newline = false;
 }

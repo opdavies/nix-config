@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.zsh.defaultKeymap = "viins";
+  flake.homeModules.base.programs.zsh.defaultKeymap = "viins";
 }

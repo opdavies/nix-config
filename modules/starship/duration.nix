@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.starship.settings.cmd_duration.disabled = true;
+  flake.homeModules.base.programs.starship.settings.cmd_duration.disabled = true;
 }

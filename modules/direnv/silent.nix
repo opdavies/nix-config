@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.direnv.silent = true;
+  flake.homeModules.base.programs.direnv.silent = true;
 }

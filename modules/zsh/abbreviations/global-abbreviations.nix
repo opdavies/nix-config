@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base.programs.zsh.zsh-abbr.globalAbbreviations = {
+  flake.homeModules.base.programs.zsh.zsh-abbr.globalAbbreviations = {
     A1 = "| awk '{print $1}'";
     C = "| xclip -sel clip";
     Fj = "| jq .";

@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base.programs.starship.settings = {
+  flake.homeModules.base.programs.starship.settings = {
     git_branch = {
       ignore_branches = [ "main" ];
       symbol = "";

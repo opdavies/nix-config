@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base =
+  flake.homeModules.base =
     { pkgs, ... }:
     {
       programs.password-store.extensions = with pkgs.passExtensions; [

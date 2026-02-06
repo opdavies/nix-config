@@ -37,7 +37,7 @@ in
       };
     };
 
-  flake.modules.homeManager.desktop =
+  flake.homeModules.desktop =
     { pkgs, ... }:
     {
       home.packages = [

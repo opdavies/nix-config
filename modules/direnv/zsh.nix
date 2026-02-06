@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.direnv.enableZshIntegration = true;
+  flake.homeModules.base.programs.direnv.enableZshIntegration = true;
 }

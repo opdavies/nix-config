@@ -1,7 +1,7 @@
 { config, ... }:
 
 {
-  flake.modules.homeManager.base = args: {
+  flake.homeModules.base = args: {
     home = {
       homeDirectory = "/home/${config.flake.meta.owner.username}";
       username = config.flake.meta.owner.username;

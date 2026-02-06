@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base =
+  flake.homeModules.base =
     { config, ... }:
     {
       home.file."${config.xdg.configHome}/git/message".text = ''

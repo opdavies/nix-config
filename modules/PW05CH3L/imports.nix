@@ -8,7 +8,8 @@
       base
     ];
 
-    home-manager.users.${inputs.self.meta.owner.username}.imports =
-      with config.flake.modules.homeManager; [ dev ];
+    home-manager.users.${inputs.self.meta.owner.username}.imports = with config.flake.homeModules; [
+      dev
+    ];
   };
 }

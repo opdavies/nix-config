@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.gui.services.redshift = {
+  flake.homeModules.gui.services.redshift = {
     enable = true;
 
     latitude = "51.58";

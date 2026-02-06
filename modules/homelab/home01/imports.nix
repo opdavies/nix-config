@@ -19,9 +19,8 @@
     ];
 
     # TODO: remove once ZSH aliases have been refactored.
-    home-manager.users.${config.flake.meta.owner.username}.imports =
-      with config.flake.modules.homeManager; [
-        dev
-      ];
+    home-manager.users.${config.flake.meta.owner.username}.imports = with config.flake.homeModules; [
+      dev
+    ];
   };
 }

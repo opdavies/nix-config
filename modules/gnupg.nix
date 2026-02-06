@@ -1,6 +1,6 @@
 {
-  flake.modules = {
-    nixos.base =
+  flake = {
+    nixosModules.base =
       { pkgs, ... }:
       {
         security.pam.services.login.gnupg.enable = true;
@@ -13,7 +13,7 @@
         };
       };
 
-    homeManager.base.home.file.".gnupg/gpg-agent.conf".text = ''
+    homeModules.base.home.file.".gnupg/gpg-agent.conf".text = ''
       allow-preset-passphrase
       enable-ssh-support
     '';

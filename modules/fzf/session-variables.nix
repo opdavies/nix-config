@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.base.home.sessionVariables = {
+  flake.homeModules.base.home.sessionVariables = {
     FZF_DEFAULT_OPTS = "--reverse";
   };
 }

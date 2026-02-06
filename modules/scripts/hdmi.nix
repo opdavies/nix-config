@@ -14,7 +14,7 @@ in
       '';
     };
 
-  flake.modules.homeManager.gui =
+  flake.homeModules.gui =
     { pkgs, ... }:
     {
       home.packages = [

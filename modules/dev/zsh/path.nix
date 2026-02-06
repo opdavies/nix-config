@@ -1,7 +1,7 @@
 { lib, ... }:
 
 {
-  flake.modules.homeManager.dev = {
+  flake.homeModules.dev = {
     home.sessionVariables = {
       PATH = lib.concatStringsSep ":" [
         "$PATH"

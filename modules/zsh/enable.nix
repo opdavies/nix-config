@@ -1,3 +1,3 @@
 {
-  flake.modules.homeManager.base.programs.zsh.enable = true;
+  flake.homeModules.base.programs.zsh.enable = true;
 }

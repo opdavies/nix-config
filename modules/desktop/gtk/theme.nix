@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.gui =
+  flake.homeModules.gui =
     { pkgs, ... }:
     {
       gtk.theme = {
