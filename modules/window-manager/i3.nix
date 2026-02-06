@@ -1,3 +1,5 @@
+{ lib, ... }:
+
 {
   flake = {
     nixosModules.gui =
@@ -17,7 +19,7 @@
       };
 
     homeModules.gui =
-      { pkgs, ... }:
+      { config, pkgs, ... }:
       {
         programs.i3status = {
           enable = true;
@@ -52,6 +54,16 @@
               smartBorders = "on";
               smartGaps = true;
             };
+
+            keybindings =
+              let
+                modifier = config.xsession.windowManager.i3.config.modifier;
+              in
+              lib.mkOptionDefault {
+                "${modifier}+Return" = "exec alacrity";
+                "${modifier}+Shift+q" = "kill";
+                "${modifier}+d" = "exec ${lib.getExe pkgs.rofi} -show drun";
+              };
 
             modifier = "Mod4";
 
