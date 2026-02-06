@@ -9,11 +9,11 @@
 
         defaultEditor = true;
 
-        extraLuaConfig = ''
+        extraPackages = with pkgs; [ ripgrep ];
+
+        initLua = ''
           require "opdavies"
         '';
-
-        extraPackages = with pkgs; [ ripgrep ];
 
         plugins = with pkgs.vimPlugins; [
           cmp-buffer
