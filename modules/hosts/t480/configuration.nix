@@ -74,6 +74,31 @@
         xcape
         xsel
         yt-dlp
+
+        (pkgs.writeShellApplication {
+          name = "convert-audiobook";
+
+          runtimeInputs = with pkgs; [
+            aaxtomp3
+            audible-cli
+          ];
+
+          text = ''
+            if [[ $# -eq 0 ]]; then
+              echo "Usage: $(basename "$0") <file>"
+
+              exit 1
+            fi
+
+            file="''$1"
+
+            aaxtomp3 \
+              --authcode "$(audible activation-bytes)" \
+              --flac \
+              --single \
+              "$file"
+          '';
+        })
       ];
 
       services.logind.settings.Login = {
