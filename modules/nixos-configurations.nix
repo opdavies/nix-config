@@ -47,6 +47,8 @@
         };
     in
     {
+      modules = { };
+
       nixosConfigurations = {
         epic-pc = mkHost {
           hostname = "epic-pc";
