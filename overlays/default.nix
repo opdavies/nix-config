@@ -19,6 +19,10 @@
     {
       nixpkgs-2411 = import inputs.nixpkgs-2411 { inherit system; };
 
-      stable = import inputs.nixpkgs-stable { inherit system; };
+      stable = import inputs.nixpkgs-stable {
+        inherit system;
+
+        nixpkgs.config.allowUnfree = true;
+      };
     };
 }
