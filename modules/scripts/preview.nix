@@ -6,7 +6,7 @@
         (pkgs.writeShellApplication {
           name = "preview";
 
-          runtimeInputs = with pkgs.nodePackages; [ browser-sync ];
+          runtimeInputs = with pkgs.stable.nodePackages; [ browser-sync ];
 
           text = ''
             # Based on https://github.com/rwxrob/dot/blob/main/scripts/preview.
