@@ -18,6 +18,7 @@
       };
 
       stylua.enable = true;
+      yamlfmt.enable = true;
     };
   };
 }
