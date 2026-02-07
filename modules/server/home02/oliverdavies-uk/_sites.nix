@@ -32,10 +32,6 @@ in
   })
 
   (mkSite "examples" { })
-
-  (mkSite "files" {
-    extraConfig = ''error_page 404 =302 https://www.oliverdavies.uk;'';
-  })
 ]
 ++
   map
