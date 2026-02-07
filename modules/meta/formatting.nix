@@ -16,6 +16,9 @@
         excludes = [ ".envrc" ];
         includes = [ "bin/*" ];
       };
+
+      stylua.enable = true;
     };
   };
+
 }
