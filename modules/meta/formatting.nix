@@ -20,5 +20,4 @@
       stylua.enable = true;
     };
   };
-
 }

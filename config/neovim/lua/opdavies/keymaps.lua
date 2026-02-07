@@ -16,7 +16,9 @@ nmap("<leader>dc", "<cmd>!drush cache-rebuild<CR>")
 nmap("<leader>du", "<cmd>!drush updatedb<CR>")
 nmap("<leader>ec", "<cmd>edit composer.json<CR>")
 nmap("<leader>ef", "<cmd>edit flake.nix<CR>")
-nmap("<leader>f", function() vim.lsp.buf.format() end)
+nmap("<leader>f", function()
+  vim.lsp.buf.format()
+end)
 nmap("<leader>t", vim.cmd.tabnew)
 nmap("<leader>x", "<cmd>.lua<CR>", { desc = "Execute the current line" })
 
@@ -34,4 +36,4 @@ end, { expr = true })
 map({ "i", "n" }, "<C-s>", "<Esc>w<CR>")
 
 -- Copy to the system clipboard.
-map({ "n", "x" }, "<leader>y", "\"+y")
+map({ "n", "x" }, "<leader>y", '"+y')

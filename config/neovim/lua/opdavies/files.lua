@@ -1,6 +1,6 @@
 vim.api.nvim_create_user_command("Files", function()
   vim.schedule(function()
-    local builtin = require("telescope.builtin")
+    local builtin = require "telescope.builtin"
 
     local ok = pcall(builtin.git_files, {
       -- Filter results to only include files under cwd -- This uses a custom

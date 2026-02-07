@@ -13,15 +13,21 @@ ls.add_snippets("markdown", {
   s("do", t "Drupal.org"),
   s("drupalorg", t "https://www.drupal.org/u/opdavies"),
 
-  s("email", fmta([[
-    Thanks,
+  s(
+    "email",
+    fmta(
+      [[
+      Thanks,
 
-    Oliver
+      Oliver
 
-    Oliver Davies
-    https://www.oliverdavies.uk
-    https://www.drupal.org/u/opdavies
-  ]], {})),
+      Oliver Davies
+      https://www.oliverdavies.uk
+      https://www.drupal.org/u/opdavies
+  ]],
+      {}
+    )
+  ),
 
   s("forgejo", t "https://git.oliverdavies.uk"),
   s("gh", t "GitHub"),

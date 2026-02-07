@@ -16,12 +16,12 @@ telescope.setup {
 
       mappings = {
         i = {
-          ["<C-i>"] = lga_actions.quote_prompt({ postfix = " --iglob " }),
+          ["<C-i>"] = lga_actions.quote_prompt { postfix = " --iglob " },
           ["<C-k>"] = lga_actions.quote_prompt(),
         },
       },
-    }
-  }
+    },
+  },
 }
 
 pcall(telescope.load_extension, "fzf")
