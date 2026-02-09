@@ -1,4 +1,6 @@
 {
+  nixConfig.extra-experimental-features = [ "pipe-operators" ];
+
   inputs = {
     agenix = {
       inputs.nixpkgs.follows = "nixpkgs";
