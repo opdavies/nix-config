@@ -1,45 +1,46 @@
 {
   flake.nixosModules.nginx-oliverdavies-uk =
     { config, ... }:
+
     let
       domain = "oliverdavies.uk";
 
       ports = import ./_ports.nix;
-
       sites = import ./_sites.nix { inherit domain ports; };
 
-      generatedIngresses = builtins.listToAttrs (
-        map (site: {
-          name = site.url;
-          value = "http://localhost:${toString site.port}";
-        }) sites
-      );
+      mkIngress = site: {
+        name = site.url;
+        value = "http://localhost:${toString site.port}";
+      };
 
-      generatedVhosts = builtins.listToAttrs (
-        map (site: {
-          name = site.url;
-          value = {
-            root = site.root;
+      mkVhost = site: {
+        name = site.url;
+        value = {
+          root = site.root;
 
-            listen = [
-              {
-                addr = "localhost";
-                port = site.port;
-              }
-            ];
+          listen = [
+            {
+              addr = "localhost";
+              port = site.port;
+            }
+          ];
 
-            locations."/" = {
-              tryFiles = "$uri $uri.html $uri/index.html =404";
-            };
-
-            extraConfig = site.extraConfig;
+          locations."/" = {
+            tryFiles = "$uri $uri.html $uri/index.html =404";
           };
-        }) sites
-      );
 
-      redirects = builtins.concatStringsSep "\n" (
-        map (r: "rewrite ^${r.from}/?$ ${r.to} redirect;") (import ./_redirects.nix)
-      );
+          extraConfig = site.extraConfig;
+        };
+      };
+
+      generatedIngresses = sites |> map mkIngress |> builtins.listToAttrs;
+
+      generatedVhosts = sites |> map mkVhost |> builtins.listToAttrs;
+
+      redirects =
+        import ./_redirects.nix
+        |> map (r: "rewrite ^${r.from}/?$ ${r.to} redirect;")
+        |> builtins.concatStringsSep "\n";
     in
     {
       security.acme = {
@@ -47,7 +48,7 @@
 
         certs.${domain} = {
           dnsProvider = "cloudflare";
-          domain = "${domain}";
+          domain = domain;
           email = "oliver@oliverdavies.uk";
           environmentFile = config.age.secrets.cloudflare.path;
           extraDomainNames = [ "www.${domain}" ];
@@ -96,6 +97,7 @@
         tunnels."c1537889-81ac-4d41-b80d-9657f8db30c7" = {
           credentialsFile = config.age.secrets.cloudflared.path;
           default = "http_status:404";
+
           ingress = {
             "www.${domain}" = "http://localhost:${toString ports.nginx.oliverdavies}";
           }
