@@ -2,58 +2,61 @@
 
 let
   mkSite =
-    name: overrides:
+    {
+      name,
+      rootSuffix ? "",
+      extraConfig ? "",
+    }:
 
     let
-      root = "/nginx-data/${name}" + (overrides.rootSuffix or "");
       port = ports.nginx.${name};
+      root = "/nginx-data/${name}${rootSuffix}";
       url = "${name}.${domain}";
     in
     {
       inherit
+        extraConfig
         name
         port
         root
         url
         ;
-      extraConfig = "";
-    }
-    // overrides;
+    };
 
-in
-[
-  (mkSite "books" { })
-
-  (mkSite "eric" {
-    rootSuffix = "/public";
+  noIndex = {
     extraConfig = ''
       add_header X-Robots-Tag "noindex, nofollow";
     '';
-  })
+  };
+in
+[
+  (mkSite { name = "books"; })
 
-  (mkSite "examples" { })
+  (mkSite (
+    {
+      name = "eric";
+      rootSuffix = "/public";
+    }
+    // noIndex
+  ))
+
+  (mkSite { name = "examples"; })
 ]
-++
-  map
-    (
-      domain:
-      mkSite domain {
-        extraConfig = ''
-          add_header X-Robots-Tag "noindex, nofollow";
-        '';
-      }
-    )
-    [
-      "bootstrap-with-tailwind"
-      "florida-drupalcamp-tailwind-css"
-      "luke"
-      "phpsw-sculpin-demo"
-      "rebuilding-acquia"
-      "rebuilding-bartik"
-      "rebuilding-bristol-js"
-      "rebuilding-symfony"
-      "tailwindcss-demo"
-      "talking-drupal-tailwindcss"
-      "wp-tailwind"
-      "zet"
-    ]
+++ (
+  [
+    "bootstrap-with-tailwind"
+    "florida-drupalcamp-tailwind-css"
+    "luke"
+    "phpsw-sculpin-demo"
+    "rebuilding-acquia"
+    "rebuilding-bartik"
+    "rebuilding-bristol-js"
+    "rebuilding-symfony"
+    "tailwindcss-demo"
+    "talking-drupal-tailwindcss"
+    "wp-tailwind"
+    "zet"
+  ]
+  |> map (name: { inherit name; } // noIndex)
+  |> map mkSite
+)
