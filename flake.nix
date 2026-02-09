@@ -3,6 +3,7 @@
 
   inputs = {
     agenix = {
+      inputs.home-manager.follows = "home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
       url = "github:ryantm/agenix";
     };
@@ -44,6 +45,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
     nur = {
+      inputs.flake-parts.follows = "flake-parts";
       inputs.nixpkgs.follows = "nixpkgs";
       url = "github:nix-community/NUR";
     };
