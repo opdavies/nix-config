@@ -4,4 +4,4 @@ jobs:
     runs-on: nixos
     steps:
       - uses: actions/checkout@v4
-      - run: nix flake check
+      - run: nix flake check --experimental-features 'flakes nix-command pipe-operators'
