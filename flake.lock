@@ -370,11 +370,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1769983298,
-        "narHash": "sha256-TKFvhtWqetzvacB24vczv81Ud2KVyv/3OCGmOCQt9j0=",
+        "lastModified": 1770619286,
+        "narHash": "sha256-0ijqv/BNsu6kMW0+GKXQ6uNC5Ssus9oZA+bYg6E+4mw=",
         "ref": "refs/heads/main",
-        "rev": "01f203e4b4b3eb882ac60be407bacc6e853d7b7e",
-        "revCount": 242,
+        "rev": "87b46ba2b5a34cbfab376ad51ab4ec9e3e2e5dc3",
+        "revCount": 243,
         "type": "git",
         "url": "https://git.oliverdavies.uk/opdavies/opd"
       },
