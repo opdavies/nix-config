@@ -43,7 +43,7 @@
   {
     name = "todo";
     path = "~";
-    startup_command = "z todo";
+    startup_command = "opd todos today";
   }
 
   {

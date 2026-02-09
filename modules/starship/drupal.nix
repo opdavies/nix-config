@@ -1,6 +1,6 @@
 {
   flake.homeModules.base.programs.starship.settings.custom.drupal = {
-    command = "z scripts get-drupal-version | cut -d. -f1,2";
+    command = "opd scripts get-drupal-version | cut -d. -f1,2";
     detect_files = [
       "core/lib/Drupal.php"
       "docroot/core/lib/Drupal.php"

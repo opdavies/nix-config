@@ -18,7 +18,7 @@
           "..." = "cd ../..";
           "...." = "cd ../../..";
           "....." = "cd ../../../..";
-          build = "z build";
+          build = "opd build";
           cal = "cal --three";
           cat = "${getExe pkgs.bat} --plain --wrap character";
           chmox = "chmod +x";
@@ -34,7 +34,7 @@
           watchexec = "${getExe pkgs.watchexec} --clear";
           wt = "git worktree";
           yesterday = "opd todos yesterday";
-          zet = "z zet";
+          zet = "opd zet";
         };
     };
 }
