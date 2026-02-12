@@ -28,9 +28,12 @@
     dea = "direnv allow";
     dee = "direnv edit";
     den = "drush pm:enable -y";
+    derl = "direnv reload";
+    derv = "direnv revoke";
     deu = "drush pm:uninstall";
     dscr = "drush php:script";
     duli = "drush uli";
+    dulil = "drush uli -l";
     dup = "drush updatedb -y";
 
     evl = "export-video-list";
