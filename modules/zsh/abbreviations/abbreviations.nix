@@ -158,6 +158,7 @@
     tkt = "tmux kill-session -t";
     tl = "tmux list-sessions";
 
+    "v." = "nvim .";
     v = "nvim +Files";
     vc = "nvim composer.json";
     vf = "nvim flake.nix";
