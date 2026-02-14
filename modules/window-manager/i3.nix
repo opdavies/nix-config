@@ -60,7 +60,7 @@
                 modifier = config.xsession.windowManager.i3.config.modifier;
               in
               lib.mkOptionDefault {
-                "${modifier}+Return" = "exec alacrity";
+                "${modifier}+Return" = "exec ${lib.getExe pkgs.alacritty}";
                 "${modifier}+Shift+q" = "kill";
                 "${modifier}+d" = "exec ${lib.getExe pkgs.rofi} -show drun";
               };
