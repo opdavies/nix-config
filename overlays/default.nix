@@ -9,8 +9,6 @@
       pkgs = final;
     };
 
-  modifications = final: prev: { };
-
   stable-packages =
     final: _prev:
     let
