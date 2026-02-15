@@ -13,11 +13,6 @@
       url = "github:yokoffing/Betterfox";
     };
 
-    disko = {
-      inputs.nixpkgs.follows = "nixpkgs";
-      url = "github:nix-community/disko";
-    };
-
     flake-parts.url = "github:hercules-ci/flake-parts";
 
     git-repo-updater = {
@@ -63,16 +58,6 @@
 
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
     treefmt-nix.url = "github:numtide/treefmt-nix";
-
-    vim-textobj-xmlattr = {
-      flake = false;
-      url = "github:whatyouhide/vim-textobj-xmlattr";
-    };
-
-    voidrice = {
-      flake = false;
-      url = "github:lukesmithxyz/voidrice";
-    };
   };
 
   outputs =

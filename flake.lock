@@ -102,26 +102,6 @@
         "type": "github"
       }
     },
-    "disko": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1769524058,
-        "narHash": "sha256-zygdD6X1PcVNR2PsyK4ptzrVEiAdbMqLos7utrMDEWE=",
-        "owner": "nix-community",
-        "repo": "disko",
-        "rev": "71a3fc97d80881e91710fe721f1158d3b96ae14d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "disko",
-        "type": "github"
-      }
-    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -387,7 +367,6 @@
       "inputs": {
         "agenix": "agenix",
         "betterfox": "betterfox",
-        "disko": "disko",
         "flake-parts": "flake-parts",
         "git-repo-updater": "git-repo-updater",
         "home-manager": "home-manager",
@@ -400,9 +379,7 @@
         "nur": "nur",
         "opd-cli": "opd-cli",
         "rwxrob-dot": "rwxrob-dot",
-        "treefmt-nix": "treefmt-nix",
-        "vim-textobj-xmlattr": "vim-textobj-xmlattr",
-        "voidrice": "voidrice"
+        "treefmt-nix": "treefmt-nix"
       }
     },
     "rwxrob-dot": {
@@ -453,38 +430,6 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "type": "github"
-      }
-    },
-    "vim-textobj-xmlattr": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1464940962,
-        "narHash": "sha256-+91FVP95oh00flINdltqx6qJuijYo56tHIh3J098G2Q=",
-        "owner": "whatyouhide",
-        "repo": "vim-textobj-xmlattr",
-        "rev": "694a297f1d75fd527e87da9769f3c6519a87ebb1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "whatyouhide",
-        "repo": "vim-textobj-xmlattr",
-        "type": "github"
-      }
-    },
-    "voidrice": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1763008506,
-        "narHash": "sha256-0LYBMIKXZjoM4VPasWCwBwpUxgV2FpjRde4NYyvRyOA=",
-        "owner": "lukesmithxyz",
-        "repo": "voidrice",
-        "rev": "4a3ad91070328668cd3c8c375e38843f21506e7a",
-        "type": "github"
-      },
-      "original": {
-        "owner": "lukesmithxyz",
-        "repo": "voidrice",
         "type": "github"
       }
     }
