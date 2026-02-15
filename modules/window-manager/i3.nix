@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ lib, self, ... }:
 
 {
   flake = {
@@ -57,12 +57,16 @@
 
             keybindings =
               let
+                inherit (lib) getExe;
+
                 modifier = config.xsession.windowManager.i3.config.modifier;
               in
               lib.mkOptionDefault {
-                "${modifier}+Return" = "exec ${lib.getExe pkgs.alacritty}";
+                "${modifier}+Return" = "exec ${getExe pkgs.alacritty}";
+                "${modifier}+Shift+i" = "exec ${getExe self.packages.${pkgs.system}.rofi-snippets}";
+                "${modifier}+Shift+p" = "exec ${getExe pkgs.rofi-pass}";
                 "${modifier}+Shift+q" = "kill";
-                "${modifier}+d" = "exec ${lib.getExe pkgs.rofi} -show drun";
+                "${modifier}+d" = "exec ${getExe pkgs.rofi} -show drun";
               };
 
             modifier = "Mod4";
