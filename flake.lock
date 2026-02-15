@@ -378,24 +378,7 @@
         "nixpkgs-stable": "nixpkgs-stable",
         "nur": "nur",
         "opd-cli": "opd-cli",
-        "rwxrob-dot": "rwxrob-dot",
         "treefmt-nix": "treefmt-nix"
-      }
-    },
-    "rwxrob-dot": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1758333677,
-        "narHash": "sha256-gSR2fOzlWA7dtWEsoVjUIdLjZU2gBAxm0JLbk7TEo+g=",
-        "owner": "rwxrob",
-        "repo": "dot",
-        "rev": "d0d9eccb3834b1dbde2b133e811d71a05b9ac7f3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "rwxrob",
-        "repo": "dot",
-        "type": "github"
       }
     },
     "systems": {
