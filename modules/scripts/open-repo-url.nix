@@ -13,6 +13,7 @@ in
         runtimeInputs = with pkgs; [
           coreutils
           git
+          xdg-utils
         ];
 
         text = ''
