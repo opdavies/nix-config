@@ -6,18 +6,6 @@
   }
 
   {
-    name = "kanata-test";
-    path = "~/tmp/kanata";
-    startup_command = ''
-      sudo systemctl stop kanata-default \
-        && tmux split-pane -v -p 30 \
-        && tmux send-keys -t :.bottom ./start C-m \
-        && tmux select-pane -t :.top \
-        && nvim kanata.txt
-    '';
-  }
-
-  {
     name = "neovim-config";
     path = "~/Repos/git.oliverdavies.uk/opdavies/dotfiles/neovim";
   }
