@@ -14,6 +14,13 @@
 
       services = {
         auto-cpufreq.enable = true;
+
+        avahi.enable = true;
+        avahi.nssmdns4 = true;
+        avahi.openFirewall = true;
+        avahi.publish.addresses = true;
+        avahi.publish.enable = true;
+
         geoclue2.enable = true;
         gvfs.enable = true;
         power-profiles-daemon.enable = false;
