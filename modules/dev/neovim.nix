@@ -34,7 +34,6 @@
           telescope-nvim
           vim-fugitive
           vim-sort-motion
-          vimwiki
 
           (pkgs.stable.vimPlugins.nvim-treesitter.withPlugins (p: [
             p.bash
