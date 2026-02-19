@@ -30,8 +30,8 @@
 
   {
     name = "todo";
-    path = "~";
-    startup_command = "opd todos today";
+    path = "~/Documents/notes";
+    startup_command = "nvim +'normal Gzz' todo.txt";
   }
 
   {
