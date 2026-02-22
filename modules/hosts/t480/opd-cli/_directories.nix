@@ -5,5 +5,7 @@
   }
 
   { path = "~/Documents"; }
-  { path = "~/Documents/notes"; }
+
+  { path = "~/Nextcloud"; }
+  { path = "~/Nextcloud/Notes"; }
 ]

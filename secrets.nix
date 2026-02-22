@@ -32,6 +32,11 @@ in
   ]
   ++ [ users.opdavies ];
 
+  "secrets/nextcloud-admin-pass-file.age".publicKeys = [
+    hosts.home02
+  ]
+  ++ [ users.opdavies ];
+
   "secrets/peertube-postgresql.age".publicKeys = [
     hosts.home02
   ]
