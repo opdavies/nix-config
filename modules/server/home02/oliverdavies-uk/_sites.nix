@@ -45,6 +45,7 @@ in
 ++ (
   [
     "bootstrap-with-tailwind"
+    "files"
     "florida-drupalcamp-tailwind-css"
     "luke"
     "phpsw-sculpin-demo"
