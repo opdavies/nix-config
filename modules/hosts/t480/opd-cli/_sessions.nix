@@ -30,7 +30,7 @@
 
   {
     name = "todo";
-    path = "~/Documents/notes";
+    path = "~/Nextcloud/Notes";
     startup_command = "nvim +'normal Gzz' todo.txt";
   }
 
