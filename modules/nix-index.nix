@@ -1,7 +1,7 @@
 { inputs, ... }:
 
 {
-  flake.modules.homeManager.base = {
+  flake.homeModules.base = {
     imports = [ inputs.nix-index-database.homeModules.nix-index ];
 
     programs = {
