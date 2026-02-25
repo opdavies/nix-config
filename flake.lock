@@ -399,6 +399,7 @@
         "nixpkgs-stable": "nixpkgs-stable",
         "nur": "nur",
         "opd-cli": "opd-cli",
+        "thoughtbot-dotfiles": "thoughtbot-dotfiles",
         "treefmt-nix": "treefmt-nix"
       }
     },
@@ -414,6 +415,22 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "thoughtbot-dotfiles": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1769794266,
+        "narHash": "sha256-msp8cGKUELaXSggu8Ey7kix/x9QSQB6IFgZxsBp4MrM=",
+        "owner": "thoughtbot",
+        "repo": "dotfiles",
+        "rev": "084cf34c895c3c40106c9786e2434e42a016aa39",
+        "type": "github"
+      },
+      "original": {
+        "owner": "thoughtbot",
+        "repo": "dotfiles",
         "type": "github"
       }
     },

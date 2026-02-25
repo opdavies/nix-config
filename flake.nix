@@ -43,6 +43,9 @@
     opd-cli.inputs.nixpkgs.follows = "nixpkgs";
     opd-cli.url = "git+https://git.oliverdavies.uk/opdavies/opd";
 
+    thoughtbot-dotfiles.flake = false;
+    thoughtbot-dotfiles.url = "github:thoughtbot/dotfiles";
+
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
     treefmt-nix.url = "github:numtide/treefmt-nix";
   };
