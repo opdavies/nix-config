@@ -34,5 +34,12 @@
             runtimeInputs = with pkgs; [ lsof ];
           })
         ];
+
+      programs.zsh.siteFunctions = {
+        # Add `mcd` script but rename it to `mkcd` to avoid conflicts.
+        mkcd = "${inputs.thoughtbot-dotfiles}/zsh/functions/mcd"
+          |> builtins.readFile
+          |> builtins.replaceStrings [ "function mcd()" "mcd()" ] [ "function mkcd()" "mkcd()" ];
+      };
     };
 }
