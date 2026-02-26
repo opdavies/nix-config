@@ -35,11 +35,16 @@
           })
         ];
 
-      programs.zsh.siteFunctions = {
-        # Add `mcd` script but rename it to `mkcd` to avoid conflicts.
-        mkcd = "${inputs.thoughtbot-dotfiles}/zsh/functions/mcd"
-          |> builtins.readFile
-          |> builtins.replaceStrings [ "function mcd()" "mcd()" ] [ "function mkcd()" "mkcd()" ];
-      };
+      programs.zsh.siteFunctions =
+        let
+          inherit (builtins) readFile replaceStrings;
+        in
+        {
+          # Add `mcd` script but rename it to `mkcd` to avoid conflicts.
+          mkcd =
+            "${inputs.thoughtbot-dotfiles}/zsh/functions/mcd"
+            |> readFile
+            |> replaceStrings [ "function mcd()" "mcd()" ] [ "function mkcd()" "mkcd()" ];
+        };
     };
 }
