@@ -25,13 +25,37 @@
 
             excludeShellChecks = [ "SC2181" ];
 
-            runtimeInputs = with pkgs; [ lsof ];
+            runtimeInputs = [ pkgs.lsof ];
+          })
+
+          (mkThoughtbotScript {
+            name = "git-ca";
+
+            runtimeInputs = [ pkgs.git ];
+          })
+
+          (mkThoughtbotScript {
+            name = "git-current-branch";
+
+            runtimeInputs = [ pkgs.git ];
+          })
+
+          (mkThoughtbotScript {
+            name = "git-trust-bin";
+
+            runtimeInputs = [ pkgs.git ];
+          })
+
+          (mkThoughtbotScript {
+            name = "git-up";
+
+            runtimeInputs = [ pkgs.git ];
           })
 
           (mkThoughtbotScript {
             name = "whats-in-port";
 
-            runtimeInputs = with pkgs; [ lsof ];
+            runtimeInputs = [ pkgs.lsof ];
           })
         ];
 
