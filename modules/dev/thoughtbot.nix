@@ -3,67 +3,60 @@
 {
   flake.homeModules.dev =
     { pkgs, ... }:
+    let
+      mkScript =
+        {
+          excludeShellChecks ? [ ],
+          name,
+          runtimeInputs ? [ ],
+        }:
+
+        pkgs.writeShellApplication {
+          inherit excludeShellChecks name runtimeInputs;
+
+          text = builtins.readFile "${inputs.thoughtbot-dotfiles}/bin/${name}";
+        };
+
+      scripts = [
+        {
+          name = "clear-port";
+          runtimeInputs = [ pkgs.lsof ];
+          excludeShellChecks = [ "SC2181" ];
+        }
+
+        {
+          name = "git-ca";
+          runtimeInputs = [ pkgs.git ];
+        }
+
+        {
+          name = "git-current-branch";
+          runtimeInputs = [ pkgs.git ];
+        }
+
+        {
+          name = "git-trust-bin";
+          runtimeInputs = [ pkgs.git ];
+        }
+
+        {
+          name = "git-up";
+          runtimeInputs = [ pkgs.git ];
+        }
+
+        {
+          name = "replace";
+          runtimeInputs = [ pkgs.ripgrep ];
+        }
+
+        {
+          name = "whats-in-port";
+          runtimeInputs = [ pkgs.lsof ];
+        }
+      ];
+    in
     {
-      home.packages =
-        let
-          mkThoughtbotScript =
-            {
-              excludeShellChecks ? [ ],
-              name,
-              runtimeInputs ? [ ],
-            }:
-
-            pkgs.writeShellApplication {
-              inherit excludeShellChecks name runtimeInputs;
-
-              text = builtins.readFile "${inputs.thoughtbot-dotfiles}/bin/${name}";
-            };
-        in
-        [
-          (mkThoughtbotScript {
-            name = "clear-port";
-
-            excludeShellChecks = [ "SC2181" ];
-
-            runtimeInputs = [ pkgs.lsof ];
-          })
-
-          (mkThoughtbotScript {
-            name = "git-ca";
-
-            runtimeInputs = [ pkgs.git ];
-          })
-
-          (mkThoughtbotScript {
-            name = "git-current-branch";
-
-            runtimeInputs = [ pkgs.git ];
-          })
-
-          (mkThoughtbotScript {
-            name = "git-trust-bin";
-
-            runtimeInputs = [ pkgs.git ];
-          })
-
-          (mkThoughtbotScript {
-            name = "git-up";
-
-            runtimeInputs = [ pkgs.git ];
-          })
-
-          (mkThoughtbotScript {
-            name = "replace";
-
-            runtimeInputs = [ pkgs.ripgrep ];
-          })
-
-          (mkThoughtbotScript {
-            name = "whats-in-port";
-
-            runtimeInputs = [ pkgs.lsof ];
-          })
-        ];
+      home.packages = scripts |> map mkScript;
 
       programs.zsh.siteFunctions =
         let
