@@ -53,6 +53,12 @@
           })
 
           (mkThoughtbotScript {
+            name = "replace";
+
+            runtimeInputs = [ pkgs.ripgrep ];
+          })
+
+          (mkThoughtbotScript {
             name = "whats-in-port";
 
             runtimeInputs = [ pkgs.lsof ];
