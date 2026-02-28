@@ -1,11 +1,6 @@
 [
-  {
-    path = "~/Code";
-    depth = 3;
-  }
-
+  { path = "~/Development"; }
   { path = "~/Documents"; }
-
   { path = "~/Nextcloud"; }
   { path = "~/Nextcloud/Notes"; }
 ]
