@@ -42,6 +42,42 @@
           config = {
             bars = [
               {
+                colors = {
+                  background = "#000000";
+                  statusline = "#ffffff";
+                  separator = "#333333";
+
+                  activeWorkspace = {
+                    border = "#555555";
+                    background = "#666666";
+                    text = "#ffffff";
+                  };
+
+                  bindingMode = {
+                    border = "#ff0000";
+                    background = "#880000";
+                    text = "#ffffff";
+                  };
+
+                  focusedWorkspace = {
+                    border = "#222222";
+                    background = "#333333";
+                    text = "#ffffff";
+                  };
+
+                  inactiveWorkspace = {
+                    border = "#111111";
+                    background = "#000000";
+                    text = "#888888";
+                  };
+
+                  urgentWorkspace = {
+                    border = "#ff0000";
+                    background = "#880000";
+                    text = "#ffffff";
+                  };
+                };
+
                 position = "bottom";
                 statusCommand = "${pkgs.i3status}/bin/i3status";
                 trayOutput = "none";
