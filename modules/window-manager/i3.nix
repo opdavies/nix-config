@@ -78,6 +78,12 @@
                   };
                 };
 
+                fonts = {
+                  names = [ "JetBrainsMono Nerd Font Mono" ];
+                  size = 9.0;
+                  style = "Normal";
+                };
+
                 position = "bottom";
                 statusCommand = "${pkgs.i3status}/bin/i3status";
                 trayOutput = "none";
