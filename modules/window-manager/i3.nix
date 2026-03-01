@@ -1,4 +1,9 @@
-{ lib, self, ... }:
+{
+  config,
+  lib,
+  self,
+  ...
+}:
 
 {
   flake = {
@@ -19,7 +24,7 @@
       };
 
     homeModules.gui =
-      { config, pkgs, ... }:
+      { pkgs, ... }@hmArgs:
       {
         programs.i3status = {
           enable = true;
@@ -79,7 +84,7 @@
                 };
 
                 fonts = {
-                  names = [ "JetBrainsMono Nerd Font Mono" ];
+                  names = [ config.flake.meta.theme.font.name ];
                   size = 9.0;
                   style = "Normal";
                 };
@@ -101,7 +106,7 @@
               let
                 inherit (lib) getExe;
 
-                modifier = config.xsession.windowManager.i3.config.modifier;
+                modifier = hmArgs.config.xsession.windowManager.i3.config.modifier;
               in
               lib.mkOptionDefault {
                 "${modifier}+Return" = "exec ${getExe pkgs.alacritty}";

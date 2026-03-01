@@ -1,3 +1,5 @@
+{ config, ... }:
+
 {
   flake.homeModules.gui = {
     programs.alacritty = {
@@ -12,10 +14,10 @@
         };
 
         font = {
-          bold.family = "JetBrainsMono Nerd Font Mono";
-          bold_italic.family = "JetBrainsMono Nerd Font Mono";
-          normal.family = "JetBrainsMono Nerd Font Mono";
-          italic.family = "JetBrainsMono Nerd Font Mono";
+          bold.family = config.flake.meta.theme.font.name;
+          bold_italic.family = config.flake.meta.theme.font.name;
+          normal.family = config.flake.meta.theme.font.name;
+          italic.family = config.flake.meta.theme.font.name;
 
           size = 12.0;
         };
