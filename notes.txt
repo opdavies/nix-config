@@ -1,6 +1,0 @@
-Running Neovim as a package:
-
-nix run .#neovim
-nix run git+https://git.oliverdavies.uk/opdavies/nix-config#neovim
-
-nixos-rebuild --flake .#nixedo --target-host 192.168.1.116 --sudo test
