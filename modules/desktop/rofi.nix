@@ -1,7 +1,10 @@
 {
-  flake.homeModules.desktop =
-    { pkgs, ... }:
-    {
-      home.packages = with pkgs; [ rofi-pass ];
+  flake.homeModules.desktop = {
+    programs.rofi = {
+      enable = true;
+      pass.enable = true;
+
+      theme = "Arc-Dark";
     };
+  };
 }
